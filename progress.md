@@ -645,7 +645,7 @@ node generate_sitemap.js
 
 #### Пункт 1 — Формы обратной связи ✅
 - `functions/api/contact.js` — Cloudflare Pages Function, обработчик POST `/api/contact`
-- Telegram: `@dobby_goldblum_bot`, token `8668223825:AAEDqT96yCnKn-wwVTVRDgL_YRmasYgqknM`, chat_id `165281748`
+- Telegram: `@dobby_goldblum_bot`, token `[removed 2026-12-08: kept in the owner's keys.env, not in git]`, chat_id `165281748`
 - Email: MailChannels API → `info@cryptolicenses.net`
 - `output/assets/contact-form.js` — общий JS для всех форм (`form[data-contact-form]`)
 - Форма `/contact/` переключена на fetch, убран `action="/contact/thank-you/"`
