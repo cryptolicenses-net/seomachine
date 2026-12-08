@@ -8,7 +8,8 @@
  *   1. Copies draft from drafts/guides/[slug] → output/guides/[slug]
  *   2. Adds interlinks: new page ↔ existing pages
  *   3. Updates publish-schedule.json status
- * then rebuilds the guides hub from all live guides (build_guides_hub.js, fails loudly)
+ * then rebuilds the guides hub and the /sitemap/ guide list from all live guides
+ * (build_guides_hub.js, build_sitemap_guides.js; both fail loudly)
  * and runs normalize_pages + schema + sitemap + redirects generation.
  *
  * Usage: node auto-publish.js [YYYY-MM-DD] [--dry-run]
@@ -20,6 +21,7 @@ const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 const guidesHub = require('./build_guides_hub.js');
+const sitemapGuides = require('./build_sitemap_guides.js');
 
 const ROOT = __dirname;
 const OUTPUT = path.join(ROOT, 'output');
@@ -296,27 +298,6 @@ function markAsPublished(scheduleData, slug) {
 }
 
 // ---------------------------------------------------------------------------
-// 7. Update HTML sitemap page
-// ---------------------------------------------------------------------------
-
-function updateHtmlSitemap(slug, title) {
-  const sitemapPath = path.join(OUTPUT, 'sitemap', 'index.html');
-  if (!fs.existsSync(sitemapPath)) return;
-
-  let html = readFile(sitemapPath);
-
-  // Find the Guides section and add the new link
-  const guidesMarker = /(<a href="\/guides\/[^"]*">[^<]*<\/a>\s*)+/;
-  if (guidesMarker.test(html)) {
-    html = html.replace(guidesMarker, (match) => {
-      return match + `\n                <a href="/guides/${slug}/">${title}</a>`;
-    });
-    writeFile(sitemapPath, html);
-    log(`Updated HTML sitemap with /guides/${slug}/`);
-  }
-}
-
-// ---------------------------------------------------------------------------
 // Main
 // ---------------------------------------------------------------------------
 
@@ -369,15 +350,14 @@ function main() {
     // Step 3: Add interlinks FROM existing pages
     addLinksFromExistingPages(slug, guideConfig, scheduleData.schedule);
 
-    // Step 4: Update HTML sitemap
-    updateHtmlSitemap(slug, title);
-
     // Step 5: Mark as published
     markAsPublished(scheduleData, slug);
   }
 
-  // Step 6: Rebuild the guides hub from every live guide (throws if it cannot)
+  // Step 6: Rebuild the guides hub, then the /sitemap/ guide list, from every live guide
+  // (both throw if they cannot place the list or the count does not match the live guides)
   guidesHub.build({ log });
+  sitemapGuides.build({ log });
 
   // Step 7: Run sitemap, schema, redirects
   runPostPublishScripts();

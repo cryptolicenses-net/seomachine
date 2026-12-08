@@ -55,6 +55,8 @@ jobs:
           # deploy only real site files (allowlist), never notes/scripts/templates left in output/
           node stage_site.js output _deploy
           node build_guides_hub.js --check
+          # the /sitemap/ page must list every live guide
+          node build_sitemap_guides.js --check
           python3 "$GITHUB_WORKSPACE/.github/secret-gate.py" _deploy
 
       - name: Deploy to Cloudflare Pages

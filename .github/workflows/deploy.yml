@@ -9,6 +9,7 @@ on:
       - 'output/**'
       - 'stage_site.js'
       - 'build_guides_hub.js'
+      - 'build_sitemap_guides.js'
       - '.github/workflows/deploy.yml'
 
 jobs:
@@ -22,6 +23,8 @@ jobs:
           node stage_site.js output _deploy
           # the /guides/ hub must list every live guide
           node build_guides_hub.js --check
+          # the /sitemap/ page must list every live guide
+          node build_sitemap_guides.js --check
           python3 "$GITHUB_WORKSPACE/.github/secret-gate.py" _deploy
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
