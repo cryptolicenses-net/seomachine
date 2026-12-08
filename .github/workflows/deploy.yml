@@ -7,20 +7,25 @@ on:
       - main
     paths:
       - 'output/**'
+      - 'stage_site.js'
+      - 'build_guides_hub.js'
+      - '.github/workflows/deploy.yml'
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check deploy dir for secrets
+      - name: Stage site files and check them
         run: |
-          # output/ is served as-is: keep workflow files and wrangler caches out of it
-          rm -rf output/.github output/.wrangler
-          python3 "$GITHUB_WORKSPACE/.github/secret-gate.py" output
+          # deploy only real site files (allowlist), never notes/scripts/templates left in output/
+          node stage_site.js output _deploy
+          # the /guides/ hub must list every live guide
+          node build_guides_hub.js --check
+          python3 "$GITHUB_WORKSPACE/.github/secret-gate.py" _deploy
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy output --project-name=cryptolicenses-net --branch=master --commit-dirty=true
+          command: pages deploy _deploy --project-name=cryptolicenses-net --branch=master --commit-dirty=true

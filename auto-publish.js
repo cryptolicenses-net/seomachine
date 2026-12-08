@@ -2,18 +2,24 @@
 /**
  * auto-publish.js — Automated guide publishing with interlinking
  *
- * Runs daily via GitHub Actions. Checks publish-schedule.json,
- * and if today matches a scheduled date:
+ * Runs daily via GitHub Actions. Publishes every publish-schedule.json entry that is
+ * still pending and whose date is today or earlier, oldest first (a skipped, delayed or
+ * failed run is caught up on the next run instead of losing that guide). For each:
  *   1. Copies draft from drafts/guides/[slug] → output/guides/[slug]
  *   2. Adds interlinks: new page ↔ existing pages
- *   3. Updates guides hub (output/guides/index.html)
- *   4. Runs normalize_pages + schema + sitemap + redirects generation
- *   5. Updates publish-schedule.json status
+ *   3. Updates publish-schedule.json status
+ * then rebuilds the guides hub from all live guides (build_guides_hub.js, fails loudly)
+ * and runs normalize_pages + schema + sitemap + redirects generation.
+ *
+ * Usage: node auto-publish.js [YYYY-MM-DD] [--dry-run]
+ *   YYYY-MM-DD  act as if today were that date (UTC)
+ *   --dry-run   only list what is due, change nothing
  */
 
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
+const guidesHub = require('./build_guides_hub.js');
 
 const ROOT = __dirname;
 const OUTPUT = path.join(ROOT, 'output');
@@ -77,11 +83,17 @@ function getPageTitle(urlPath) {
 // 1. Check schedule
 // ---------------------------------------------------------------------------
 
-function getScheduledForToday(schedule, dateOverride) {
-  const targetDate = dateOverride || today();
-  return schedule.filter(
-    item => item.date === targetDate && item.status === 'pending'
-  );
+// Everything pending whose date has come, oldest first. Comparing YYYY-MM-DD strings
+// is a date comparison. Entries with a malformed date are refused rather than skipped.
+function getDue(schedule, targetDate) {
+  for (const item of schedule) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(item.date || '')) {
+      throw new Error(`publish-schedule.json: ${item.slug} has a malformed date "${item.date}"`);
+    }
+  }
+  return schedule
+    .filter(item => item.status === 'pending' && item.date <= targetDate)
+    .sort((a, b) => a.date.localeCompare(b.date));
 }
 
 // ---------------------------------------------------------------------------
@@ -250,64 +262,7 @@ function escapeRegex(str) {
 }
 
 // ---------------------------------------------------------------------------
-// 4. Update guides hub page
-// ---------------------------------------------------------------------------
-
-function updateGuidesHub(slug, scheduleEntry) {
-  const hubPath = path.join(OUTPUT, 'guides', 'index.html');
-  let html = readFile(hubPath);
-
-  const title = scheduleEntry.title;
-
-  // Build guide card HTML
-  const guideCard = `                <a href="/guides/${slug}/" class="guide-card">
-                    <span class="guide-tag">Expert Guide · 20 min read</span>
-                    <div class="guide-title">${title}</div>
-                    <div class="guide-desc">Published ${formatDate(scheduleEntry.date)}. Expert analysis and practical guidance for crypto licensing professionals.</div>
-                    <span class="guide-arrow">Read Guide &rarr;</span>
-                </a>`;
-
-  // Insert before closing </div> of guide-grid
-  const guideGridEnd = '</div>\n        \n      </div>';
-  if (html.includes(guideGridEnd)) {
-    html = html.replace(guideGridEnd, guideCard + '\n            </div>\n        \n      </div>');
-  } else {
-    // Fallback: find the guide-grid closing tag near other guide-cards
-    const altPattern = /(<a href="\/guides\/[^"]*" class="guide-card">[\s\S]*?<\/a>)\s*(<\/div>\s*<\/div>\s*<\/div>)/;
-    if (altPattern.test(html)) {
-      html = html.replace(altPattern, `$1\n${guideCard}\n            $2`);
-    }
-  }
-
-  // Remove this guide from "Coming Soon" section
-  // Match the coming-card that contains this guide's date
-  const dateStr = formatDateForHub(scheduleEntry.date);
-  const comingCardRegex = new RegExp(
-    `<div class="coming-card">\\s*<div class="coming-date">${escapeRegex(dateStr)}</div>[\\s\\S]*?</div>\\s*</div>`,
-    'i'
-  );
-  html = html.replace(comingCardRegex, '');
-
-  writeFile(hubPath, html);
-  log(`Updated guides hub: added card for ${slug}, removed from Coming Soon`);
-}
-
-function formatDate(dateStr) {
-  const d = new Date(dateStr + 'T00:00:00Z');
-  return d.toLocaleDateString('en-US', {
-    year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'
-  });
-}
-
-function formatDateForHub(dateStr) {
-  const d = new Date(dateStr + 'T00:00:00Z');
-  return d.toLocaleDateString('en-GB', {
-    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
-  });
-}
-
-// ---------------------------------------------------------------------------
-// 5. Run post-publish scripts
+// 4. Run post-publish scripts (the guides hub is rebuilt by build_guides_hub.js, see main)
 // ---------------------------------------------------------------------------
 
 function runPostPublishScripts() {
@@ -366,11 +321,13 @@ function updateHtmlSitemap(slug, title) {
 // ---------------------------------------------------------------------------
 
 function main() {
-  // Allow date override via CLI arg: node auto-publish.js 2026-04-05
-  const dateOverride = process.argv[2] || null;
+  // Allow date override via CLI arg: node auto-publish.js 2026-04-05 [--dry-run]
+  const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run');
+  const dateOverride = args.find(a => /^\d{4}-\d{2}-\d{2}$/.test(a)) || null;
   const targetDate = dateOverride || today();
 
-  log(`Checking schedule for ${targetDate}...`);
+  log(`Checking schedule for pending guides due on or before ${targetDate}...`);
 
   if (!fs.existsSync(SCHEDULE_FILE)) {
     log('No publish-schedule.json found, exiting');
@@ -378,14 +335,23 @@ function main() {
   }
 
   const scheduleData = JSON.parse(readFile(SCHEDULE_FILE));
-  const toPublish = getScheduledForToday(scheduleData.schedule, targetDate);
+  const toPublish = getDue(scheduleData.schedule, targetDate);
+  const next = scheduleData.schedule
+    .filter(x => x.status === 'pending' && x.date > targetDate)
+    .sort((a, b) => a.date.localeCompare(b.date))[0];
 
   if (toPublish.length === 0) {
-    log('Nothing scheduled for today. Exiting.');
+    log(`Nothing due. Next pending: ${next ? `${next.slug} on ${next.date}` : 'none'}. Exiting.`);
     process.exit(0);
   }
 
-  log(`Found ${toPublish.length} guide(s) to publish: ${toPublish.map(g => g.slug).join(', ')}`);
+  log(`Found ${toPublish.length} guide(s) due: ${toPublish.map(g => `${g.slug} (${g.date})`).join(', ')}`);
+  const overdue = toPublish.filter(g => g.date < targetDate);
+  if (overdue.length) log(`Catching up ${overdue.length} overdue guide(s) from missed runs`);
+  if (dryRun) {
+    log('--dry-run: nothing changed.');
+    process.exit(0);
+  }
 
   const interlinking = scheduleData.interlinking?.guide_links || {};
 
@@ -403,18 +369,22 @@ function main() {
     // Step 3: Add interlinks FROM existing pages
     addLinksFromExistingPages(slug, guideConfig, scheduleData.schedule);
 
-    // Step 4: Update guides hub
-    updateGuidesHub(slug, entry);
-
-    // Step 5: Update HTML sitemap
+    // Step 4: Update HTML sitemap
     updateHtmlSitemap(slug, title);
 
-    // Step 6: Mark as published
+    // Step 5: Mark as published
     markAsPublished(scheduleData, slug);
   }
 
+  // Step 6: Rebuild the guides hub from every live guide (throws if it cannot)
+  guidesHub.build({ log });
+
   // Step 7: Run sitemap, schema, redirects
   runPostPublishScripts();
+
+  if (process.env.GITHUB_OUTPUT) {
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, `slugs=${toPublish.map(g => g.slug).join(', ')}\n`);
+  }
 
   log('\n========== All done! ==========');
   log(`Published: ${toPublish.map(g => g.slug).join(', ')}`);

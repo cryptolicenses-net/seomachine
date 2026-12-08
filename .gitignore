@@ -117,3 +117,6 @@ google-analytics-credentials.json
 # output/ is served as-is: never commit repo internals into it
 output/.github/
 output/.wrangler/
+
+# deploy staging dir built by stage_site.js
+_deploy/

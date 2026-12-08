@@ -27,7 +27,7 @@ jobs:
           node auto-publish.js
           if git diff --quiet && git diff --cached --quiet; then
             echo "published=false" >> $GITHUB_OUTPUT
-            echo "No guides scheduled for today"
+            echo "No guides due (pending with date <= today)"
           else
             echo "published=true" >> $GITHUB_OUTPUT
             echo "Guide(s) published!"
@@ -39,12 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          SLUG=$(node -e "
-            const s = require('./publish-schedule.json');
-            const today = new Date().toISOString().slice(0,10);
-            const published = s.schedule.filter(x => x.date === today && x.status === 'published');
-            console.log(published.map(x => x.slug).join(', '));
-          ")
+          SLUG="${{ steps.publish.outputs.slugs }}"
           git commit -m "Publish guide: ${SLUG}
 
           Auto-published by GitHub Actions schedule.
@@ -54,12 +49,13 @@ jobs:
         if: steps.publish.outputs.published == 'true'
         run: git push
 
-      - name: Check deploy dir for secrets
+      - name: Stage site files and check them for secrets
         if: steps.publish.outputs.published == 'true'
         run: |
-          # output/ is served as-is: keep workflow files and wrangler caches out of it
-          rm -rf output/.github output/.wrangler
-          python3 "$GITHUB_WORKSPACE/.github/secret-gate.py" output
+          # deploy only real site files (allowlist), never notes/scripts/templates left in output/
+          node stage_site.js output _deploy
+          node build_guides_hub.js --check
+          python3 "$GITHUB_WORKSPACE/.github/secret-gate.py" _deploy
 
       - name: Deploy to Cloudflare Pages
         if: steps.publish.outputs.published == 'true'
@@ -67,4 +63,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy output --project-name=cryptolicenses-net --branch=master --commit-dirty=true
+          command: pages deploy _deploy --project-name=cryptolicenses-net --branch=master --commit-dirty=true
