@@ -1,5 +1,15 @@
 {
   "version": 1,
-  "include": ["/api/*", "/.github/*", "/.wrangler/*"],
+  "include": [
+    "/api/*",
+    "/.github/*",
+    "/.wrangler/*",
+    "/templates/*",
+    "/ASSET-CREDITS.md",
+    "/spread-sitemap-dates.mjs",
+    "/podcast-ads-guide-2025.md",
+    "/podcast-advertising-complete-guide.md",
+    "/podcast-advertising-rewrite-2025.md"
+  ],
   "exclude": []
 }
