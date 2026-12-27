@@ -359,6 +359,18 @@
       "slug": "economic-substance-requirements-for-crypto-companies-office-staff-directors",
       "title": "Economic Substance Requirements for Crypto Companies: Office, Staff and Directors by Jurisdiction",
       "status": "pending"
+    },
+    {
+      "date": "2027-05-30",
+      "slug": "wyoming-for-crypto-spdi-bank-charter-and-dao-llc",
+      "title": "Wyoming for Crypto: SPDI Bank Charter and DAO LLC Explained",
+      "status": "pending"
+    },
+    {
+      "date": "2027-06-06",
+      "slug": "crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia",
+      "title": "Crypto Regulation in Latin America: Argentina, Brazil, Mexico and Colombia",
+      "status": "pending"
     }
   ],
   "interlinking": {
@@ -1375,6 +1387,43 @@
         "keywords_to_anchor": {
           "substance requirements": "/guides/economic-substance-requirements-for-crypto-companies-office-staff-directors/",
           "economic substance requirements crypto": "/guides/economic-substance-requirements-for-crypto-companies-office-staff-directors/"
+        }
+      },
+      "wyoming-for-crypto-spdi-bank-charter-and-dao-llc": {
+        "related_guides": [
+          "what-is-msb-license",
+          "what-is-crypto-custody-license"
+        ],
+        "related_pages": [
+          "/corporate-services/surety-bonds/",
+          "/crypto-licenses/americas/usa/",
+          "/guides/crypto-friendly-banks-guide/"
+        ],
+        "keywords_to_anchor": {
+          "Wyoming's act does not apply to virtual currency": "/guides/wyoming-for-crypto-spdi-bank-charter-and-dao-llc/",
+          "Special Purpose Depository Institution": "/guides/wyoming-for-crypto-spdi-bank-charter-and-dao-llc/",
+          "wyoming cryptocurrency license": "/guides/wyoming-for-crypto-spdi-bank-charter-and-dao-llc/"
+        }
+      },
+      "crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia": {
+        "related_guides": [
+          "what-is-fatf-travel-rule",
+          "what-is-vasp",
+          "crypto-tax-by-country"
+        ],
+        "related_pages": [
+          "/regulation/map/",
+          "/crypto-licenses/americas/costa-rica/",
+          "/regulation/news/trends/"
+        ],
+        "keywords_to_anchor": {
+          "own emerging frameworks": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+          "Latin America's most crypto-friendly jurisdictions": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+          "designing their own frameworks": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+          "crypto regulation in latin america": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+          "argentina crypto license requirements": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+          "argentina crypto license": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+          "Latin American crypto rules compared": "/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/"
         }
       }
     }

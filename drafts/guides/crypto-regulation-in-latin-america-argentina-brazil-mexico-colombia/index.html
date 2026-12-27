@@ -1,0 +1,841 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Regulation in Latin America: Four Markets Compared</title>
+    <meta name="description" content="Crypto regulation in Latin America: who authorises providers in Argentina, Brazil, Mexico and Colombia, with capital, AML duties and dates for 2027.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/">
+    <meta property="og:title" content="Crypto Regulation in Latin America: Four Markets Compared">
+    <meta property="og:description" content="Crypto regulation in Latin America: who authorises providers in Argentina, Brazil, Mexico and Colombia, with capital, AML duties and dates for 2027.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/bitcoin-gold-coin-single-glowing.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);overflow-wrap:anywhere;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Crypto Regulation in Latin America",
+     "item": "https://cryptolicenses.net/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/#article",
+   "headline": "Crypto Regulation in Latin America: Argentina, Brazil, Mexico and Colombia",
+   "description": "Crypto regulation in Latin America: who authorises providers in Argentina, Brazil, Mexico and Colombia, with capital, AML duties and dates for 2027.",
+   "url": "https://cryptolicenses.net/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/",
+   "datePublished": "2027-06-06",
+   "dateModified": "2027-06-06",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/bitcoin-gold-coin-single-glowing.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is crypto legal in Latin America?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no single answer. Argentina and Brazil regulate service providers directly, Mexico restricts what financial institutions may offer and applies AML law to others, and Colombia treats virtual assets as unregulated while requiring intelligence reports. Check the exact activity you plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which of these four countries has the most developed licence regime?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Brazil has the most formal one in 2027: central bank authorisation, defined classes of provider, capital components and prudential rules. Argentina also has a detailed regime built on a CNV register with five categories. Mexico and Colombia offer nothing comparable for client-facing crypto services."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to register to run a crypto exchange in Argentina?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Exchange between virtual assets and fiat money is category 1 of the CNV register, and you must be on it to run that business from Argentina. A company incorporated abroad also registers when it has one of the listed points of contact with the country."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the minimum capital for a PSAV in Argentina?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "CNV General Resolution 1172 of 2026 sets a minimum net worth in US dollar equivalent: USD 150,000 for categories 1, 2 and 4, USD 75,000 for category 3 and USD 35,000 for category 5. Half applies below USD 2,500,000 over twelve months, transacted in categories 1 to 3 or held in category 4."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a foreign exchange serve Argentine residents without registering?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not if it has a point of contact as the CNV rules define it. One trigger is Argentine business above 20% of the total volume in registrable activities, and others are listed too. A firm using local domains, partners or targeted marketing should review its position before accepting residents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the minimum capital for a crypto provider in Brazil?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No single headline figure applies. Joint Resolution 14 of 2025 combines a cost component of BRL 2,000,000 for each activity category with activity components, such as BRL 3,000,000 for custody and BRL 5,000,000 for intermediation. The amounts are phased in up to the end of 2027."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an existing Brazilian provider still apply for authorisation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The window for firms already operating ran for 270 days from 2 February 2026 and has closed. Anyone who did not file had to stop within 30 days of that date. A business entering the market now needs authorisation before it provides services."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Mexican banks offer crypto to their customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Under Banco de México's Circular 4/2019, banks and fintech institutions may use virtual assets only for internal operations, with prior central bank authorisation. They are not authorised to offer customers exchange, transmission or custody directly, and virtual assets are not legal tender in Mexico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Colombia issue a crypto licence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The Superintendencia Financiera says it does not authorise virtual asset business. Providers still report suspicious transactions and monthly transaction data to the UIAF. A bill filed in December 2026 would create a framework, but it was a proposal in committee, not law."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When does Brazil's Travel Rule apply in full?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "BCB Resolution 520 already contains the requirement, and compliance becomes mandatory for all authorised providers from 2 February 2028. Originator information passes from the sending institution to the receiving one, so messaging and data storage belong in the build of any Brazilian operation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Argentina already enforce the Travel Rule?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. UIF Resolution 49/2024 requires providers to identify originator and beneficiary on covered transfers. It sits beside other AML duties: a compliance officer and a deputy, UIF registration after CNV registration, and records kept for at least ten years."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Panama a licensed option for serving these markets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Panama's securities regulator has stated that no rule governs virtual currency activity, so there is no crypto licence to obtain there. A Panamanian company does not replace Argentine registration, Brazilian authorisation or Mexican AML listing where those apply to your customers and activity."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}main .gd-table .jx-table{display:table;max-width:none;overflow:visible;margin-top:0;min-width:520px}@media(min-width:1101px){nav.toc-col{display:block}}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Crypto Regulation in Latin America</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/bitcoin-gold-coin-single-glowing.jpg" alt="Single gold bitcoin coin with a warm glow" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">Regional guide</div>
+<h1 class="hero-h1">Crypto Regulation in Latin America: Argentina, Brazil, Mexico and Colombia</h1>
+<p class="hero-intro">This guide is for founders and compliance leads deciding where to set up, or whether they can serve customers there. It compares the four countries as their rules stand in June 2027 and marks what is still only a proposal.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~12 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>June 2027</div>
+<div class="hero-meta-item"><span>Category</span>Jurisdictions</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#which-authorisation-does-each-country-require">Which authorisation does each country require?</a></li>
+<li class="toc-item"><a href="#argentina-how-does-cnv-registration-work">Argentina: how does CNV registration work?</a></li>
+<li class="toc-item"><a href="#brazil-central-bank-authorisation-since-2026">Brazil: central bank authorisation since 2026</a></li>
+<li class="toc-item"><a href="#mexico-what-may-banks-fintechs-and-other-firms-do">Mexico: what may banks, fintechs and other firms do?</a></li>
+<li class="toc-item"><a href="#colombia-no-licence-but-reporting-duties">Colombia: no licence, but reporting duties</a></li>
+<li class="toc-item"><a href="#how-does-the-travel-rule-compare">How does the Travel Rule compare?</a></li>
+<li class="toc-item"><a href="#what-must-providers-report-for-tax">What must providers report for tax?</a></li>
+<li class="toc-item"><a href="#where-do-el-salvador-and-panama-fit">Where do El Salvador and Panama fit?</a></li>
+<li class="toc-item"><a href="#which-market-should-you-prioritise">Which market should you prioritise?</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>Crypto regulation in Latin America has no single rulebook. In 2027 Argentina registers virtual asset service providers with its securities commission, and Brazil requires prior authorisation from its central bank. Mexico keeps financial institutions from offering crypto to clients and applies anti-money laundering duties to other businesses. Colombia issues no crypto licence, yet providers there still report to the financial intelligence unit.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>Argentina registers providers with the CNV in five categories, with published net worth minimums and a branch option for foreign groups.</li><li>In Brazil, operating without central bank authorisation is no longer an option for firms that missed the filing window opened in 2026.</li><li>A Mexican fintech authorisation does not let a firm sell crypto to clients, while other exchange businesses carry anti-money laundering duties.</li><li>Colombia has no crypto licence, but service providers still send suspicious and transaction reports to the financial intelligence unit.</li><li>Argentina applies the Travel Rule now, and Brazil makes it mandatory for all authorised providers from February 2028.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">2 Feb 2026</div><div class="ig-stat-label">Brazil central bank rules start</div></div>
+<div class="ig-stat"><div class="ig-stat-value">20%</div><div class="ig-stat-label">Argentine volume trigger</div></div>
+<div class="ig-stat"><div class="ig-stat-value">2 Feb 2028</div><div class="ig-stat-label">Brazil Travel Rule mandatory</div></div>
+<div class="ig-stat"><div class="ig-stat-value">210 UMA</div><div class="ig-stat-label">Mexico AML notice threshold</div></div>
+<div class="ig-stat"><div class="ig-stat-value">USD 150</div><div class="ig-stat-label">Colombia single report floor</div></div>
+<div class="ig-stat"><div class="ig-stat-value">BRL 35,000</div><div class="ig-stat-label">Brazil monthly user threshold</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published June 2027.</p>
+</section>
+
+<section class="guide-section" id="which-authorisation-does-each-country-require">
+<div class="section-label">Section 1: Comparison</div>
+<h2 class="section-h2">Which authorisation does each country require?</h2>
+<div class="prose">
+<p>Start with what you would actually be applying for, because it differs in kind. Argentina runs a register, Brazil an authorisation regime, Mexico an AML listing for non-financial firms, and Colombia a reporting duty without a licence.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Point</th><th scope="col">Argentina</th><th scope="col">Brazil</th><th scope="col">Mexico</th><th scope="col">Colombia</th></tr></thead>
+<tbody>
+<tr><td>Authority</td><td>CNV, with the UIF for AML</td><td>Banco Central do Brasil</td><td>CNBV and Banco de México for institutions; SAT for AML listing</td><td>UIAF for AML reports; no licensing authority</td></tr>
+<tr><td>Core instrument</td><td>Law 27.739; CNV General Resolution 1172/2026</td><td>Law 14.478 of 2022; BCB Resolutions 519 to 521</td><td>Fintech Law of 2018; Circular 4/2019; AML law</td><td>UIAF Resolution 314 of 2021</td></tr>
+<tr><td>What you need</td><td>Registration as a PSAV</td><td>Prior authorisation</td><td>SAT listing as a vulnerable activity (non-financial firms)</td><td>No licence exists</td></tr>
+<tr><td>Minimum capital</td><td>USD 150,000, 75,000 or 35,000 by category</td><td>Built from cost and activity components</td><td>Not part of the AML duties below</td><td>No licence, so no licensing capital</td></tr>
+<tr><td>Local entity</td><td>Company in Argentina or registered branch</td><td>Limitada or sociedade anônima in Brazil</td><td>Mexican sociedad anónima for a fintech institution</td><td>No licensing entity rule</td></tr>
+<tr><td>Foreign providers</td><td>Must register if they have Argentine points of contact</td><td>Authorised firms need a Brazilian head office; those targeting Brazil report for tax</td><td>AML rule covers dealings with Mexican citizens from abroad</td><td>UIAF duty applies to services provided in Colombia</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/crypto-regulation-in-latin-america-argentina-brazil-mexico-colombia.webp" alt="Crypto Rules in Four Latin American Markets: Argentina net worth, categories 1, 2 and 4 USD 150,000; Brazil cost component per activity category BRL 2,000,000; Mexico monthly AML notice threshold 210 UMA; Colombia single transaction report floor USD 150; Brazil Travel Rule fully mandatory 2 Feb 2028" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>Key figures in force or adopted, as of June 2027</figcaption></figure>
+<div class="prose">
+<p>For the wider picture, see our overview of <a href="/crypto-licenses/americas/">crypto licences across the Americas</a> and the page on <a href="/crypto-licenses/latam/">Latin America crypto licensing</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="argentina-how-does-cnv-registration-work">
+<div class="section-label">Section 2: Argentina</div>
+<h2 class="section-h2">Argentina: how does CNV registration work?</h2>
+<div class="prose">
+<p>Argentina defines virtual asset service providers, known locally as PSAV, in Law 27.739, published in the official gazette on 15 March 2024. Under Article 37 of that law, the National Securities Commission (CNV) keeps the register. The detailed regime arrived with CNV General Resolution 1058/2025. General Resolution 1172 of 14 October 2026 then replaced the whole PSAV chapter of the CNV rules, with effect from 16 October 2026.</p>
+<h3>Categories and capital</h3>
+<p>The register has five categories, sorted by activity. Category 1 covers exchange between virtual assets and fiat money, category 4 covers custody or administration, and category 5 covers financial services connected with an issuer's offer or sale of a virtual asset. Individuals may work only in categories 1 and 2.</p>
+<p>Minimum net worth under General Resolution 1172 of 2026 depends on the category:</p>
+<ul><li>Categories 1, 2 and 4 need USD 150,000.</li><li>Category 3 needs USD 75,000.</li><li>Category 5 needs USD 35,000.</li></ul>
+<p>The same 2026 resolution asks for only 50% of the amount from smaller firms. The limit is USD 2,500,000 over 12 months, measured as volume transacted for categories 1 to 3 and volume held in custody for category 4.</p>
+<h3>Local presence and foreign providers</h3>
+<p>A local company acting as a provider must be a sociedad anónima or a limited liability company (SRL). A foreign group can form an Argentine company under the General Companies Law or register a branch. A legal entity's institutional website needs a .ar domain.</p>
+<p>A provider incorporated abroad must register when it has one of the points of contact listed in the rules. One of them, under the 2026 text, is Argentine business above 20% of the firm's total volume in the registrable activities. Our page on <a href="/crypto-licenses/americas/argentina/">Argentina CNV registration</a> covers the filing side.</p>
+<h3>Reporting, proof of reserves and sanctions</h3>
+<p>Since 1 November 2026, General Resolution 1172 has required a monthly report to the CNV within 15 days of the end of each calendar month. Custody providers in category 4 must also publish proof of reserves on their website or app. Sanctions come from the capital markets regime, and the CNV may also seek the immediate blocking of a website address and user name.</p>
+</div>
+</section>
+
+<section class="guide-section" id="brazil-central-bank-authorisation-since-2026">
+<div class="section-label">Section 3: Brazil</div>
+<h2 class="section-h2">Brazil: central bank authorisation since 2026</h2>
+<div class="prose">
+<p>Brazil's framework statute is Law 14.478 of 21 December 2022. It lets providers operate only with prior federal authorisation, and Decree 11.563 of 2023 made the Banco Central do Brasil the authority that regulates, authorises and supervises them. The operating detail sits in BCB Resolutions 519, 520 and 521, in force since 2 February 2026.</p>
+<p>A provider is a legal person that performs one of the listed virtual asset services on behalf of third parties. BCB Resolution 520 of 2025 sorts authorised firms into three classes: intermediary, custodian and broker (corretora). Each must be a limitada or a sociedade anônima, keep its head office and administration in Brazil, and have at least three directors or administrators answerable to the central bank.</p>
+<h3>Deadlines that have already passed</h3>
+<p>Firms that were already operating had 270 days from 2 February 2026 to apply, under Resolution 520. Those that did not file had to stop providing virtual asset services within 30 days after that period ended. Since 6 November 2026, financial and payment institutions have been barred from dealing with unauthorised providers.</p>
+<h3>Capital and prudential rules</h3>
+<p>Capital is calculated, not picked from a single number. Under Joint Resolution 14 of 2025, the cost component is BRL 2,000,000 multiplied by the number of activity categories. Activity components come on top, such as BRL 3,000,000 for custody and administration and BRL 5,000,000 for intermediation, under the same 2025 text. The increase is being phased in from 1 July 2026 to 31 December 2027, so the amount a firm must hold in mid 2027 is still on its way up. Prudential requirements under BCB Resolution 580 have applied to these firms since 1 January 2027.</p>
+<p>Foreign exchange rules also reach crypto. BCB Resolution 521 of 2025 places the purchase, sale or exchange of fiat-referenced virtual assets inside the foreign exchange market. It also limits an international payment or transfer in virtual assets to USD 100,000 where the counterparty is not an institution authorised to operate in that market. Fraud using virtual assets carries 4 to 8 years in prison and a fine under Law 14.478 of 2022.</p>
+<p>See <a href="/crypto-licenses/americas/brazil/">Brazil Central Bank authorisation</a> for the application itself.</p>
+</div>
+</section>
+
+<section class="guide-section" id="mexico-what-may-banks-fintechs-and-other-firms-do">
+<div class="section-label">Section 4: Mexico</div>
+<h2 class="section-h2">Mexico: what may banks, fintechs and other firms do?</h2>
+<div class="prose">
+<p>In Mexico the word licence misleads easily. The Fintech Law of 9 March 2018 requires financial technology institutions (ITF) to obtain authorisation from the National Banking and Securities Commission (CNBV). An ITF must be a Mexican sociedad anónima. Presenting yourself to the public as one without authorisation carries one to six years in prison and a fine of 5,000 to 150,000 UMA, the statutory unit used to set fines, under the same 2018 law.</p>
+<p>That authorisation does not open a client-facing crypto business. Banco de México's Circular 4/2019 allows these institutions and banks to use virtual assets only in internal operations, with the central bank's prior authorisation. It gives no authorisation for them to offer clients exchange, transmission or custody directly. An official statement of 28 June 2021 repeated that financial institutions were not authorised to offer virtual asset operations to the public, and that virtual assets are not legal tender.</p>
+<p>For everyone else, the main hook is anti-money laundering law. Offering virtual asset exchange habitually and professionally, outside the financial institutions, is a "vulnerable activity". The duty reaches operations with Mexican citizens carried out from another jurisdiction. The firm must be listed in the SAT tax service's register of vulnerable activities and file a monthly notice by the 17th of the following month, where the 210 UMA threshold in SAT guidance is met.</p>
+<p>Since a 2025 reform, the law also asks for precise information about the originator and recipient of virtual asset operations. The detail depends on general rules that had to be updated within twelve months of 16 July 2025. The highest band of AML fines under that reform runs from 10,000 to 65,000 UMA, or from 10% to 100% of the value of the transaction.</p>
+</div>
+</section>
+
+<section class="guide-section" id="colombia-no-licence-but-reporting-duties">
+<div class="section-label">Section 5: Colombia</div>
+<h2 class="section-h2">Colombia: no licence, but reporting duties</h2>
+<div class="prose">
+<p>Colombia's financial supervisor, the Superintendencia Financiera, states that it does not regulate, supervise, endorse or authorise virtual asset business. It describes virtual assets as currently unregulated and says no supervised entity is authorised to custody, invest in, intermediate or operate with them. The peso is the only legal tender.</p>
+<p>The absence of a licence is not a free hand. UIAF Resolution 314 of 15 December 2021 obliges companies and individuals who provide virtual asset services in Colombia to report to the financial intelligence unit. Suspicious transaction reports go immediately through the SIREL online system. Transaction reports go monthly: single transactions of USD 150 or more and multiple transactions adding up to USD 450 or more, measured under the 2021 resolution. Reporting began on 1 July 2022 after an extension.</p>
+<p>The tax side is moving too. DIAN treats crypto assets as intangible assets, and its Resolution 000240 of 24 December 2025 added a chapter on information exchange by crypto service providers.</p>
+<p>A licensing statute is still only a proposal. A bill filed on 25 February 2025 was archived and never became law. A new one, 545/2026C, was filed on 10 December 2026 and went to committee. It would set the rules under which the government and the Superintendencia Financiera could regulate these activities.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-does-the-travel-rule-compare">
+<div class="section-label">Section 6: Travel Rule</div>
+<h2 class="section-h2">How does the Travel Rule compare?</h2>
+<div class="prose">
+<p>The Travel Rule is the requirement that information about the sender and recipient travels with a transfer.</p>
+<p>In Argentina it is in force. UIF Resolution 49/2024, the AML rulebook for PSAVs, requires firms to identify both originator and beneficiary on covered transfers. The same resolution calls for a compliance officer and a deputy, records kept for at least 10 years from the date of each operation, and UIF registration within 30 days after CNV registration.</p>
+<p>Brazil has adopted the rule in BCB Resolution 520, Article 44, which has the sending provider pass originator data to the receiving institution. Full compliance becomes mandatory for all authorised providers from 2 February 2028.</p>
+<p>Mexico carries its own data duty in AML law, described above. In all three markets a working <a href="/corporate-services/aml-kyc/">AML and KYC programme</a> has to capture counterparty data at onboarding and at each transfer.</p>
+</div>
+</section>
+
+<section class="guide-section" id="what-must-providers-report-for-tax">
+<div class="section-label">Section 7: Tax data</div>
+<h2 class="section-h2">What must providers report for tax?</h2>
+<div class="prose">
+<p>Tax authorities want transaction data too, and Argentina and Brazil set numeric thresholds.</p>
+<p>In Argentina, the tax agency ARCA's General Resolution 5804/2025, in force since 24 December 2025, extends an information regime to platforms that move assets for residents and non-residents, including payment service providers. A user is reported when monthly inflows, outflows or the closing balance reach ARS 50,000,000 for individuals or ARS 30,000,000 for legal persons, under the 2025 resolution.</p>
+<p>In Brazil, the DeCripto declaration replaced the earlier reporting model from July 2026. Foreign providers that direct their activity to the Brazilian market must report. Users who trade without a Brazilian exchange report when the month's value exceeds BRL 35,000, raised from BRL 30,000 by the 2025 rules.</p>
+<p>For the accounting side, see our note on <a href="/crypto-accounting/tax/">crypto tax reporting</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="where-do-el-salvador-and-panama-fit">
+<div class="section-label">Section 8: Neighbours</div>
+<h2 class="section-h2">Where do El Salvador and Panama fit?</h2>
+<div class="prose">
+<p>El Salvador runs a dedicated registration for digital asset providers. The fee set by decree is a once-only 15 minimum wages of the commerce and services sector, followed by an annual renewal of 10. See <a href="/crypto-licenses/latam/el-salvador/">El Salvador digital asset registration</a> for the route.</p>
+<p>Panama is different. In Opinion 05-2023, its securities regulator stated that no rule regulates virtual currency activity, and the country has no crypto licensing law. A Panamanian company can exist, but that does not make it a licensed crypto business, and it gives no permission to serve Argentine, Brazilian or Mexican customers.</p>
+</div>
+</section>
+
+<section class="guide-section" id="which-market-should-you-prioritise">
+<div class="section-label">Section 9: Choosing</div>
+<h2 class="section-h2">Which market should you prioritise?</h2>
+<div class="prose">
+<p>Work backwards from your customers. For Brazil, authorisation is unavoidable, so capital, three directors and a local head office belong in the budget from the first day. Argentina asks for registration, with net worth set by category and halved for smaller firms in categories 1 to 4.</p>
+<p>In Mexico, a non-financial exchange business works under the AML regime, while banks and fintech institutions are not authorised to sell crypto to clients. In Colombia the reporting duties apply without any licence, though the bill filed in December 2026 shows this may change.</p>
+<p>A short checklist before you commit:</p>
+<ul><li>Where are your customers, and do you target them through local domains, partners or advertising?</li><li>Which activities do you perform: exchange, transfer, custody or issuer services?</li><li>Who will be your local directors and compliance officer?</li><li>Can your systems send and receive originator and beneficiary data?</li></ul>
+<p>If your group also operates further afield, compare <a href="/guides/crypto-regulation-usa-vs-eu-vs-uk/">how the US, EU and UK regulate crypto</a>.</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">Is crypto legal in Latin America?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>There is no single answer. Argentina and Brazil regulate service providers directly, Mexico restricts what financial institutions may offer and applies AML law to others, and Colombia treats virtual assets as unregulated while requiring intelligence reports. Check the exact activity you plan.</p></div></div>
+<div class="faq-item"><button class="faq-q">Which of these four countries has the most developed licence regime?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Brazil has the most formal one in 2027: central bank authorisation, defined classes of provider, capital components and prudential rules. Argentina also has a detailed regime built on a CNV register with five categories. Mexico and Colombia offer nothing comparable for client-facing crypto services.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do I need to register to run a crypto exchange in Argentina?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes. Exchange between virtual assets and fiat money is category 1 of the CNV register, and you must be on it to run that business from Argentina. A company incorporated abroad also registers when it has one of the listed points of contact with the country.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the minimum capital for a PSAV in Argentina?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>CNV General Resolution 1172 of 2026 sets a minimum net worth in US dollar equivalent: USD 150,000 for categories 1, 2 and 4, USD 75,000 for category 3 and USD 35,000 for category 5. Half applies below USD 2,500,000 over twelve months, transacted in categories 1 to 3 or held in category 4.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can a foreign exchange serve Argentine residents without registering?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Not if it has a point of contact as the CNV rules define it. One trigger is Argentine business above 20% of the total volume in registrable activities, and others are listed too. A firm using local domains, partners or targeted marketing should review its position before accepting residents.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the minimum capital for a crypto provider in Brazil?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No single headline figure applies. Joint Resolution 14 of 2025 combines a cost component of BRL 2,000,000 for each activity category with activity components, such as BRL 3,000,000 for custody and BRL 5,000,000 for intermediation. The amounts are phased in up to the end of 2027.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can an existing Brazilian provider still apply for authorisation?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The window for firms already operating ran for 270 days from 2 February 2026 and has closed. Anyone who did not file had to stop within 30 days of that date. A business entering the market now needs authorisation before it provides services.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can Mexican banks offer crypto to their customers?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No. Under Banco de México's Circular 4/2019, banks and fintech institutions may use virtual assets only for internal operations, with prior central bank authorisation. They are not authorised to offer customers exchange, transmission or custody directly, and virtual assets are not legal tender in Mexico.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does Colombia issue a crypto licence?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No. The Superintendencia Financiera says it does not authorise virtual asset business. Providers still report suspicious transactions and monthly transaction data to the UIAF. A bill filed in December 2026 would create a framework, but it was a proposal in committee, not law.</p></div></div>
+<div class="faq-item"><button class="faq-q">When does Brazil's Travel Rule apply in full?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>BCB Resolution 520 already contains the requirement, and compliance becomes mandatory for all authorised providers from 2 February 2028. Originator information passes from the sending institution to the receiving one, so messaging and data storage belong in the build of any Brazilian operation.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does Argentina already enforce the Travel Rule?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes. UIF Resolution 49/2024 requires providers to identify originator and beneficiary on covered transfers. It sits beside other AML duties: a compliance officer and a deputy, UIF registration after CNV registration, and records kept for at least ten years.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is Panama a licensed option for serving these markets?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No. Panama's securities regulator has stated that no rule governs virtual currency activity, so there is no crypto licence to obtain there. A Panamanian company does not replace Argentine registration, Brazilian authorisation or Mexican AML listing where those apply to your customers and activity.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/348986/20261015" target="_blank" rel="nofollow noopener noreferrer">Boletín Oficial: CNV General Resolution 1172/2026</a></li>
+<li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/322539/20250314" target="_blank" rel="nofollow noopener noreferrer">Boletín Oficial: CNV General Resolution 1058/2025</a></li>
+<li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/305109/20240325" target="_blank" rel="nofollow noopener noreferrer">Boletín Oficial: UIF Resolution 49/2024</a></li>
+<li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/336723/20251224" target="_blank" rel="nofollow noopener noreferrer">Boletín Oficial: ARCA General Resolution 5804/2025</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil%5F03/%5Fato2019-2022/2022/lei/l14478.htm" target="_blank" rel="nofollow noopener noreferrer">Planalto: Law 14.478 of 2022</a></li>
+<li><a href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=520" target="_blank" rel="nofollow noopener noreferrer">Banco Central do Brasil: Resolution BCB 520</a></li>
+<li><a href="https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=521" target="_blank" rel="nofollow noopener noreferrer">Banco Central do Brasil: Resolution BCB 521</a></li>
+<li><a href="https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&amp;p2=14" target="_blank" rel="nofollow noopener noreferrer">Banco Central do Brasil: Joint Resolution 14</a></li>
+<li><a href="https://www.bcb.gov.br/detalhenoticia/21192/nota" target="_blank" rel="nofollow noopener noreferrer">Banco Central do Brasil: prudential framework for virtual asset firms</a></li>
+<li><a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/novembro/receita-federal-atualiza-regulamentacao-de-criptoativos-para-adapta-la-ao-padrao-internacional" target="_blank" rel="nofollow noopener noreferrer">Ministério da Fazenda: DeCripto rules</a></li>
+<li><a href="https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo120920.html" target="_blank" rel="nofollow noopener noreferrer">Orden Jurídico Nacional: Fintech Law</a></li>
+<li><a href="https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-4-2019/%7BACDFD34F-1226-1893-52EE-D87A28645384%7D.pdf" target="_blank" rel="nofollow noopener noreferrer">Banco de México: Circular 4/2019</a></li>
+<li><a href="https://www.sat.gob.mx/minisitio/ActividadesVulnerables/documentos/Formatos/Fraccion%5FXVI/folleto.pdf" target="_blank" rel="nofollow noopener noreferrer">SAT: vulnerable activity guide for virtual assets</a></li>
+<li><a href="https://stjsonora.gob.mx/reformas/CODIGO%20PENAL%20FEDERAL.pdf" target="_blank" rel="nofollow noopener noreferrer">Federal Criminal Code and related reforms, including the AML law</a></li>
+<li><a href="https://www.superfinanciera.gov.co/publicaciones/10103299/innovasfcelhub-10103299/" target="_blank" rel="nofollow noopener noreferrer">Superintendencia Financiera: virtual assets position</a></li>
+<li><a href="https://www.uiaf.gov.co/Reportes-a-proveedores-de-activos-virtuales" target="_blank" rel="nofollow noopener noreferrer">UIAF: reports for virtual asset providers</a></li>
+<li><a href="https://www.dian.gov.co/normatividad/Publicaciones-Juridicas/BoletinesTributarios/12-Boletin-TAC-diciembre-2025.pdf" target="_blank" rel="nofollow noopener noreferrer">DIAN: tax bulletin December 2025</a></li>
+<li><a href="https://www.camara.gov.co/regulacion-de-mercado-y-proveedores-de-servicios-virtuales" target="_blank" rel="nofollow noopener noreferrer">Cámara de Representantes: virtual asset market bill</a></li>
+<li><a href="https://www.asamblea.gob.sv/sites/default/files/documents/decretos/DF838BDA-28C0-417E-8B69-CA3FB8536FA1.pdf" target="_blank" rel="nofollow noopener noreferrer">Asamblea Legislativa de El Salvador: digital asset decree</a></li>
+<li><a href="https://supervalores.gob.pa/files/Opiniones/V5-OPINIONES-DE-LA-SMV-Guia-al-18-junio-2025.pdf" target="_blank" rel="nofollow noopener noreferrer">Superintendencia del Mercado de Valores de Panamá: opinions guide</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Choosing a Jurisdiction?</h3><p>Tell us about your model and your markets. We will compare the jurisdictions that fit and what each regulator expects.</p><a href="/contact/?topic=jurisdiction" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">2 Feb 2026</div><div style="font-size:.78rem;color:var(--muted)">Brazil central bank rules start</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">20%</div><div style="font-size:.78rem;color:var(--muted)">Argentine volume trigger</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">2 Feb 2028</div><div style="font-size:.78rem;color:var(--muted)">Brazil Travel Rule mandatory</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">210 UMA</div><div style="font-size:.78rem;color:var(--muted)">Mexico AML notice threshold</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/guides/what-is-fatf-travel-rule/">What Is the FATF Travel Rule? Crypto Compliance Explained (2026)</a></li>
+<li><a href="/guides/what-is-vasp/">What Is a VASP? Definition &amp; Types</a></li>
+<li><a href="/regulation/map/">Global Crypto Regulation Map</a></li>
+<li><a href="/guides/crypto-tax-by-country/">Crypto Tax by Country: Zero-Tax &amp; Low-Tax Jurisdictions (2026)</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Choosing a Jurisdiction?</h2>
+      <p class="cta-lead">Tell us about your model and your markets. We will compare the jurisdictions that fit and what each regulator expects. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>
