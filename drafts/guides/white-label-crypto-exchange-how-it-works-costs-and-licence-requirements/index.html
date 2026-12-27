@@ -1,0 +1,881 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White label exchange: how it works and who needs a licence</title>
+    <meta name="description" content="White label exchange explained: what the vendor supplies, which licence you still need, outsourcing and custody rules, capital, fees and contract terms.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/">
+    <meta property="og:title" content="White label exchange: how it works and who needs a licence">
+    <meta property="og:description" content="White label exchange explained: what the vendor supplies, which licence you still need, outsourcing and custody rules, capital, fees and contract terms.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/trading-platform-multiple-charts-screen.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);word-break:break-all;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "White label exchange",
+     "item": "https://cryptolicenses.net/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/#article",
+   "headline": "How a White Label Exchange Works, What It Costs and Which Licence You Still Need",
+   "description": "White label exchange explained: what the vendor supplies, which licence you still need, outsourcing and custody rules, capital, fees and contract terms.",
+   "url": "https://cryptolicenses.net/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/",
+   "datePublished": "2027-03-21",
+   "dateModified": "2027-03-21",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/trading-platform-multiple-charts-screen.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a white label crypto exchange?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is exchange technology built by one company and offered under another company's brand. The buyer usually controls the name, design, user terms and fees, while the vendor supplies the engine, interface and tools. The phrase describes a commercial arrangement. It is not a category of licence, and it does not decide which firm is legally providing the service to the people who trade on the platform."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a licence if the software is white label?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if you provide a regulated service with it. In the EU, offering crypto-asset services without the required status is not allowed, whoever wrote the code. Your company has to identify each service, apply in a member state and meet the capital and conduct rules. Elsewhere, check the local regime for the same activities before taking a single client."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I run a white label exchange under the vendor's licence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do not assume so. Ask which authorised company will actually provide the service, sign with clients and answer for failures. A brand borrowing another firm's permission raises questions about who is the real provider. The Czech National Bank has said providers there must deal with clients through their own employees, which is that authority's position and may not match others."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does MiCA mention white label exchanges?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The regulation has no special white label category. Its rules are written around services and the people who provide them. That means the commercial packaging of your platform does not move you out of scope or create a lighter route. Start from the list of services you will offer to clients, then read the authorisation, capital, outsourcing and custody provisions that attach to each one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who holds the private keys on a white label exchange?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the design, so get the answer in writing. The operator may hold them, or an authorised custodian may. Under MiCA, control of client keys falls within custody, and a custodian can only use other authorised providers to hold assets. A vendor that keeps the keys without authorisation is a serious warning sign for any operator serving EU clients."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is responsible if the vendor's system fails?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Towards the regulator, your firm remains answerable for its obligations even though a supplier runs the technology. You may have a contractual claim against the vendor, but that claim does not remove your duties to clients or the authority. Prepare for failure in advance with tested contingency arrangements, a way to leave the contract and a plan for moving data and assets."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which MiCA capital class applies to a white label exchange?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The class follows your services, not the software. A firm operating a trading platform falls in the highest class, with a minimum of EUR 150,000. One that only exchanges and holds assets sits lower, at EUR 125,000. Either way, the figure can rise if a quarter of last year's fixed overheads is larger than the class minimum."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a white label decentralised exchange outside MiCA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only a service that is fully decentralised and has no intermediary is described as outside the regulation. A branded product often has a company behind it that earns fees, changes settings or supports users. Whether such a company counts as an intermediary has to be judged on the actual design. Get a written analysis before relying on the exemption."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a white label provider offer a \"crypto bank\"?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Be careful with the word. German law reserves \"Bank\" in firm names and advertising for licensed institutions and certain listed cases (Banking Act, section 39). In the United Kingdom, using a listed sensitive word such as bank in a company or business name requires the FCA's view before Companies House approval. A software package gives you no right to the term."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost to white label an exchange?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no single price. Vendor charges depend on the offer and should be quoted in writing. The regulatory side is easier to check: minimum capital, application fees and ongoing staff and compliance costs, all of which vary by country and service. In the EU a trading platform starts at a capital floor of EUR 150,000 for your company."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is white labelling illegal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Selling or buying branded software is an ordinary commercial practice. Trouble starts when the buyer provides regulated services without the permission the law asks for, or presents itself as a licensed provider when it is not. In the EU, both the service and the way it is marketed are covered. Legality therefore depends on what you do with the software and where."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I check that an exchange is authorised?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For the EU, search the ESMA register using the legal company name shown in the terms of service, not only the trading brand. Check that the services listed include what the platform offers you. For other countries, use the regulator's own public register. A logo, a certificate image or a claim on a website is not proof of permission."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}.gd-table .jx-table{margin-top:0;min-width:520px}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / White label exchange</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/trading-platform-multiple-charts-screen.jpg" alt="Trading platform screen with several price charts" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">Exchange setup</div>
+<h1 class="hero-h1">How a White Label Exchange Works, What It Costs and Which Licence You Still Need</h1>
+<p class="hero-intro">This guide is for founders who have been offered ready exchange software and want to know what is still theirs to do. It covers roles, licences, outsourcing, custody, decentralised versions, official costs and contract points. EU rules come from MiCA (Regulation (EU) 2023/1114), DORA and the transfer of funds regulation, with shorter notes on the United Kingdom, Dubai and Hong Kong.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~15 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>March 2027</div>
+<div class="hero-meta-item"><span>Category</span>Structures</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#how-a-white-label-exchange-works">How a white label exchange works</a></li>
+<li class="toc-item"><a href="#who-does-what-and-who-carries-the-duty">Who does what and who carries the duty</a></li>
+<li class="toc-item"><a href="#which-services-you-provide-and-what-capital-they-need">Which services you provide and what capital they need</a></li>
+<li class="toc-item"><a href="#can-you-run-it-under-someone-else-s-licence">Can you run it under someone else's licence?</a></li>
+<li class="toc-item"><a href="#what-outsourcing-rules-leave-with-you">What outsourcing rules leave with you</a></li>
+<li class="toc-item"><a href="#who-holds-the-client-keys">Who holds the client keys</a></li>
+<li class="toc-item"><a href="#how-the-united-kingdom-dubai-and-hong-kong-treat-it">How the United Kingdom, Dubai and Hong Kong treat it</a></li>
+<li class="toc-item"><a href="#is-a-white-label-decentralised-exchange-outside-mica">Is a white label decentralised exchange outside MiCA?</a></li>
+<li class="toc-item"><a href="#what-drives-white-label-crypto-exchange-cost">What drives white label crypto exchange cost</a></li>
+<li class="toc-item"><a href="#contract-points-for-white-label-exchange-software">Contract points for white label exchange software</a></li>
+<li class="toc-item"><a href="#how-to-start-in-the-right-order">How to start, in the right order</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>You can buy the software, but the licence does not come with it. A white label exchange is ready-made trading technology that you run under your own brand. Whoever provides the service to clients needs the authorisation for it. In the European Union, that means your company applies, holds the capital and answers to the regulator, including for the parts your vendor runs on your behalf.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>Buying exchange software saves engineering time, but it gives your company no permission to offer crypto services to the public.</li><li>Map every service the platform performs before signing, because custody and order matching decide which capital class you fall into.</li><li>A supplier can run your technology, yet the regulator will still look to your firm when something goes wrong.</li><li>Find out in writing which legal entity controls client keys, and confirm that entity is authorised to hold them.</li><li>Agree your way out of the vendor contract at the start, including notice, data transfer and a realistic handover period.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">EUR 150,000</div><div class="ig-stat-label">MiCA floor for a trading platform</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 125,000</div><div class="ig-stat-label">MiCA floor with custody, exchange</div></div>
+<div class="ig-stat"><div class="ig-stat-value">1 July 2026</div><div class="ig-stat-label">MiCA transitional period ended</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 1,000</div><div class="ig-stat-label">Self-hosted wallet check level</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 3,000</div><div class="ig-stat-label">Estonian CASP processing fee</div></div>
+<div class="ig-stat"><div class="ig-stat-value">GBP 28,150</div><div class="ig-stat-label">FCA trading platform fee, 2026</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published March 2027.</p>
+</section>
+
+<section class="guide-section" id="how-a-white-label-exchange-works">
+<div class="section-label">Section 1: The model</div>
+<h2 class="section-h2">How a white label exchange works</h2>
+<div class="prose">
+<p>The model is simple to describe. A technology vendor builds an exchange once and licenses it to several businesses. Each buyer adds its own name, colours and fee schedule, then offers the platform to its customers. The package usually includes a matching engine, order books, a web and mobile interface, an admin panel and wallets. Liquidity, meaning the other side of client trades, often comes from an outside source.</p>
+<p>What you are paying for is time. The engineering exists already, so you avoid building it from nothing. What you are not buying is permission to use it on the public.</p>
+<p>The law looks at the service, whoever wrote the code. MiCA, the EU Markets in Crypto-Assets Regulation, defines a trading platform as a system that brings together, or helps to bring together, multiple third-party buying and selling interests (<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114" target="_blank" rel="nofollow noopener noreferrer">MiCA, Article 3(1)(18)</a>). If your brand runs that system for clients, you are the one operating it. Our <a href="/crypto-licenses/white-label-exchange/">white label exchange setup service</a> deals with the build itself, while this guide explains what the model leaves on your desk.</p>
+</div>
+</section>
+
+<section class="guide-section" id="who-does-what-and-who-carries-the-duty">
+<div class="section-label">Section 2: Roles</div>
+<h2 class="section-h2">Who does what and who carries the duty</h2>
+<div class="prose">
+<p>Four roles appear in most offers. One company can hold more than one of them, so read the table by activity and ignore the job titles in the sales deck.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Role</th><th scope="col">What it does</th><th scope="col">Where the EU duty sits</th><th scope="col">Legal basis</th></tr></thead>
+<tbody>
+<tr><td>Software vendor</td><td>Supplies and often hosts the platform</td><td>Operator stays fully responsible for compliance when using ICT services; custody may not be passed to an unauthorised firm</td><td>DORA Art. 28; MiCA Art. 75(9); ESMA statement</td></tr>
+<tr><td>Operator (your company)</td><td>Offers the service to clients under its brand</td><td>Needs authorisation, capital, outsourcing controls and transfer checks</td><td>MiCA Arts. 59, 67 and 73; Regulation (EU) 2023/1113</td></tr>
+<tr><td>Liquidity source</td><td>Takes the other side of trades</td><td>MiCA defines its exchange services as dealing with own capital; a platform operator may not deal on own account on its own platform</td><td>MiCA Arts. 3(1)(19) and (20), 76(5)</td></tr>
+<tr><td>Custodian</td><td>Holds client assets or private keys</td><td>Custody is a MiCA service; a custodian may use only other authorised providers to hold the assets</td><td>MiCA Arts. 3(1)(17) and 75</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements.webp" alt="Who Carries the Duty on a White Label Exchange: Supplies and often hosts the software Vendor; Offers the service under its brand Operator; Takes the other side of trades Liquidity; Holds client assets or keys Custodian" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>Roles under MiCA and DORA, as of December 2026</figcaption></figure>
+<div class="prose">
+<p>Notice how the duties gather around the operator. The vendor may do most of the technical work, yet your company remains the name the regulator writes to. A liquidity arrangement needs its own review too. Ask who the counterparty is, in which country it sits and what permission it holds for what it does with you.</p>
+<p>MiCA Article 59(1) is the starting point. No person may provide crypto-asset services in the Union without the status that article requires. Article 59(5) adds a second limit: a business that is not a crypto-asset service provider may not use a name or marketing that suggests it is one.</p>
+</div>
+</section>
+
+<section class="guide-section" id="which-services-you-provide-and-what-capital-they-need">
+<div class="section-label">Section 3: Capital</div>
+<h2 class="section-h2">Which services you provide and what capital they need</h2>
+<div class="prose">
+<p>MiCA sorts services into classes in Annex IV, and the class sets your minimum capital. A white label crypto exchange platform often touches several services at once: running the order book, swapping crypto for money or for other crypto, holding client assets and sending transfers.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Annex IV class</th><th scope="col">Examples of services covered</th><th scope="col">Permanent minimum capital</th></tr></thead>
+<tbody>
+<tr><td>Class 1</td><td>Execution of orders and transfer services</td><td>EUR 50,000</td></tr>
+<tr><td>Class 2</td><td>Class 1 services plus custody and exchange</td><td>EUR 125,000</td></tr>
+<tr><td>Class 3</td><td>Class 2 services plus operating a trading platform</td><td>EUR 150,000</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>The class figure is only a floor. Under MiCA Article 67(1), your prudential safeguards must be at least the higher of the Annex IV minimum or one quarter of the previous year's fixed overheads, reviewed each year. A lean start-up may sit on the class minimum. A firm with a large team and costly infrastructure can find that the overheads test asks for more.</p>
+<p>Map the services before you sign for software. A vendor's feature list might include custody or a platform function that moves you up a class. Our guide to <a href="/guides/what-is-mica-casp-license/">MiCA CASP authorisation</a> goes through the application in more detail.</p>
+</div>
+</section>
+
+<section class="guide-section" id="can-you-run-it-under-someone-else-s-licence">
+<div class="section-label">Section 4: Licensing</div>
+<h2 class="section-h2">Can you run it under someone else's licence?</h2>
+<div class="prose">
+<p>Some offers promise that you can trade "under our licence". Treat that sentence with care.</p>
+<p>The MiCA text contains no white label regime, so the label on a commercial package changes nothing about who is providing the service. If clients contract with your brand, send you their money and follow your terms, the arrangement needs to be explained against Article 59, and a marketing line from a vendor does not do that.</p>
+<p>One national supervisor has spoken directly on intermediaries. The Czech National Bank states that a crypto-asset service provider may deal with clients only through its own employees, not through an external intermediary or a tied agent (<a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi" target="_blank" rel="nofollow noopener noreferrer">CNB press release, 2026</a>). That is the view of one authority. It is not an EU-wide ruling, but it shows how a regulator may read an umbrella set-up.</p>
+<p>Timing matters as well. The MiCA transitional period ended on 1 July 2026. ESMA said in its <a href="https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710%5FPublic%5FStatement%5FMiCA%5Ftransitional%5Fperiod%5Fends.pdf" target="_blank" rel="nofollow noopener noreferrer">statement of 23 June 2026</a> that unauthorised providers must immediately stop onboarding new EU clients. It also said that providers established outside the EU cannot provide MiCA services to EU clients or solicit them, and that this applies in a business-to-business context too. A partner licensed only outside the EU therefore does not open the EU market for you.</p>
+<p>Some founders look at buying a company that already holds a permission. That is a change of owner, with its own checks, and it differs from borrowing a licence. See our page on <a href="/corporate-services/ready-made-companies/">ready-made companies</a> for what such a purchase involves.</p>
+</div>
+<div class="alert-box"><p>Before paying a deposit, ask the seller to name the authorised entity, the country, the services covered and the contract that will exist between that entity and each client.</p></div>
+</section>
+
+<section class="guide-section" id="what-outsourcing-rules-leave-with-you">
+<div class="section-label">Section 5: Outsourcing</div>
+<h2 class="section-h2">What outsourcing rules leave with you</h2>
+<div class="prose">
+<p>Buying a hosted platform is outsourcing in practical terms, and MiCA is clear about what stays behind. Under <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114" target="_blank" rel="nofollow noopener noreferrer">Article 73</a>, outsourcing does not delegate the provider's responsibility, and the provider remains fully responsible for all its obligations under the relevant Title of the regulation.</p>
+<p>Three further duties follow from the same article:</p>
+<ul><li>a written outsourcing policy, including contingency plans and exit strategies;</li><li>outsourcing agreements that give you the right to terminate them;</li><li>continued responsibility for the outsourced work, whatever the contract says about the vendor.</li></ul>
+<p>DORA, the Digital Operational Resilience Act (Regulation (EU) 2022/2554), has applied since 17 January 2025 and covers crypto-asset service providers authorised under MiCA (<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2554" target="_blank" rel="nofollow noopener noreferrer">DORA, Article 2(1)(f)</a>). For an exchange running on a vendor's system, two points from Article 28 matter first. You stay fully responsible for compliance, and you must keep a register of all contractual arrangements for ICT services.</p>
+<p>Every ICT contract must describe service levels and set out termination rights with minimum notice periods (Article 30(2)). Where the service supports critical or important functions, you also need an exit strategy (Article 28(8)), and the contract must provide for a mandatory, adequate transition period (Article 30(3)(f)). For an exchange, losing the trading engine overnight is hard to picture as a minor event, so plan the exit while the relationship is still friendly.</p>
+<p>Anti-money laundering work also stays with the firm. MiCA crypto-asset service providers are <a href="https://finance.ec.europa.eu/digital-finance/crypto-assets_en" target="_blank" rel="nofollow noopener noreferrer">obliged entities</a> for that purpose. The EU AML Regulation, (EU) 2024/1624, has been adopted and applies from 10 July 2027.</p>
+<p>The <a href="/guides/what-is-fatf-travel-rule/">Travel Rule</a> applies already, from 30 December 2024, through <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">Regulation (EU) 2023/1113</a>. Transfers must carry originator information, and the originator's provider may not initiate or execute a transfer before full compliance. For transfers above EUR 1,000 to a self-hosted address, it must take adequate measures to assess whether the customer owns or controls that address. Check that the software can stop a transfer. A tool that only records data after the event is not enough.</p>
+</div>
+</section>
+
+<section class="guide-section" id="who-holds-the-client-keys">
+<div class="section-label">Section 6: Custody</div>
+<h2 class="section-h2">Who holds the client keys</h2>
+<div class="prose">
+<p>Custody is where white label offers most often blur the lines. MiCA Article 3(1)(17) covers safekeeping or controlling, for clients, crypto-assets or the means of access to them, and private keys are such a means of access. If your vendor controls the wallets, someone is holding keys for your clients, and you need to know who.</p>
+<p>ESMA's June 2026 statement says MiCA bars providers from outsourcing or delegating certain services, notably custody, to entities that are not authorised as crypto-asset service providers. Article 75(9) points the same way: a custodian may use only other authorised providers to hold the assets. A software company without authorisation cannot simply take the keys as part of the package.</p>
+<p>Where you hold assets yourself, Article 75(7) requires client crypto-assets to be legally segregated from your own estate. A custodian's liability for a lost asset is capped at its market value at the time of the loss (Article 75(8)). Our explainer on the <a href="/guides/what-is-crypto-custody-license/">crypto custody licence</a> sets out the duties further.</p>
+<p>One narrow carve-out exists. Recital 83 says hardware or software providers of non-custodial wallets should not fall within MiCA. It speaks about wallets where the provider does not hold the keys, and it says nothing that exempts an exchange operator.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-the-united-kingdom-dubai-and-hong-kong-treat-it">
+<div class="section-label">Section 7: Other markets</div>
+<h2 class="section-h2">How the United Kingdom, Dubai and Hong Kong treat it</h2>
+<div class="prose">
+<p>Outside the EU the labels differ, but the question stays the same: who is answerable for the platform?</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Market</th><th scope="col">What applies to an operator</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><td>United Kingdom</td><td>MLR registration before in-scope cryptoasset business; new FSMA regime to follow</td><td>Registration in force; new regime adopted, applies from 25 October 2027</td></tr>
+<tr><td>Dubai (VARA)</td><td>VASP stays ultimately responsible for outsourced functions</td><td>In force</td></tr>
+<tr><td>Hong Kong (SFC)</td><td>Due diligence, monitoring and a service-level agreement for a third-party platform</td><td>Guidelines in force, June 2023 text</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>In the United Kingdom, you must <a href="https://www.fca.org.uk/firms/cryptoassets/who-needs-register" target="_blank" rel="nofollow noopener noreferrer">register with the FCA</a> under the Money Laundering Regulations before starting in-scope business. The new regime, set out in <a href="https://www.legislation.gov.uk/uksi/2026/102/data.htm" target="_blank" rel="nofollow noopener noreferrer">SI 2026/102</a>, comes into force on 25 October 2027 and makes operating a qualifying cryptoasset trading platform a regulated activity. The <a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate" target="_blank" rel="nofollow noopener noreferrer">application period</a> ran from 30 September 2026 to 28 February 2027. MLR registration does not convert automatically into authorisation.</p>
+<p>In Dubai, VARA's <a href="https://rulebooks.vara.ae/entiresection/86" target="_blank" rel="nofollow noopener noreferrer">outsourcing rules</a> keep the licensed firm responsible and accountable for what it outsources. It must keep a register of all outsourcing arrangements and notify VARA before any cross-border outsourcing. The agreement should expressly allow the firm to terminate.</p>
+<p>Hong Kong's <a href="https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/Guidelines-for-Virtual-Asset-Trading-Platform-Operators/Guidelines-for-Virtual-Asset-Trading-Platform-Operators.pdf" target="_blank" rel="nofollow noopener noreferrer">SFC Guidelines for platform operators</a>, in their June 2023 text, ask the operator to carry out due diligence and ongoing monitoring where the platform comes from a third party, and to sign a formal service-level agreement (paragraph 12.6). Client assets are handled separately. The operator should hold them on trust only through its Associated Entity, a wholly owned subsidiary. So a vendor is not in a position to hold them for the platform.</p>
+</div>
+</section>
+
+<section class="guide-section" id="is-a-white-label-decentralised-exchange-outside-mica">
+<div class="section-label">Section 8: Decentralised</div>
+<h2 class="section-h2">Is a white label decentralised exchange outside MiCA?</h2>
+<div class="prose">
+<p>Vendors also sell a white label decentralised exchange, usually a branded interface over smart contracts. Recital 22 of MiCA says services provided in a fully decentralised manner without any intermediary should not fall within its scope.</p>
+<p>Read both conditions. The service must be fully decentralised, and there must be no intermediary. A company that brands the front end, sets fees, controls upgrades or supports users may look like an intermediary. The text does not settle which operated front ends qualify, so the answer turns on the facts of each design.</p>
+<p>Do not let the word "decentralised" replace the analysis. Write down who can change the contracts, who earns the fees, who can block a user and whether anyone holds keys. Our article on <a href="/guides/defi-regulation-mica/">MiCA and decentralised services</a> looks at that exemption more closely.</p>
+</div>
+</section>
+
+<section class="guide-section" id="what-drives-white-label-crypto-exchange-cost">
+<div class="section-label">Section 9: Cost</div>
+<h2 class="section-h2">What drives white label crypto exchange cost</h2>
+<div class="prose">
+<p>Two kinds of money are involved. The vendor's charges are commercial and vary by offer. The regulatory side has published figures, and they depend on what you do and where.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Cost item</th><th scope="col">Official figure</th><th scope="col">Source and date</th></tr></thead>
+<tbody>
+<tr><td>EU minimum capital, operating a trading platform</td><td>EUR 150,000, or a quarter of fixed overheads if higher</td><td>MiCA Art. 67 and Annex IV</td></tr>
+<tr><td>Estonia CASP authorisation processing fee</td><td>EUR 3,000</td><td><a href="https://www.fi.ee/en/investeerimine/investeerimisvaldkonna-tegevuslubade-taotlemine/kruptovaraturu-tegevusluba" target="_blank" rel="nofollow noopener noreferrer">Finantsinspektsioon</a>, 2026</td></tr>
+<tr><td>UK application fee, trading platform</td><td>GBP 28,150</td><td><a href="https://www.fca.org.uk/firms/authorisation/apply/fees" target="_blank" rel="nofollow noopener noreferrer">FCA fees page</a>, 2026</td></tr>
+<tr><td>UK application fee, category 6 (safeguarding and MLR registration)</td><td>GBP 11,260</td><td>FCA fees page, 2026</td></tr>
+<tr><td>Dubai exchange capital with a licensed custodian</td><td>Higher of AED 800,000 or 15% of fixed annual overheads</td><td><a href="https://rulebooks.vara.ae/rulebook/b-paid-capital" target="_blank" rel="nofollow noopener noreferrer">VARA</a>, 2023 text</td></tr>
+<tr><td>Dubai exchange capital, other cases</td><td>Higher of AED 1,500,000 or 25% of fixed annual overheads</td><td>VARA, 2023 text</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>Capital and fees behave differently. A fee is paid to the authority. Capital is a standing requirement on your own company, not a payment to the authority.</p>
+<p>Three choices move the total most. The first is the list of services, since it sets your class. The second is custody, because using an authorised or licensed custodian changes what you hold yourself and, in Dubai, which capital test applies. The third is your running cost base, which drives the overheads calculation. Legal work, staff, systems and the vendor's own fees come on top. For a wider view of the official side, see <a href="/crypto-licenses/">crypto licences by country</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="contract-points-for-white-label-exchange-software">
+<div class="section-label">Section 10: Contract</div>
+<h2 class="section-h2">Contract points for white label exchange software</h2>
+<div class="prose">
+<p>Read the vendor agreement as a regulated firm would, before signature. The rules above, plus ordinary commercial care, point to these clauses:</p>
+<ul><li>Service levels that are described precisely, with a way to update them.</li><li>A termination right for you, with stated minimum notice periods.</li><li>An exit plan and a transition period, so you can move data, order history and wallets.</li><li>A list of every subcontractor, and where each one processes data.</li><li>Clear control of private keys, naming the legal entity that holds them.</li><li>Functions that hold a transfer until the required originator data is complete.</li><li>Incident notices fast enough for you to meet your own reporting duties.</li></ul>
+<p>Due diligence on the vendor matters as much as the clauses. Ask who else runs on the same system, how releases are tested and what happens if the vendor stops trading. Ask for evidence and keep it on file, since your own application is likely to describe this supplier.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-to-start-in-the-right-order">
+<div class="section-label">Section 11: Steps</div>
+<h2 class="section-h2">How to start, in the right order</h2>
+<div class="prose">
+<ol><li>Write down every service the platform will offer, including custody, exchange and transfers.</li><li>Choose the markets where your clients are, then the authority that will supervise you.</li><li>Work out the capital class and estimate your fixed overheads.</li><li>Decide who holds client keys and confirm that holder's authorisation.</li><li>Run vendor due diligence and negotiate the outsourcing and ICT clauses.</li><li>Prepare the application, the policies and the register of ICT arrangements.</li><li>Open to clients only once the authorisation covers what you will do.</li></ol>
+<p>The order matters because a signed software contract can fix choices that the application later has to defend. Our guide on <a href="/guides/how-to-start-crypto-exchange/">how to start a crypto exchange</a> places the software decision within the wider project.</p>
+<p>You can also check any provider you meet along the way. ESMA publishes a <a href="https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica" target="_blank" rel="nofollow noopener noreferrer">central register</a> of authorised providers and non-compliant entities under MiCA Articles 109 and 110, and it asks clients to verify their provider there. Look up the legal name, then compare the listed services with what you were promised.</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">What is a white label crypto exchange?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It is exchange technology built by one company and offered under another company's brand. The buyer usually controls the name, design, user terms and fees, while the vendor supplies the engine, interface and tools. The phrase describes a commercial arrangement. It is not a category of licence, and it does not decide which firm is legally providing the service to the people who trade on the platform.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do I need a licence if the software is white label?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes, if you provide a regulated service with it. In the EU, offering crypto-asset services without the required status is not allowed, whoever wrote the code. Your company has to identify each service, apply in a member state and meet the capital and conduct rules. Elsewhere, check the local regime for the same activities before taking a single client.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can I run a white label exchange under the vendor's licence?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Do not assume so. Ask which authorised company will actually provide the service, sign with clients and answer for failures. A brand borrowing another firm's permission raises questions about who is the real provider. The Czech National Bank has said providers there must deal with clients through their own employees, which is that authority's position and may not match others.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does MiCA mention white label exchanges?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The regulation has no special white label category. Its rules are written around services and the people who provide them. That means the commercial packaging of your platform does not move you out of scope or create a lighter route. Start from the list of services you will offer to clients, then read the authorisation, capital, outsourcing and custody provisions that attach to each one.</p></div></div>
+<div class="faq-item"><button class="faq-q">Who holds the private keys on a white label exchange?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It depends on the design, so get the answer in writing. The operator may hold them, or an authorised custodian may. Under MiCA, control of client keys falls within custody, and a custodian can only use other authorised providers to hold assets. A vendor that keeps the keys without authorisation is a serious warning sign for any operator serving EU clients.</p></div></div>
+<div class="faq-item"><button class="faq-q">Who is responsible if the vendor's system fails?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Towards the regulator, your firm remains answerable for its obligations even though a supplier runs the technology. You may have a contractual claim against the vendor, but that claim does not remove your duties to clients or the authority. Prepare for failure in advance with tested contingency arrangements, a way to leave the contract and a plan for moving data and assets.</p></div></div>
+<div class="faq-item"><button class="faq-q">Which MiCA capital class applies to a white label exchange?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The class follows your services, not the software. A firm operating a trading platform falls in the highest class, with a minimum of EUR 150,000. One that only exchanges and holds assets sits lower, at EUR 125,000. Either way, the figure can rise if a quarter of last year's fixed overheads is larger than the class minimum.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is a white label decentralised exchange outside MiCA?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Only a service that is fully decentralised and has no intermediary is described as outside the regulation. A branded product often has a company behind it that earns fees, changes settings or supports users. Whether such a company counts as an intermediary has to be judged on the actual design. Get a written analysis before relying on the exemption.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can a white label provider offer a "crypto bank"?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Be careful with the word. German law reserves "Bank" in firm names and advertising for licensed institutions and certain listed cases (Banking Act, section 39). In the United Kingdom, using a listed sensitive word such as bank in a company or business name requires the FCA's view before Companies House approval. A software package gives you no right to the term.</p></div></div>
+<div class="faq-item"><button class="faq-q">How much does it cost to white label an exchange?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>There is no single price. Vendor charges depend on the offer and should be quoted in writing. The regulatory side is easier to check: minimum capital, application fees and ongoing staff and compliance costs, all of which vary by country and service. In the EU a trading platform starts at a capital floor of EUR 150,000 for your company.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is white labelling illegal?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Selling or buying branded software is an ordinary commercial practice. Trouble starts when the buyer provides regulated services without the permission the law asks for, or presents itself as a licensed provider when it is not. In the EU, both the service and the way it is marketed are covered. Legality therefore depends on what you do with the software and where.</p></div></div>
+<div class="faq-item"><button class="faq-q">How can I check that an exchange is authorised?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>For the EU, search the ESMA register using the legal company name shown in the terms of service, not only the trading brand. Check that the services listed include what the platform offers you. For other countries, use the regulator's own public register. A logo, a certificate image or a claim on a website is not proof of permission.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2023/1114 on markets in crypto-assets</a></li>
+<li><a href="https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710%5FPublic%5FStatement%5FMiCA%5Ftransitional%5Fperiod%5Fends.pdf" target="_blank" rel="nofollow noopener noreferrer">ESMA: Statement on the end of the MiCA transitional period</a></li>
+<li><a href="https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica" target="_blank" rel="nofollow noopener noreferrer">ESMA: Markets in Crypto-Assets Regulation and interim register</a></li>
+<li><a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi" target="_blank" rel="nofollow noopener noreferrer">Czech National Bank: MiCA three months after the transitional period</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2554" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2022/2554 on digital operational resilience</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2023/1113 on transfers of funds</a></li>
+<li><a href="https://finance.ec.europa.eu/digital-finance/crypto-assets_en" target="_blank" rel="nofollow noopener noreferrer">European Commission: Crypto-assets</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1624" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2024/1624, anti-money laundering</a></li>
+<li><a href="https://www.fca.org.uk/firms/cryptoassets/who-needs-register" target="_blank" rel="nofollow noopener noreferrer">FCA: Cryptoassets, who needs to register</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2026/102/data.htm" target="_blank" rel="nofollow noopener noreferrer">legislation.gov.uk: SI 2026/102</a></li>
+<li><a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate" target="_blank" rel="nofollow noopener noreferrer">FCA: How the cryptoasset gateway will operate</a></li>
+<li><a href="https://www.fca.org.uk/firms/authorisation/apply/fees" target="_blank" rel="nofollow noopener noreferrer">FCA: Application fees</a></li>
+<li><a href="https://rulebooks.vara.ae/entiresection/86" target="_blank" rel="nofollow noopener noreferrer">VARA: Company Rulebook, outsourcing management</a></li>
+<li><a href="https://rulebooks.vara.ae/rulebook/b-paid-capital" target="_blank" rel="nofollow noopener noreferrer">VARA: Company Rulebook, paid-up capital</a></li>
+<li><a href="https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/Guidelines-for-Virtual-Asset-Trading-Platform-Operators/Guidelines-for-Virtual-Asset-Trading-Platform-Operators.pdf" target="_blank" rel="nofollow noopener noreferrer">SFC: Guidelines for Virtual Asset Trading Platform Operators</a></li>
+<li><a href="https://www.gesetze-im-internet.de/kredwg/%5F%5F39.html" target="_blank" rel="nofollow noopener noreferrer">German Banking Act, section 39</a></li>
+<li><a href="https://www.fca.org.uk/firms/sensitive-business-names" target="_blank" rel="nofollow noopener noreferrer">FCA: Sensitive business names</a></li>
+<li><a href="https://www.fi.ee/en/investeerimine/investeerimisvaldkonna-tegevuslubade-taotlemine/kruptovaraturu-tegevusluba" target="_blank" rel="nofollow noopener noreferrer">Finantsinspektsioon: Crypto-asset market authorisation</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Setting Up the Structure?</h3><p>Tell us about the business and the investors behind it. We will map the entity, the licence and the order of the steps.</p><a href="/contact/?topic=structure" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">EUR 150,000</div><div style="font-size:.78rem;color:var(--muted)">MiCA floor for a trading platform</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">EUR 125,000</div><div style="font-size:.78rem;color:var(--muted)">MiCA floor with custody, exchange</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">1 July 2026</div><div style="font-size:.78rem;color:var(--muted)">MiCA transitional period ended</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">EUR 1,000</div><div style="font-size:.78rem;color:var(--muted)">Self-hosted wallet check level</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/crypto-licenses/white-label-exchange/">White Label Crypto Exchange</a></li>
+<li><a href="/guides/how-to-start-crypto-exchange/">How to Start a Crypto Exchange: License, Tech &amp; Compliance Roadmap (2026)</a></li>
+<li><a href="/guides/what-is-crypto-custody-license/">What Is a Crypto Custody License? Qualified Custodian Rules Explained (2026)</a></li>
+<li><a href="/guides/crypto-license-cost/">Crypto Licence Cost</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Setting Up the Structure?</h2>
+      <p class="cta-lead">Tell us about the business and the investors behind it. We will map the entity, the licence and the order of the steps. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>

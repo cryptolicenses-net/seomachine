@@ -1,0 +1,862 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICO Regulation: When a Token Sale Is a Securities Offering</title>
+    <meta name="description" content="ICO and STO rules for token sales: when a token is a security, what MiCA requires, US exemptions, the new UK regime and who needs a licence.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/ico-and-sto-regulation-token-offerings-securities-law-mica/">
+    <meta property="og:title" content="ICO Regulation: When a Token Sale Is a Securities Offering">
+    <meta property="og:description" content="ICO and STO rules for token sales: when a token is a security, what MiCA requires, US exemptions, the new UK regime and who needs a licence.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/ico-and-sto-regulation-token-offerings-securities-law-mica/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/justice-scales-gavel-law-books.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);word-break:break-all;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ICO Regulation",
+     "item": "https://cryptolicenses.net/guides/ico-and-sto-regulation-token-offerings-securities-law-mica/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/ico-and-sto-regulation-token-offerings-securities-law-mica/#article",
+   "headline": "ICO and STO Regulation: When a Token Sale Is a Securities Offering and What Licence Applies",
+   "description": "ICO and STO rules for token sales: when a token is a security, what MiCA requires, US exemptions, the new UK regime and who needs a licence.",
+   "url": "https://cryptolicenses.net/guides/ico-and-sto-regulation-token-offerings-securities-law-mica/",
+   "datePublished": "2027-01-24",
+   "dateModified": "2027-01-24",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/ico-and-sto-regulation-token-offerings-securities-law-mica/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/justice-scales-gavel-law-books.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is an ICO legal in the EU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Selling tokens to the public is allowed if you follow the rules that match the token. For a crypto-asset that is not a financial instrument, asset-referenced token or e-money token, MiCA Article 4 sets conditions such as being a legal person and drawing up a white paper, subject to exemptions. A token that is a security falls under securities law instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is an ICO legal in the United States?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can be, but an offer of a security needs registration with the SEC or an exemption. A token that is not itself a security can still be sold as part of an investment contract if the issuer promises essential managerial efforts. Regulation D, Regulation A, Regulation Crowdfunding and Regulation S each carry their own limits."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between an ICO and an STO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both are market labels for token sales. ICO usually describes a public sale of new tokens, and STO a sale of tokens presented openly as securities. Neither label settles the legal position. Regulators look at the rights the token gives and the promises made with it, so a sale called an ICO may still be a securities offering."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When is a token a security in the EU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When it qualifies as a financial instrument under MiFID II. For transferable securities, ESMA looks for three things together: the token is not an instrument of payment, it belongs to a class of securities, and it is negotiable on the capital market. Using a distributed ledger does not change the answer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does MiCA require approval of a white paper?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Competent authorities do not require prior approval of white papers or marketing communications. You notify the white paper to the authority of your home Member State at least 20 working days before you publish it. The offeror remains responsible for its content, and management can share that liability if the information is misleading or incomplete."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the MiCA exemption for small offers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Where total consideration in the Union over 12 months from the start of the offer does not exceed EUR 1,000,000, the white paper, notification, publication and marketing conditions do not apply. Separate exemptions cover offers to fewer than 150 persons per Member State, and offers solely to qualified investors where only they can hold the asset."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can retail buyers withdraw from a token purchase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under MiCA Article 13(1), retail holders have 14 calendar days to withdraw from their agreement to purchase crypto-assets, without fees and without giving reasons. Read the whole article for how it applies to your sale, and have the refund process ready before the offer opens, because requests can arrive from the first day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do security tokens need a prospectus?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually, unless an exemption applies. In the EU these include offers only to qualified investors, offers to fewer than 150 other persons per Member State, units of at least EUR 100,000, and offers below EUR 12,000,000 over 12 months that are not passported. Some Member States may use EUR 5,000,000 as the line instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an STO licence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "None of the rules covered here creates a licence by that name. What exists are duties on the offer itself, such as a prospectus, and authorisation for firms that sell or service securities for others. In the EU, placing financial instruments as a regular professional business is an investment service that needs authorisation under MiFID II."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a token issuer need a CASP licence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "MiCA Article 4(1) sets the conditions for an offeror, and authorisation as a service provider is not listed among them. Article 59(1) restricts who may provide crypto-asset services in the Union, including placing tokens on an offeror's behalf. Look closely at anything your company does for other issuers or for its buyers beyond selling its own token."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When does the UK crypto offering regime start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The regulations come into force on 25 October 2027. From that date, offering a qualifying cryptoasset to the public in the United Kingdom is unlawful unless an exception applies, such as total consideration that cannot exceed GBP 1,000,000. The FCA's authorisation gateway opened on 30 September 2026 and closes on 28 February 2027."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are utility tokens securities in Switzerland?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not if their sole purpose is to give digital access rights to an application or service and they can already be used that way at the point of issue. FINMA regards asset tokens as securities. Where a token is a security, a FinSA prospectus is needed before a public offer unless an exemption applies."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}.gd-table .jx-table{margin-top:0;min-width:520px}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / ICO Regulation</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/justice-scales-gavel-law-books.jpg" alt="Justice scales and a gavel beside a stack of law books" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">Token sales</div>
+<h1 class="hero-h1">ICO and STO Regulation: When a Token Sale Is a Securities Offering and What Licence Applies</h1>
+<p class="hero-intro">This guide is for founders and in-house counsel planning a token sale. ICO here means initial coin offering, not the UK Information Commissioner's Office. It compares the EU, the United States, the United Kingdom, Switzerland, Liechtenstein, Singapore and Dubai, using the law and official guidance as they stood in December 2026.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~14 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>January 2027</div>
+<div class="hero-meta-item"><span>Category</span>Tokens</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#ico-and-sto-are-market-terms-not-legal-categories">ICO and STO are market terms, not legal categories</a></li>
+<li class="toc-item"><a href="#how-the-eu-classification-test-works">How the EU classification test works</a></li>
+<li class="toc-item"><a href="#which-rules-apply-the-main-routes-compared">Which rules apply: the main routes compared</a></li>
+<li class="toc-item"><a href="#offering-a-token-under-mica">Offering a token under MiCA</a></li>
+<li class="toc-item"><a href="#security-token-offers-in-the-eu">Security token offers in the EU</a></li>
+<li class="toc-item"><a href="#token-sales-in-the-united-states">Token sales in the United States</a></li>
+<li class="toc-item"><a href="#the-united-kingdom-s-new-offers-regime">The United Kingdom's new offers regime</a></li>
+<li class="toc-item"><a href="#switzerland-liechtenstein-singapore-and-dubai">Switzerland, Liechtenstein, Singapore and Dubai</a></li>
+<li class="toc-item"><a href="#which-licence-the-issuer-or-the-platform-needs">Which licence the issuer or the platform needs</a></li>
+<li class="toc-item"><a href="#penalties-for-getting-the-offer-wrong">Penalties for getting the offer wrong</a></li>
+<li class="toc-item"><a href="#a-practical-order-of-work-before-a-token-sale">A practical order of work before a token sale</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>The label decides nothing. Whether you call your token sale an ICO or an STO, the rights attached to the token settle which law applies. If the token is a financial instrument, securities law governs the sale, so you need a prospectus or an exemption from one. If it is not, the offer in the EU falls under MiCA, with its white paper, marketing and withdrawal rules. Other countries run their own tests.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>The rights and promises attached to a token decide its regime, so the ICO or STO label on your marketing settles nothing.</li><li>Securities follow prospectus law in the EU, while other crypto-assets outside the stablecoin categories follow the offer rules of MiCA.</li><li>A white paper under MiCA is notified rather than approved, and marketing has to wait until it has been published.</li><li>In the United States a token that is not itself a security can still be sold under an investment contract.</li><li>Whoever places tokens or securities for you may need authorisation, even where your own offer does not require one.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">20</div><div class="ig-stat-label">Working days to notify under MiCA</div></div>
+<div class="ig-stat"><div class="ig-stat-value">14 days</div><div class="ig-stat-label">Withdrawal period under MiCA</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 100,000</div><div class="ig-stat-label">Unit size with no prospectus</div></div>
+<div class="ig-stat"><div class="ig-stat-value">500</div><div class="ig-stat-label">Investors: Swiss exempt if fewer</div></div>
+<div class="ig-stat"><div class="ig-stat-value">25 Oct 2027</div><div class="ig-stat-label">UK regime comes into force</div></div>
+<div class="ig-stat"><div class="ig-stat-value">CHF 500,000</div><div class="ig-stat-label">Top Swiss fine for wilful breach</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published January 2027.</p>
+</section>
+
+<section class="guide-section" id="ico-and-sto-are-market-terms-not-legal-categories">
+<div class="section-label">Section 1: Terminology</div>
+<h2 class="section-h2">ICO and STO are market terms, not legal categories</h2>
+<div class="prose">
+<p>An ICO (initial coin offering) usually means selling new tokens to the public to fund a project. An STO (security token offering) usually means selling tokens that are openly treated as securities. Neither phrase tells a regulator what you are selling. A sale marketed as an ICO can be a securities offering, and none of the rules below creates a separate "STO licence" that would make one lawful.</p>
+<p>What counts is the bundle of rights: a claim to profits or repayment, voting, access to a service, or a reference to another asset. Write that bundle down before anyone drafts marketing copy. The difference between the two token types has its own guide, on <a href="/guides/security-token-vs-utility-token/">security tokens versus utility tokens</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-the-eu-classification-test-works">
+<div class="section-label">Section 2: EU test</div>
+<h2 class="section-h2">How the EU classification test works</h2>
+<div class="prose">
+<p>The EU starts with the <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0065" target="_blank" rel="nofollow noopener noreferrer">Markets in Financial Instruments Directive (MiFID II)</a>. Under Article 4(1)(15), a financial instrument is one of the instruments listed in Section C of Annex I. Transferable securities, in Article 4(1)(44), are classes of securities negotiable on the capital market, excluding instruments of payment. MiCA then steps aside: under Article 2(4) it does not apply to crypto-assets that qualify as financial instruments.</p>
+<p><a href="https://www.esma.europa.eu/sites/default/files/2025-03/ESMA75453128700-1323_Guidelines_on_the_conditions_and_criteria_for_the_qualification_of_CAs_as_FIs.pdf" target="_blank" rel="nofollow noopener noreferrer">ESMA's guidelines on qualification</a> set out how national authorities should read this. A token is a transferable security only if it meets three criteria together (paragraph 15):</p>
+<ol><li>it is not an instrument of payment;</li><li>it belongs to a class of securities;</li><li>it is negotiable on the capital market.</li></ol>
+<p>Two further points catch out token teams. The technological format should not be a determining factor (Guideline 1), so putting a bond on a distributed ledger does not turn it into something else. And hoping that the price will rise is not enough on its own: paragraph 22 says a token without financial returns and without a class of securities does not become a transferable security just because buyers expect appreciation. Where a hybrid token shows the features of a financial instrument, Guideline 9 says those features take precedence. The guidelines state that they apply 60 calendar days after publication on ESMA's website in all official EU languages.</p>
+</div>
+</section>
+
+<section class="guide-section" id="which-rules-apply-the-main-routes-compared">
+<div class="section-label">Section 3: Comparison</div>
+<h2 class="section-h2">Which rules apply: the main routes compared</h2>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Route</th><th scope="col">Test</th><th scope="col">Main document</th><th scope="col">Who supervises or sets the rules</th><th scope="col">Main exemption</th></tr></thead>
+<tbody>
+<tr><td>EU, token outside MiFID II (not ART or EMT)</td><td>Not a financial instrument</td><td>MiCA white paper, notified 20 working days ahead</td><td>Home Member State authority</td><td>Up to EUR 1,000,000 in 12 months</td></tr>
+<tr><td>EU, token that is a security</td><td>Transferable security under MiFID II</td><td>Prospectus</td><td>National authorities, with ESMA guidance on classification</td><td>Below EUR 12,000,000 per issuer in 12 months, without passporting</td></tr>
+<tr><td>United States</td><td>Howey test for investment contracts</td><td>Registration or an exemption</td><td>SEC</td><td>Regulation A Tier 2, up to USD 75,000,000 in 12 months</td></tr>
+<tr><td>United Kingdom, from 25 October 2027</td><td>Qualifying cryptoasset offered to the public</td><td>Disclosure rules under SI 2026/102</td><td>FCA</td><td>Up to GBP 1,000,000 total consideration</td></tr>
+<tr><td>Switzerland, securities</td><td>FINMA token classification</td><td>FinSA prospectus</td><td>FINMA guidance</td><td>Up to CHF 8 million in 12 months</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/ico-and-sto-regulation-token-offerings-securities-law-mica.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/ico-and-sto-regulation-token-offerings-securities-law-mica.webp" alt="Token Sale Exemption Ceilings by Market: EU, MiCA offer EUR 1,000,000; EU, security token EUR 12,000,000; United States, Regulation A Tier 2 USD 75,000,000; United Kingdom, from 25 October 2027 GBP 1,000,000; Switzerland, FinSA CHF 8 million" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>One main exemption per route, as of December 2026</figcaption></figure>
+<div class="prose">
+<p>The exemptions shown are one of several in each row, and each carries its own conditions. The currencies and measuring periods differ too, so the amounts are not a like for like ranking.</p>
+</div>
+</section>
+
+<section class="guide-section" id="offering-a-token-under-mica">
+<div class="section-label">Section 4: MiCA offers</div>
+<h2 class="section-h2">Offering a token under MiCA</h2>
+<div class="prose">
+<p>MiCA, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114" target="_blank" rel="nofollow noopener noreferrer">Regulation (EU) 2023/1114</a>, has applied since 30 December 2024, with the stablecoin titles applying from 30 June 2024 (Article 149). Article 4(1) says nobody may offer to the public a crypto-asset other than an asset-referenced token or e-money token unless they meet its conditions. Two of them: the offeror is a legal person, and it has drawn up a white paper under Article 6. Stablecoins follow separate rules, covered in <a href="/guides/how-to-launch-a-stablecoin/">how to launch a stablecoin</a>.</p>
+<h3>White paper, notification and marketing</h3>
+<p>The white paper must contain the information Article 6(1) lists, and every part of it must be fair, clear and not misleading (Article 6(2)). You notify it to the competent authority of your home Member State at least 20 working days before publication (Article 8(5)). The authority does not approve it, nor your marketing, in advance (Article 8(3)). Where a white paper is required, no marketing communication may go out before it is published (Article 7(2)). Teams that announce a sale first and write the document later have the order backwards.</p>
+<p>Retail holders have 14 calendar days to withdraw from their agreement to purchase, without fees or reasons (Article 13(1)). If the white paper is incomplete, unfair, unclear or misleading, the offeror and members of its management body can be held liable (Article 15(1)).</p>
+<h3>Offers that skip the white paper</h3>
+<p>Article 4(2) lifts the white paper, notification, publication and marketing conditions for these offers:</p>
+<ul><li>an offer to fewer than 150 natural or legal persons per Member State, each acting on their own account;</li><li>an offer whose total consideration in the Union over 12 months, counted from the start of the offer, does not exceed EUR 1,000,000;</li><li>an offer addressed solely to qualified investors, where only qualified investors can hold the asset.</li></ul>
+<p>A utility token sold for goods or services that are not yet available has a time limit as well: the offer may run for no more than 12 months from publication of the white paper (Article 4(6)). A fuller walk through the regulation is in <a href="/guides/mica-explained/">MiCA explained</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="security-token-offers-in-the-eu">
+<div class="section-label">Section 5: Security tokens</div>
+<h2 class="section-h2">Security token offers in the EU</h2>
+<div class="prose">
+<p>A token that is a transferable security follows the <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605" target="_blank" rel="nofollow noopener noreferrer">Prospectus Regulation</a>, whatever ledger it sits on. The Listing Act, Regulation (EU) 2024/2809, changed the thresholds from 5 June 2026. An offer is now exempt where the total in the Union is below EUR 12,000,000 per issuer or offeror over 12 months and the offer is not passported. A Member State may set that line at EUR 5,000,000 instead (Article 3(2a)), so check the country you sell into.</p>
+<p>Article 1(4) removes the prospectus duty in other cases too:</p>
+<ul><li>the offer is addressed solely to qualified investors;</li><li>it goes to fewer than 150 natural or legal persons per Member State, other than qualified investors;</li><li>the denomination per unit is at least EUR 100,000.</li></ul>
+<p>Selling is a separate question from documenting the sale. Placing financial instruments without a firm commitment is an investment service under MiFID II (Annex I, Section A(7)), and providing investment services as a regular professional business needs prior authorisation (Article 5(1)). If someone markets your securities for you, ask to see theirs.</p>
+<h3>The DLT Pilot Regime</h3>
+<p>The <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0858" target="_blank" rel="nofollow noopener noreferrer">DLT Pilot Regime</a>, Regulation (EU) 2022/858, has applied since 23 March 2023, with listed exceptions. It concerns market infrastructures that handle financial instruments on distributed ledgers, and its limits are tight. Shares qualify only where the issuer's market capitalisation is under EUR 500 million, bonds only where the issue size is under EUR 1 billion, and the instruments on one infrastructure may not exceed EUR 6 billion in aggregate value (Article 3).</p>
+</div>
+</section>
+
+<section class="guide-section" id="token-sales-in-the-united-states">
+<div class="section-label">Section 6: United States</div>
+<h2 class="section-h2">Token sales in the United States</h2>
+<div class="prose">
+<p><a href="https://www.law.cornell.edu/uscode/text/15/77e" target="_blank" rel="nofollow noopener noreferrer">Section 5 of the Securities Act</a> makes unregistered interstate offers of securities unlawful, so a sale needs registration or an exemption. For tokens the question is usually the Howey test: an investment of money, in a common enterprise, with an expectation of profits derived from the efforts of others.</p>
+<p>The <a href="https://www.federalregister.gov/documents/full_text/text/2026/03/23/2026-05635.txt" target="_blank" rel="nofollow noopener noreferrer">SEC interpretation in force since 23 March 2026</a> sorts crypto assets into groups. Digital commodities, digital collectibles and digital tools are not themselves securities. Digital securities are. The catch for fundraisers is that a non-security asset can still become subject to an investment contract when the issuer sells it with promises of essential managerial efforts. Once the asset separates from those promises, it is no longer subject to the federal securities laws.</p>
+<h3>The exemptions issuers reach for</h3>
+<ul><li>Regulation D, <a href="https://www.ecfr.gov/current/title-17/chapter-II/part-230/section-230.506" target="_blank" rel="nofollow noopener noreferrer">Rule 506(b)</a>, allows no more than 35 non-accredited purchasers in any 90-day period, because accredited investors are left out of the count; under Rule 506(c) every purchaser must be an accredited investor.</li><li>Rule 504 is limited to USD 10,000,000, less securities sold in the previous 12 months.</li><li><a href="https://www.ecfr.gov/current/title-17/chapter-II/part-230/section-230.251" target="_blank" rel="nofollow noopener noreferrer">Regulation A</a> allows up to USD 20,000,000 in 12 months at Tier 1 and USD 75,000,000 at Tier 2.</li><li><a href="https://www.ecfr.gov/current/title-17/chapter-II/part-227/subpart-A/section-227.100" target="_blank" rel="nofollow noopener noreferrer">Regulation Crowdfunding</a> allows up to USD 5,000,000 in 12 months.</li><li>Regulation S requires an offshore transaction and no directed selling efforts in the United States.</li></ul>
+<h3>What is still only proposed</h3>
+<p>The SEC has proposed a Regulation Crypto Assets, published as a <a href="https://www.federalregister.gov/documents/full_text/text/2026/08/21/2026-17183.txt" target="_blank" rel="nofollow noopener noreferrer">proposed rule in August 2026</a>. It would add an exemption of up to USD 5 million over four years, another of up to USD 75 million per 12 months, and a conditional safe harbour from the term "investment contract". As at December 2026 none of this was in force, so no sale should be planned around it. The market structure bill, <a href="https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions" target="_blank" rel="nofollow noopener noreferrer">H.R. 3633</a>, had not become law either: a Senate cloture vote failed on 15 September 2026, 49 to 50.</p>
+</div>
+</section>
+
+<section class="guide-section" id="the-united-kingdom-s-new-offers-regime">
+<div class="section-label">Section 7: United Kingdom</div>
+<h2 class="section-h2">The United Kingdom's new offers regime</h2>
+<div class="prose">
+<p>The UK has adopted its rules but is not yet applying them. <a href="https://www.legislation.gov.uk/uksi/2026/102/data.htm" target="_blank" rel="nofollow noopener noreferrer">SI 2026/102</a> comes into force on 25 October 2027. From then, offering a qualifying cryptoasset to the public in the United Kingdom is unlawful unless an exception applies (regulation 10(1)).</p>
+<p>Schedule 1 exceptions include offers where the total consideration cannot exceed GBP 1,000,000, offers made solely to qualified investors, offers to fewer than 150 persons other than qualified investors, and offers requiring at least GBP 100,000 per person for each separate offer. Regulation 11 applies disclosure rules where total consideration is at least GBP 500,000.</p>
+<p>Firms that need authorisation under the new regime have a window: the <a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate" target="_blank" rel="nofollow noopener noreferrer">FCA gateway</a> opened on 30 September 2026 and closes on 28 February 2027. Our <a href="/crypto-licenses/europe/united-kingdom/">UK crypto licence page</a> covers the licensing side.</p>
+</div>
+</section>
+
+<section class="guide-section" id="switzerland-liechtenstein-singapore-and-dubai">
+<div class="section-label">Section 8: Other markets</div>
+<h2 class="section-h2">Switzerland, Liechtenstein, Singapore and Dubai</h2>
+<div class="prose">
+<h3>Switzerland</h3>
+<p><a href="https://www.finma.ch/en/news/2018/02/20180216-mm-ico-wegleitung/" target="_blank" rel="nofollow noopener noreferrer">FINMA's ICO guidelines</a> of February 2018 treat asset tokens as securities. A utility token escapes that only if its sole purpose is to give digital access to an application or service and it can already be used that way when issued. For securities, the <a href="https://www.fedlex.admin.ch/eli/cc/2019/758/en?print=true" target="_blank" rel="nofollow noopener noreferrer">Financial Services Act (FinSA)</a> requires a prospectus before the public offer (Article 35(1)). Article 36(1) exempts, among others, offers addressed at fewer than 500 investors and offers not exceeding CHF 8 million over 12 months.</p>
+<h3>Liechtenstein</h3>
+<p>Liechtenstein's <a href="https://www.gesetze.li/konso/html/2019301000" target="_blank" rel="nofollow noopener noreferrer">Token and TT Service Provider Act (TVTG)</a> has its own token issuance category, but it now covers only public offers of tokens that fall outside MiCA. A token within MiCA follows MiCA. See the <a href="/crypto-licenses/europe/liechtenstein/">Liechtenstein licensing page</a> for the local picture.</p>
+<h3>Singapore and Dubai</h3>
+<p>The Monetary Authority of Singapore may regulate a token offer if the tokens are capital markets products. Its <a href="https://www.mas.gov.sg/-/media/MAS/Sectors/Guidance/Guide-to-Digital-Token-Offerings-26-May-2020.pdf" target="_blank" rel="nofollow noopener noreferrer">Guide to Digital Token Offerings</a>, dated 26 May 2020, describes a small offer exemption where the amount does not exceed S$5 million in 12 months (paragraph 2.7.1).</p>
+<p>In Dubai, VARA splits issuance into categories. A <a href="https://rulebooks.vara.ae/rulebook/d-category-1-va-issuance" target="_blank" rel="nofollow noopener noreferrer">Category 1 issuance</a> needs a VARA licence. A <a href="https://rulebooks.vara.ae/entiresection/293" target="_blank" rel="nofollow noopener noreferrer">Category 2 issuance</a> needs no prior approval, but all placement and distribution must go through a licensed distributor. The <a href="/crypto-licenses/mena/uae/vara/">VARA licence page</a> goes further.</p>
+</div>
+</section>
+
+<section class="guide-section" id="which-licence-the-issuer-or-the-platform-needs">
+<div class="section-label">Section 9: Licences</div>
+<h2 class="section-h2">Which licence the issuer or the platform needs</h2>
+<div class="prose">
+<p>Two different people are involved, and mixing them up is expensive. The issuer or offeror sells its own token. A platform, broker or adviser does something for others.</p>
+<p>In the EU, Article 4(1) of MiCA lists conditions for the offeror, and authorisation as a crypto-asset service provider is not among them. Article 59(1) says crypto-asset services may be provided in the Union only by authorised providers or listed financial entities. Placing, meaning marketing crypto-assets to buyers on behalf of the offeror or a related party, is one of those services (Article 3(1)(22)). So the agency, exchange or partner that sells your tokens for you needs to be looked at separately from you. Our guide to the <a href="/guides/what-is-mica-casp-license/">MiCA CASP licence</a> explains what that authorisation asks for.</p>
+<p>For securities, the MiFID II point above applies instead: placing without a firm commitment is an investment service. Outside the EU, the category rules in Dubai show how far answers differ. Country routes are mapped in our <a href="/crypto-licenses/">crypto licences worldwide</a> overview.</p>
+</div>
+</section>
+
+<section class="guide-section" id="penalties-for-getting-the-offer-wrong">
+<div class="section-label">Section 10: Penalties</div>
+<h2 class="section-h2">Penalties for getting the offer wrong</h2>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Regime</th><th scope="col">What the law provides for</th></tr></thead>
+<tbody>
+<tr><td>MiCA, Articles 4 to 14</td><td>National maximum fines of at least EUR 5,000,000 or 3 % of total annual turnover for legal persons, and at least EUR 700,000 for natural persons (Article 111)</td></tr>
+<tr><td>Prospectus Regulation</td><td>Maximum sanctions of at least EUR 5,000,000 or 3 % of turnover for legal persons, and at least EUR 700,000 for natural persons (Article 38(2))</td></tr>
+<tr><td>US Securities Act, wilful violation</td><td><a href="https://www.law.cornell.edu/uscode/text/15/77x" target="_blank" rel="nofollow noopener noreferrer">15 USC 77x</a> as published: a fine of up to USD 10,000, imprisonment of up to five years, or both</td></tr>
+<tr><td>Switzerland, FinSA</td><td>A fine of up to CHF 500,000 for wilful prospectus violations (Article 90(1))</td></tr>
+<tr><td>Liechtenstein, MiCA implementation act</td><td>Legal persons: up to CHF 1,000,000 for the infringements it lists (Article 31(1)(a))</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>The EU figures are floors for the maximum that national law must allow, not fixed penalties. The US line is one section of one statute and is not the whole sanctions picture, which falls outside this guide.</p>
+</div>
+</section>
+
+<section class="guide-section" id="a-practical-order-of-work-before-a-token-sale">
+<div class="section-label">Section 11: Order of work</div>
+<h2 class="section-h2">A practical order of work before a token sale</h2>
+<div class="prose">
+<ol><li>Write down every right and promise attached to the token, including those in pitch decks and community posts.</li><li>Classify it under each country you will sell into: financial instrument or not in the EU, investment contract or not in the US.</li><li>Choose the route: prospectus or exemption for securities, MiCA white paper or Article 4(2) exemption for other tokens.</li><li>Decide who sells. Check that any placing agent or platform is authorised for what it does.</li><li>Build the calendar backwards from launch, with the 20 working days for MiCA notification and no marketing ahead of a required white paper.</li><li>Set up the retail withdrawal process before the first sale, not after the first request.</li><li>Recheck US proposals and UK dates close to launch, because both are moving.</li></ol>
+</div>
+<div class="alert-box"><p>The most costly mistake is treating the classification as a formality to settle after the sale is designed. It decides the document, the timetable, the buyers you can reach and who is allowed to sell.</p></div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">Is an ICO legal in the EU?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Selling tokens to the public is allowed if you follow the rules that match the token. For a crypto-asset that is not a financial instrument, asset-referenced token or e-money token, MiCA Article 4 sets conditions such as being a legal person and drawing up a white paper, subject to exemptions. A token that is a security falls under securities law instead.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is an ICO legal in the United States?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It can be, but an offer of a security needs registration with the SEC or an exemption. A token that is not itself a security can still be sold as part of an investment contract if the issuer promises essential managerial efforts. Regulation D, Regulation A, Regulation Crowdfunding and Regulation S each carry their own limits.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the difference between an ICO and an STO?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Both are market labels for token sales. ICO usually describes a public sale of new tokens, and STO a sale of tokens presented openly as securities. Neither label settles the legal position. Regulators look at the rights the token gives and the promises made with it, so a sale called an ICO may still be a securities offering.</p></div></div>
+<div class="faq-item"><button class="faq-q">When is a token a security in the EU?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>When it qualifies as a financial instrument under MiFID II. For transferable securities, ESMA looks for three things together: the token is not an instrument of payment, it belongs to a class of securities, and it is negotiable on the capital market. Using a distributed ledger does not change the answer.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does MiCA require approval of a white paper?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No. Competent authorities do not require prior approval of white papers or marketing communications. You notify the white paper to the authority of your home Member State at least 20 working days before you publish it. The offeror remains responsible for its content, and management can share that liability if the information is misleading or incomplete.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the MiCA exemption for small offers?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Where total consideration in the Union over 12 months from the start of the offer does not exceed EUR 1,000,000, the white paper, notification, publication and marketing conditions do not apply. Separate exemptions cover offers to fewer than 150 persons per Member State, and offers solely to qualified investors where only they can hold the asset.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can retail buyers withdraw from a token purchase?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Under MiCA Article 13(1), retail holders have 14 calendar days to withdraw from their agreement to purchase crypto-assets, without fees and without giving reasons. Read the whole article for how it applies to your sale, and have the refund process ready before the offer opens, because requests can arrive from the first day.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do security tokens need a prospectus?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Usually, unless an exemption applies. In the EU these include offers only to qualified investors, offers to fewer than 150 other persons per Member State, units of at least EUR 100,000, and offers below EUR 12,000,000 over 12 months that are not passported. Some Member States may use EUR 5,000,000 as the line instead.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is there an STO licence?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>None of the rules covered here creates a licence by that name. What exists are duties on the offer itself, such as a prospectus, and authorisation for firms that sell or service securities for others. In the EU, placing financial instruments as a regular professional business is an investment service that needs authorisation under MiFID II.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does a token issuer need a CASP licence?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>MiCA Article 4(1) sets the conditions for an offeror, and authorisation as a service provider is not listed among them. Article 59(1) restricts who may provide crypto-asset services in the Union, including placing tokens on an offeror's behalf. Look closely at anything your company does for other issuers or for its buyers beyond selling its own token.</p></div></div>
+<div class="faq-item"><button class="faq-q">When does the UK crypto offering regime start?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The regulations come into force on 25 October 2027. From that date, offering a qualifying cryptoasset to the public in the United Kingdom is unlawful unless an exception applies, such as total consideration that cannot exceed GBP 1,000,000. The FCA's authorisation gateway opened on 30 September 2026 and closes on 28 February 2027.</p></div></div>
+<div class="faq-item"><button class="faq-q">Are utility tokens securities in Switzerland?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Not if their sole purpose is to give digital access rights to an application or service and they can already be used that way at the point of issue. FINMA regards asset tokens as securities. Where a token is a security, a FinSA prospectus is needed before a public offer unless an exemption applies.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2023/1114 on markets in crypto-assets</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0065" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Directive 2014/65/EU on markets in financial instruments</a></li>
+<li><a href="https://www.esma.europa.eu/sites/default/files/2025-03/ESMA75453128700-1323_Guidelines_on_the_conditions_and_criteria_for_the_qualification_of_CAs_as_FIs.pdf" target="_blank" rel="nofollow noopener noreferrer">ESMA: Guidelines on qualification of crypto-assets as financial instruments</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2017/1129, consolidated prospectus rules</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0858" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2022/858, DLT Pilot Regime</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/15/77e" target="_blank" rel="nofollow noopener noreferrer">Legal Information Institute: 15 USC 77e</a></li>
+<li><a href="https://www.federalregister.gov/documents/full_text/text/2026/03/23/2026-05635.txt" target="_blank" rel="nofollow noopener noreferrer">Federal Register: SEC interpretation on crypto assets</a></li>
+<li><a href="https://www.federalregister.gov/documents/full_text/text/2026/08/21/2026-17183.txt" target="_blank" rel="nofollow noopener noreferrer">Federal Register: SEC proposed Regulation Crypto Assets</a></li>
+<li><a href="https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions" target="_blank" rel="nofollow noopener noreferrer">Congress.gov: H.R. 3633 actions</a></li>
+<li><a href="https://www.ecfr.gov/current/title-17/chapter-II/part-230/section-230.506" target="_blank" rel="nofollow noopener noreferrer">eCFR: 17 CFR 230.506</a></li>
+<li><a href="https://www.ecfr.gov/current/title-17/chapter-II/part-230/section-230.251" target="_blank" rel="nofollow noopener noreferrer">eCFR: 17 CFR 230.251</a></li>
+<li><a href="https://www.ecfr.gov/current/title-17/chapter-II/part-227/subpart-A/section-227.100" target="_blank" rel="nofollow noopener noreferrer">eCFR: 17 CFR 227.100</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2026/102/data.htm" target="_blank" rel="nofollow noopener noreferrer">Legislation.gov.uk: SI 2026/102</a></li>
+<li><a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate" target="_blank" rel="nofollow noopener noreferrer">FCA: How the authorisation gateway will operate</a></li>
+<li><a href="https://www.finma.ch/en/news/2018/02/20180216-mm-ico-wegleitung/" target="_blank" rel="nofollow noopener noreferrer">FINMA: ICO guidelines press release</a></li>
+<li><a href="https://www.fedlex.admin.ch/eli/cc/2019/758/en?print=true" target="_blank" rel="nofollow noopener noreferrer">Fedlex: Financial Services Act</a></li>
+<li><a href="https://www.gesetze.li/konso/html/2019301000" target="_blank" rel="nofollow noopener noreferrer">Gesetze.li: Token and TT Service Provider Act</a></li>
+<li><a href="https://www.mas.gov.sg/-/media/MAS/Sectors/Guidance/Guide-to-Digital-Token-Offerings-26-May-2020.pdf" target="_blank" rel="nofollow noopener noreferrer">MAS: Guide to Digital Token Offerings</a></li>
+<li><a href="https://rulebooks.vara.ae/rulebook/d-category-1-va-issuance" target="_blank" rel="nofollow noopener noreferrer">VARA: Category 1 virtual asset issuance</a></li>
+<li><a href="https://rulebooks.vara.ae/entiresection/293" target="_blank" rel="nofollow noopener noreferrer">VARA: Category 2 virtual asset issuance</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Planning a Token Offering?</h3><p>Tell us what the token does and where you want to offer it. We will map the rules that apply and the filings they call for.</p><a href="/contact/?topic=token-offering" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">20</div><div style="font-size:.78rem;color:var(--muted)">Working days to notify under MiCA</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">14 days</div><div style="font-size:.78rem;color:var(--muted)">Withdrawal period under MiCA</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">EUR 100,000</div><div style="font-size:.78rem;color:var(--muted)">Unit size with no prospectus</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">500</div><div style="font-size:.78rem;color:var(--muted)">Investors: Swiss exempt if fewer</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/guides/security-token-vs-utility-token/">Security Token vs Utility Token: Regulation, Howey Test &amp; Classification (2026)</a></li>
+<li><a href="/guides/mica-explained/">MiCA Regulation Explained</a></li>
+<li><a href="/guides/what-is-mica-casp-license/">What Is a MiCA CASP License? Requirements, Capital &amp; EU Passporting (2026)</a></li>
+<li><a href="/crypto-licenses/">Crypto Licences Worldwide</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Planning a Token Offering?</h2>
+      <p class="cta-lead">Tell us what the token does and where you want to offer it. We will map the rules that apply and the filings they call for. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>

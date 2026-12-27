@@ -1,0 +1,864 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stablecoin Payment for Business: Rules and Licences</title>
+    <meta name="description" content="Stablecoin payment rules for companies: who needs a licence, how settlement works, which tokens MiCA allows, PSD2 overlap and the US GENIUS Act.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/stablecoin-payments-for-businesses-settlement-compliance-and-licences/">
+    <meta property="og:title" content="Stablecoin Payment for Business: Rules and Licences">
+    <meta property="og:description" content="Stablecoin payment rules for companies: who needs a licence, how settlement works, which tokens MiCA allows, PSD2 overlap and the US GENIUS Act.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/stablecoin-payments-for-businesses-settlement-compliance-and-licences/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/bitcoin-coin-stock-market-app-phone.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);word-break:break-all;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Stablecoin Payment for Business",
+     "item": "https://cryptolicenses.net/guides/stablecoin-payments-for-businesses-settlement-compliance-and-licences/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/stablecoin-payments-for-businesses-settlement-compliance-and-licences/#article",
+   "headline": "Stablecoin Payments for Businesses: Settlement, Compliance and Which Licences Apply",
+   "description": "Stablecoin payment rules for companies: who needs a licence, how settlement works, which tokens MiCA allows, PSD2 overlap and the US GENIUS Act.",
+   "url": "https://cryptolicenses.net/guides/stablecoin-payments-for-businesses-settlement-compliance-and-licences/",
+   "datePublished": "2027-02-28",
+   "dateModified": "2027-02-28",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/stablecoin-payments-for-businesses-settlement-compliance-and-licences/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/bitcoin-coin-stock-market-app-phone.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a stablecoin and how does it work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A stablecoin is a token on a distributed ledger designed to keep a steady value, usually against one currency. Users send it from wallet to wallet. In the EU, a token referencing one official currency is an e-money token, its issuer must be an authorised credit or e-money institution, and holders can redeem at par from that issuer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a stablecoin payment work between two companies?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The two agree the token, ledger, amount and address on the invoice. The payer acquires the tokens and holds them in its own wallet or with a provider, completes screening and any Travel Rule data, then sends them. The payee matches the transaction to the invoice and either keeps the tokens or redeems or sells them for money."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does my company need a licence to pay suppliers in stablecoins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the EU, MiCA licenses those who provide crypto-asset services to others, so on that reading a company paying its own invoices does not need authorisation. No regulator statement names this exact case, so confirm it for your facts. The answer changes if you move tokens on behalf of other people or companies outside your group."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does my company need a licence to accept stablecoins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the same reading of MiCA scope, a merchant taking tokens for its own goods is a user, not a service provider. Local rules can still restrict acceptance. In the UAE outside the financial free zones, merchants selling ordinary goods may accept only a Dirham payment token from a licensed issuer, so check each market where you sell."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between an e-money token and an asset-referenced token?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An e-money token references the value of one official currency, such as the euro or the dollar. An asset-referenced token is any other stable-value token under MiCA that is not an e-money token. The difference drives who may issue it and what a holder can claim. ESMA's asset-referenced token file listed no issuer in 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which stablecoins are authorised in the EU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The answer is in ESMA's interim MiCA register. Its e-money token file dated 22 December 2026 lists 26 issuers in 14 states, including Circle's French entity, authorised as an e-money institution on 1 July 2024. The register changes, so search for the exact token and issuer before you accept or buy it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a stablecoin payment be reversed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do not count on it. Circle's terms for holders outside the EEA state that a USDC transaction is irreversible and that Circle cannot recall it once initiated. Recovering money then depends on the recipient and your contract. Use test transfers for new addresses, require a second approver for large sums and agree a refund procedure in advance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an issuer freeze my stablecoins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, it can happen. Circle's terms outside the EEA reserve the right to block certain USDC addresses, and the US GENIUS Act requires payment stablecoin issuers to be able to seize, freeze or burn tokens where the law calls for it. Screening counterparties and keeping a clear record of each payment lowers the chance of a long dispute."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a company earn interest on e-money tokens?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not from the issuer and not from a crypto-asset service provider in the EU: Article 50 of MiCA bars both from granting interest. The US GENIUS Act likewise bars payment stablecoin issuers from paying holders interest or yield. Treat a token balance held for payments as working cash that earns nothing from those parties."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What information travels with a stablecoin transfer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When an EU service provider handles the transfer, Regulation (EU) 2023/1113 requires information on the originator, among other data, and the provider must have it in order before executing. For transfers above EUR 1,000 to or from your own self-hosted wallet, expect the provider to assess whether you actually own or control that address."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How are stablecoins shown in IFRS accounts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no rule that makes them cash. The 2019 agenda decision on cryptocurrencies points to IAS 2 or IAS 38, and you should ask your auditor whether it fits a token with a redemption claim. The IASB agreed in November 2026 to consider, in a project, whether some stablecoins could qualify as cash equivalents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do the US stablecoin rules already apply?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The GENIUS Act was approved on 18 July 2025 and applies no later than 18 January 2027, the date on which the OCC's final rule also takes effect. Some restrictions come later: from 18 July 2028 the Act limits which payment stablecoins digital asset service providers may offer or sell to people in the United States."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}.gd-table .jx-table{margin-top:0;min-width:520px}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Stablecoin Payment for Business</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/bitcoin-coin-stock-market-app-phone.jpg" alt="Bitcoin coin beside a phone showing a market app" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">Stablecoin payments</div>
+<h1 class="hero-h1">Stablecoin Payments for Businesses: Settlement, Compliance and Which Licences Apply</h1>
+<p class="hero-intro">This guide is for a CFO or founder who wants an ordinary company to pay or be paid this way. It follows MiCA (Regulation (EU) 2023/1114), the EU transfer-of-funds rules (Regulation (EU) 2023/1113), the European Banking Authority opinion of 12 February 2026 and the US GENIUS Act, with the UK, Hong Kong, Singapore and the UAE for comparison.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~15 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>February 2027</div>
+<div class="hero-meta-item"><span>Category</span>Payments</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#the-four-parties-in-a-stablecoin-payment">The four parties in a stablecoin payment</a></li>
+<li class="toc-item"><a href="#who-needs-a-licence-for-stablecoin-payments">Who needs a licence for stablecoin payments</a></li>
+<li class="toc-item"><a href="#how-a-stablecoin-payment-settles-step-by-step">How a stablecoin payment settles, step by step</a></li>
+<li class="toc-item"><a href="#which-stablecoins-can-a-business-use-in-the-eu">Which stablecoins can a business use in the EU</a></li>
+<li class="toc-item"><a href="#where-mica-and-psd2-overlap">Where MiCA and PSD2 overlap</a></li>
+<li class="toc-item"><a href="#the-us-genius-act-in-2027">The US GENIUS Act in 2027</a></li>
+<li class="toc-item"><a href="#cross-border-stablecoin-payments-and-their-limits">Cross-border stablecoin payments and their limits</a></li>
+<li class="toc-item"><a href="#aml-and-travel-rule-data-for-business-transfers">AML and Travel Rule data for business transfers</a></li>
+<li class="toc-item"><a href="#accounting-and-treasury-risks-of-holding-stablecoins">Accounting and treasury risks of holding stablecoins</a></li>
+<li class="toc-item"><a href="#checklist-for-choosing-a-stablecoin-payment-provider">Checklist for choosing a stablecoin payment provider</a></li>
+<li class="toc-item"><a href="#when-a-bank-transfer-is-the-better-choice">When a bank transfer is the better choice</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>A stablecoin payment moves tokens from the payer's wallet to the payee's wallet on a ledger, after which the payee keeps them or turns them back into money. Licences attach mainly to whoever issues the token or serves other people with it. A company paying its own supplier, or a merchant taking payment for its own sales, generally sits outside that perimeter in the EU, although this is a reading of MiCA's scope that you should confirm for your facts.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>Ask first whether you act for yourself or for others, because authorisation in the EU follows services provided to clients rather than the simple use of a token.</li><li>A provider moving e-money tokens for you may need payment services status as well as MiCA authorisation, so ask which entity holds each one.</li><li>Check redemption before accepting a token: the legal right to par and your practical access to the issuer are two separate questions.</li><li>Treat every transfer as final, and protect yourself through address testing, dual approval and a refund clause in the contract with your counterparty.</li><li>Local rules still bind each end of a cross-border payment, and some markets restrict which tokens a merchant may accept for goods.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">2 Mar 2026</div><div class="ig-stat-label">EBA transition period ended</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 1,000</div><div class="ig-stat-label">Self-hosted wallet check above</div></div>
+<div class="ig-stat"><div class="ig-stat-value">26</div><div class="ig-stat-label">E-money token issuers, Dec 2026</div></div>
+<div class="ig-stat"><div class="ig-stat-value">18 Jan 2027</div><div class="ig-stat-label">GENIUS Act applies by this date</div></div>
+<div class="ig-stat"><div class="ig-stat-value">25 Oct 2027</div><div class="ig-stat-label">UK cryptoasset regulations start</div></div>
+<div class="ig-stat"><div class="ig-stat-value">1 Aug 2025</div><div class="ig-stat-label">Hong Kong issuer licensing began</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published February 2027.</p>
+</section>
+
+<section class="guide-section" id="the-four-parties-in-a-stablecoin-payment">
+<div class="section-label">Section 1: Roles</div>
+<h2 class="section-h2">The four parties in a stablecoin payment</h2>
+<div class="prose">
+<p>One firm can play more than one of four roles. The <strong>paying company</strong> owes an invoice. The <strong>payee</strong> (a supplier or merchant) wants to be paid. A <strong>processor, wallet provider or custodian</strong> may sit in the middle: it holds keys, moves tokens on someone's behalf or converts them. The <strong>issuer</strong> creates the token and stands behind its redemption.</p>
+<p>The licensing question turns on one distinction: are you doing this for yourself, or for somebody else? MiCA defines a crypto-asset service provider as a business whose occupation is <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114" target="_blank" rel="nofollow noopener noreferrer">providing crypto-asset services to clients on a professional basis</a> (Article 3(1)(15)). A finance team settling its own payables has no client. A gateway that collects from your customers and forwards the value to you does.</p>
+</div>
+</section>
+
+<section class="guide-section" id="who-needs-a-licence-for-stablecoin-payments">
+<div class="section-label">Section 2: Licences</div>
+<h2 class="section-h2">Who needs a licence for stablecoin payments</h2>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Role in the payment</th><th scope="col">EU</th><th scope="col">UK</th><th scope="col">US</th></tr></thead>
+<tbody>
+<tr><td>Company paying its own invoices</td><td>No MiCA authorisation on a reading of scope; confirm for your facts</td><td>Check your activity against the regime starting 25 October 2027</td><td>GENIUS Act direct-transfer exemption names individuals, so do not assume it covers a company</td></tr>
+<tr><td>Merchant accepting for its own sales</td><td>Same reading as for the payer</td><td>Same check as for the payer</td><td>Same caution as for the payer</td></tr>
+<tr><td>Processor, wallet or custodian acting for others</td><td>MiCA authorisation or notification; possibly PSD2 status too</td><td>Cryptoasset regulations apply from 25 October 2027</td><td>GENIUS limits on what digital asset service providers offer or sell apply from 18 July 2028</td></tr>
+<tr><td>Issuer of the token</td><td>E-money token: authorised credit institution or e-money institution</td><td>FCA policy statement PS26/10 covers stablecoin issuance</td><td>GENIUS Act rules for payment stablecoin issuers</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/stablecoin-payments-for-businesses-settlement-compliance-and-licences.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/stablecoin-payments-for-businesses-settlement-compliance-and-licences.webp" alt="Who Needs a Licence in a Stablecoin Payment: Company paying its invoices Own payments; Merchant accepting tokens Own sales; Wallet, custodian or processor Art. 59; E-money token transfer provider PSD2; Issuer of an e-money token Art. 48" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>EU position by role under MiCA and the EBA view, as of early 2027</figcaption></figure>
+<div class="prose">
+<p>The EU rule for intermediaries is blunt. Under Article 59(1) of MiCA, in force since 30 December 2024, nobody may <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114" target="_blank" rel="nofollow noopener noreferrer">provide crypto-asset services in the Union</a> without authorisation or, for certain already regulated firms, a notification. Moving tokens from one ledger address to another on behalf of someone else is a transfer service (Article 3(1)(26)). Safekeeping or controlling them on behalf of clients is custody (Article 3(1)(17)). Our guide to <a href="/crypto-licenses/europe/mica-compliance/">MiCA compliance</a> covers the authorisation file.</p>
+<p>The paying company and the merchant look different. MiCA covers those who issue, offer or list crypto-assets, or provide services related to them (Article 2(1)). It licenses services to others, so on that reading a business paying its own bills is a user. No regulator statement names this exact case; treat it as a legal view to confirm.</p>
+<p>One related case is written into the text. Persons who provide crypto-asset services exclusively for their parent companies, their subsidiaries or other subsidiaries of the same parent are outside MiCA (Article 2(2)(a)). A group treasury company that serves only the group can look there. Once it serves an outside supplier or partner, "exclusively" no longer describes it.</p>
+</div>
+<div class="alert-box"><p>Watch for drift. A marketplace that receives stablecoins from buyers and passes them to sellers is handling value for other people. That is a different business from a shop accepting tokens for its own goods.</p></div>
+<div class="prose">
+<p>If your model does involve collecting or forwarding for others, read our overview of <a href="/banking-licenses/crypto-payment-processing/">crypto payment processing licences</a> and the guide to <a href="/guides/crypto-payment-processing-psp/">PSP licensing for crypto processors</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-a-stablecoin-payment-settles-step-by-step">
+<div class="section-label">Section 3: Settlement</div>
+<h2 class="section-h2">How a stablecoin payment settles, step by step</h2>
+<div class="prose">
+<p>The sequence is the same whether a provider runs the flow or you hold the tokens yourself.</p>
+<ol><li><strong>Agree the terms.</strong> The invoice should name the token, the ledger it travels on, the amount, the receiving address and who bears any conversion cost. No invoice clause rescues tokens sent on the wrong network or to a mistyped address.</li><li><strong>Obtain the tokens.</strong> The payer buys them from a provider, or, where the issuer's terms allow it, directly from the issuer.</li><li><strong>Hold them.</strong> A custodial wallet means a provider controls the keys for you. A self-hosted wallet means your own staff do, along with the approval rules and the recovery plan.</li><li><strong>Run the checks.</strong> Sanctions screening, counterparty checks and, where a provider is involved, the Travel Rule data come before the transfer leaves.</li><li><strong>Send.</strong> The transfer is recorded on the ledger. It can run outside banking hours.</li><li><strong>Receive and reconcile.</strong> The payee matches the transaction reference to the invoice and records the value.</li><li><strong>Keep or redeem.</strong> The payee holds the tokens, pays someone else with them, sells them or redeems them for money.</li></ol>
+<p>Be careful at step five. Circle's terms for holders outside the EEA say a USDC transaction <a href="https://www.circle.com/legal/usdc-terms" target="_blank" rel="nofollow noopener noreferrer">is irreversible and Circle cannot reverse or recall it</a> once initiated. If goods do not arrive, your remedy is against your counterparty, under your contract. Protect yourself with a small test transfer to a new address, a second approver above a set amount and a written refund procedure.</p>
+<p>Step seven can stall a plan. The same USDC terms say a holder outside the EEA without a Circle Mint account is not entitled to redeem with Circle. A supplier in that position has to sell the token through someone else.</p>
+</div>
+</section>
+
+<section class="guide-section" id="which-stablecoins-can-a-business-use-in-the-eu">
+<div class="section-label">Section 4: EU tokens</div>
+<h2 class="section-h2">Which stablecoins can a business use in the EU</h2>
+<div class="prose">
+<p>MiCA sorts stablecoins into two legal boxes. An <strong>e-money token</strong> (EMT) aims to keep a stable value by referencing <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114" target="_blank" rel="nofollow noopener noreferrer">the value of one official currency</a> (Article 3(1)(7)). An <strong>asset-referenced token</strong> (ART) is a token that is not an e-money token and aims to stay stable by other means of reference (Article 3(1)(6)). A token tracking a single currency such as the euro or the dollar falls in the first box.</p>
+<p>Only an authorised credit institution or e-money institution may issue an EMT to the public (Article 48(1)), and EMTs are deemed to be electronic money (Article 48(2)). These titles of MiCA have applied since 30 June 2024. For the issuer side, see our overviews of <a href="/guides/stablecoin-regulation/">stablecoin regulation</a> and of the <a href="/banking-licenses/emi/">electronic money institution licence</a>. Creating your own token is a separate project, covered in <a href="/guides/how-to-launch-a-stablecoin/">how to launch a stablecoin</a>.</p>
+<h3>Check the register before you accept a token</h3>
+<p>ESMA keeps an interim register. Its e-money token file <a href="https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv" target="_blank" rel="nofollow noopener noreferrer">dated 22 December 2026</a> lists 26 issuers in 14 states. Circle Internet Financial Europe SAS is among them, authorised as an e-money institution on 1 July 2024. The <a href="https://www.esma.europa.eu/sites/default/files/2024-12/ARTZZ.csv" target="_blank" rel="nofollow noopener noreferrer">asset-referenced token file</a> held only its header row in 2026, with no issuer listed. On the day you decide, search the register for the exact token and issuer. A familiar brand name is not an entry in the register.</p>
+<h3>What an EMT holder can claim</h3>
+<p>Holders have a claim against the issuer (Article 49(2)). On request the issuer must redeem at any time and at par value, paying in funds other than electronic money (Article 49(4)). Subject to Article 46, redemption carries no fee (Article 49(6)). Circle's <a href="https://www.circle.com/legal/mica-redemption-policy" target="_blank" rel="nofollow noopener noreferrer">MiCA redemption policy</a> confirms par redemption for EEA holders subject to conditions, and business holders there open a Circle Mint account to use it. Open that account before you need the money.</p>
+<p>Article 50 bars issuers and service providers from granting interest on EMTs.</p>
+<p>Article 58(3) also extends means-of-exchange limits to tokens not denominated in an EU currency. Under Article 23, where the quarterly average daily use as a means of exchange in one currency area exceeds 1 million transactions and EUR 200,000,000 in value, the issuer must stop issuing and file a plan. Your own payments will not trigger it alone, but a popular dollar token could be affected.</p>
+</div>
+</section>
+
+<section class="guide-section" id="where-mica-and-psd2-overlap">
+<div class="section-label">Section 5: PSD2</div>
+<h2 class="section-h2">Where MiCA and PSD2 overlap</h2>
+<div class="prose">
+<p>Because an e-money token is electronic money, sending one can fall under payment services law as well as MiCA. The European Banking Authority had issued a No Action letter in June 2025 that gave firms breathing room, with <a href="https://www.eba.europa.eu/sites/default/files/2026-02/3b8b6f18-ca26-4ce1-83eb-d060276f3301/Opinion%20on%20the%20end%20of%20the%20NAL%20transition%20period.pdf" target="_blank" rel="nofollow noopener noreferrer">a transition period that ended on 2 March 2026</a>.</p>
+<p>Its opinion of 12 February 2026 sets out what follows:</p>
+<ul><li>Executing transfers that involve EMTs may qualify as a payment service.</li><li>Moving EMTs between a client's own accounts would still qualify as a payment transaction.</li><li>A crypto-asset service provider doing this needs its own authorisation under PSD2, the second Payment Services Directive, or must act as agent of a payment service provider authorised for the service concerned.</li></ul>
+<p>For a paying company, the practical effect lands on provider choice. A CASP authorisation alone may not be enough for euro or dollar token transfers. Ask the provider which payment authorisation it relies on, under whose name the payment service is performed and, if it acts as an agent, who the principal is. Then look both up in the official registers. The EBA's <a href="https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-national-authorities-actions-take-end-transition-period-under-its-no-action-letter" target="_blank" rel="nofollow noopener noreferrer">press release</a> says what it asked national authorities to do.</p>
+</div>
+</section>
+
+<section class="guide-section" id="the-us-genius-act-in-2027">
+<div class="section-label">Section 6: United States</div>
+<h2 class="section-h2">The US GENIUS Act in 2027</h2>
+<div class="prose">
+<p>The <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm" target="_blank" rel="nofollow noopener noreferrer">GENIUS Act</a> was approved on 18 July 2025. It takes effect on the earlier of 18 months after enactment or 120 days after final regulations are issued, so it applies no later than 18 January 2027. The Office of the Comptroller of the Currency's <a href="https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the" target="_blank" rel="nofollow noopener noreferrer">final rule</a> is effective on 18 January 2027.</p>
+<p>The Act's "payment stablecoin" is defined around use as a means of payment or settlement (Section 2(22)). Three features matter to a business user. Issuers may not pay holders any form of interest or yield (Section 4(a)(11)). Issuers must be able to seize, freeze or burn tokens when the law requires it. From 18 July 2028, three years after enactment, the Act also restricts which payment stablecoins digital asset service providers may offer or sell to people in the US.</p>
+<p>Section 3 exempts certain direct transfers, but the wording refers to individuals acting on their own behalf and for their own purposes. A company should not read it as a licence-free route for corporate payments without advice.</p>
+<p>Freezing is also contractual: Circle's terms outside the EEA reserve the right to block certain USDC addresses. Screen counterparties and record what each incoming payment was for.</p>
+</div>
+</section>
+
+<section class="guide-section" id="cross-border-stablecoin-payments-and-their-limits">
+<div class="section-label">Section 7: Cross-border</div>
+<h2 class="section-h2">Cross-border stablecoin payments and their limits</h2>
+<div class="prose">
+<p>Stablecoin cross-border payments appeal because the token moves at any hour, without a chain of correspondent banks. The law does not travel so easily: each end answers to its own rules.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Market</th><th scope="col">Position</th><th scope="col">What it means for a payer</th></tr></thead>
+<tbody>
+<tr><td>UK</td><td>Regulations in force from 25 October 2027</td><td>New authorisation perimeter for providers from that date</td></tr>
+<tr><td>Hong Kong</td><td>Issuing fiat-referenced stablecoins needs a licence since 1 August 2025</td><td>Check the issuer's status; first licences granted 10 April 2026</td></tr>
+<tr><td>Singapore</td><td>MAS consulted in 2026 on legal amendments; comments closed 16 October 2026</td><td>Proposed rules for single-currency stablecoins issued in Singapore and pegged to the Singapore dollar or a G10 currency</td></tr>
+<tr><td>UAE, outside financial free zones</td><td>Central Bank payment token rules</td><td>Strict limits on what a merchant may accept</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>The <a href="https://www.legislation.gov.uk/uksi/2026/102/data.htm" target="_blank" rel="nofollow noopener noreferrer">UK regulations</a> have been made and the FCA says they <a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation" target="_blank" rel="nofollow noopener noreferrer">bring cryptoassets into its remit</a>. The <a href="https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/" target="_blank" rel="nofollow noopener noreferrer">Hong Kong Monetary Authority</a> licenses issuers, and the Monetary Authority of Singapore has published its <a href="https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework" target="_blank" rel="nofollow noopener noreferrer">consultation on the framework</a>.</p>
+<p>The UAE rule surprises people. Under Article (2)7 of the Central Bank's <a href="https://rulebook.centralbank.ae/en/rulebook/payment-token-services-regulation" target="_blank" rel="nofollow noopener noreferrer">Payment Token Services Regulation</a>, a merchant selling goods or services may accept a virtual asset only if it is a Dirham payment token from a licensed issuer, or a foreign payment token from a registered issuer used to buy a virtual asset. A dollar stablecoin offered for ordinary goods does not fit either case. The same regulation places no other territorial restriction on transferring payment tokens, beyond Article (2)6.</p>
+<p>Cash-out is the other practical limit. A supplier paid in tokens may need local currency. MoneyGram offers one example: the company <a href="https://www.prnewswire.com/news-releases/moneygram-launches-mgusd-a-stablecoin-to-power-its-own-global-network-302787799.html" target="_blank" rel="nofollow noopener noreferrer">announced its own dollar stablecoin, MGUSD</a>, on 2 June 2026. Test availability in the supplier's country before you promise anything.</p>
+</div>
+</section>
+
+<section class="guide-section" id="aml-and-travel-rule-data-for-business-transfers">
+<div class="section-label">Section 8: AML</div>
+<h2 class="section-h2">AML and Travel Rule data for business transfers</h2>
+<div class="prose">
+<p>Where a crypto-asset service provider handles the transfer in the EU, <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">Regulation (EU) 2023/1113</a> applies, and has done since 30 December 2024. Article 14 requires the transfer to travel with information on the originator, among other data, and the provider may not execute it before meeting that article in full. Expect to supply company details before your first payment, and expect a held transfer if something is missing.</p>
+<p>Self-hosted wallets add a step. For a transfer exceeding EUR 1,000 to a self-hosted address, the originator's provider must assess whether that address is owned or controlled by the originator (Article 14(5)). Article 16(2) sets the matching duty for incoming transfers. For a treasury wallet, prepare evidence of control, such as a signed message or a small verification transfer, in whatever form your provider accepts.</p>
+<p>Article 2(4) takes a person-to-person transfer made without any service provider outside the Regulation. Do not treat that as a general exemption for company wallets; check how the definition applies to you. Our explainer on the <a href="/guides/what-is-fatf-travel-rule/">FATF Travel Rule</a> sets out the international standard behind these duties.</p>
+</div>
+</section>
+
+<section class="guide-section" id="accounting-and-treasury-risks-of-holding-stablecoins">
+<div class="section-label">Section 9: Treasury</div>
+<h2 class="section-h2">Accounting and treasury risks of holding stablecoins</h2>
+<div class="prose">
+<p>A token balance is not a bank balance in your accounts by default. In June 2019 the IFRS Interpretations Committee concluded that <a href="https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2019/holdings-of-cryptocurrencies-june-2019.pdf" target="_blank" rel="nofollow noopener noreferrer">holdings of cryptocurrencies</a> fall under IAS 2 where it applies, and otherwise under IAS 38. Ask your auditor whether that decision fits a token carrying a redemption claim against its issuer, and write down the policy before the first receipt.</p>
+<p>The International Accounting Standards Board decided in November 2026 to take up, within a project, <a href="https://www.ifrs.org/news-and-events/news/2026/11/iasb-decisions-from-the-november-2026-meeting/" target="_blank" rel="nofollow noopener noreferrer">whether some stablecoins could qualify as cash equivalents</a> under IAS 7. A project is not a change in the standard. Our page on <a href="/crypto-accounting/standards/ifrs/">IFRS treatment of crypto-assets</a> goes further into measurement.</p>
+<p>Reporting is moving too. The EU's DAC8 directive (Directive (EU) 2023/2226) brings stablecoins, including e-money tokens, into <a href="https://eur-lex.europa.eu/eli/dir/2023/2226/oj/eng" target="_blank" rel="nofollow noopener noreferrer">tax information reporting</a>, so assume that data about your transactions through reporting providers can reach tax authorities.</p>
+<p>Treasury risks are concrete: a freeze, an unrecoverable mistake, a redemption account you never opened, keys lost or misused inside your company. Cap what you hold overnight and name who can approve larger transfers.</p>
+</div>
+</section>
+
+<section class="guide-section" id="checklist-for-choosing-a-stablecoin-payment-provider">
+<div class="section-label">Section 10: Providers</div>
+<h2 class="section-h2">Checklist for choosing a stablecoin payment provider</h2>
+<div class="prose">
+<p>Ask for written answers, then verify the ones a register can confirm.</p>
+<ul><li>Which legal entity contracts with you, and in which country is it authorised?</li><li>Does its MiCA authorisation or notification cover the services you will use, including custody, transfers and any conversion into money?</li><li>What is its PSD2 position for e-money token transfers: own authorisation, or agent of which payment service provider?</li><li>Which tokens and ledgers does it support, and is each issuer in the ESMA register?</li><li>Who holds the keys, and what happens to your balance if the provider stops operating?</li><li>How do you redeem or convert, in which currencies, how quickly and at what charge?</li><li>What happens to a payment sent to a wrong or blocked address?</li><li>Which data does it need for the Travel Rule, and how does it handle self-hosted wallets?</li><li>What statements and transaction references will your accountants receive?</li></ul>
+<p>A provider that cannot name the entity and the authorisation behind each service has answered the question. Run one small payment end to end, including redemption, before moving real volume.</p>
+</div>
+</section>
+
+<section class="guide-section" id="when-a-bank-transfer-is-the-better-choice">
+<div class="section-label">Section 11: Alternatives</div>
+<h2 class="section-h2">When a bank transfer is the better choice</h2>
+<div class="prose">
+<p>Stay with the bank if any of these describe you:</p>
+<ul><li>Your supplier wants money in a bank account and has no reliable way to redeem or sell tokens.</li><li>You need the ability to query or recall a payment after sending it.</li><li>The supplier sells ordinary goods in the UAE outside the financial free zones, where a dollar token is not an accepted means of payment.</li><li>No authorised provider serves both ends of your corridor.</li><li>Your auditor, board or lender has not accepted an accounting policy and key controls.</li><li>The payments are few, and the existing banking route already works at an acceptable cost and speed.</li></ul>
+<p>Keep a first trial narrow: one willing supplier, one checked token, one authorised provider and a bank fallback. Compare the full cost, including buying and redeeming.</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">What is a stablecoin and how does it work?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>A stablecoin is a token on a distributed ledger designed to keep a steady value, usually against one currency. Users send it from wallet to wallet. In the EU, a token referencing one official currency is an e-money token, its issuer must be an authorised credit or e-money institution, and holders can redeem at par from that issuer.</p></div></div>
+<div class="faq-item"><button class="faq-q">How does a stablecoin payment work between two companies?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The two agree the token, ledger, amount and address on the invoice. The payer acquires the tokens and holds them in its own wallet or with a provider, completes screening and any Travel Rule data, then sends them. The payee matches the transaction to the invoice and either keeps the tokens or redeems or sells them for money.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does my company need a licence to pay suppliers in stablecoins?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>In the EU, MiCA licenses those who provide crypto-asset services to others, so on that reading a company paying its own invoices does not need authorisation. No regulator statement names this exact case, so confirm it for your facts. The answer changes if you move tokens on behalf of other people or companies outside your group.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does my company need a licence to accept stablecoins?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>On the same reading of MiCA scope, a merchant taking tokens for its own goods is a user, not a service provider. Local rules can still restrict acceptance. In the UAE outside the financial free zones, merchants selling ordinary goods may accept only a Dirham payment token from a licensed issuer, so check each market where you sell.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the difference between an e-money token and an asset-referenced token?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>An e-money token references the value of one official currency, such as the euro or the dollar. An asset-referenced token is any other stable-value token under MiCA that is not an e-money token. The difference drives who may issue it and what a holder can claim. ESMA's asset-referenced token file listed no issuer in 2026.</p></div></div>
+<div class="faq-item"><button class="faq-q">Which stablecoins are authorised in the EU?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The answer is in ESMA's interim MiCA register. Its e-money token file dated 22 December 2026 lists 26 issuers in 14 states, including Circle's French entity, authorised as an e-money institution on 1 July 2024. The register changes, so search for the exact token and issuer before you accept or buy it.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can a stablecoin payment be reversed?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Do not count on it. Circle's terms for holders outside the EEA state that a USDC transaction is irreversible and that Circle cannot recall it once initiated. Recovering money then depends on the recipient and your contract. Use test transfers for new addresses, require a second approver for large sums and agree a refund procedure in advance.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can an issuer freeze my stablecoins?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes, it can happen. Circle's terms outside the EEA reserve the right to block certain USDC addresses, and the US GENIUS Act requires payment stablecoin issuers to be able to seize, freeze or burn tokens where the law calls for it. Screening counterparties and keeping a clear record of each payment lowers the chance of a long dispute.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can a company earn interest on e-money tokens?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Not from the issuer and not from a crypto-asset service provider in the EU: Article 50 of MiCA bars both from granting interest. The US GENIUS Act likewise bars payment stablecoin issuers from paying holders interest or yield. Treat a token balance held for payments as working cash that earns nothing from those parties.</p></div></div>
+<div class="faq-item"><button class="faq-q">What information travels with a stablecoin transfer?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>When an EU service provider handles the transfer, Regulation (EU) 2023/1113 requires information on the originator, among other data, and the provider must have it in order before executing. For transfers above EUR 1,000 to or from your own self-hosted wallet, expect the provider to assess whether you actually own or control that address.</p></div></div>
+<div class="faq-item"><button class="faq-q">How are stablecoins shown in IFRS accounts?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>There is no rule that makes them cash. The 2019 agenda decision on cryptocurrencies points to IAS 2 or IAS 38, and you should ask your auditor whether it fits a token with a redemption claim. The IASB agreed in November 2026 to consider, in a project, whether some stablecoins could qualify as cash equivalents.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do the US stablecoin rules already apply?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes. The GENIUS Act was approved on 18 July 2025 and applies no later than 18 January 2027, the date on which the OCC's final rule also takes effect. Some restrictions come later: from 18 July 2028 the Act limits which payment stablecoins digital asset service providers may offer or sell to people in the United States.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2023/1114 on markets in crypto-assets</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2023/1113 on information accompanying transfers</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/dir/2023/2226/oj/eng" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Directive (EU) 2023/2226 (DAC8)</a></li>
+<li><a href="https://www.eba.europa.eu/sites/default/files/2026-02/3b8b6f18-ca26-4ce1-83eb-d060276f3301/Opinion%20on%20the%20end%20of%20the%20NAL%20transition%20period.pdf" target="_blank" rel="nofollow noopener noreferrer">EBA: opinion on the end of the No Action letter transition period</a></li>
+<li><a href="https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-national-authorities-actions-take-end-transition-period-under-its-no-action-letter" target="_blank" rel="nofollow noopener noreferrer">EBA: press release on the end of the transition period</a></li>
+<li><a href="https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv" target="_blank" rel="nofollow noopener noreferrer">ESMA: interim register, e-money token issuers</a></li>
+<li><a href="https://www.esma.europa.eu/sites/default/files/2024-12/ARTZZ.csv" target="_blank" rel="nofollow noopener noreferrer">ESMA: interim register, asset-referenced token issuers</a></li>
+<li><a href="https://www.circle.com/legal/usdc-terms" target="_blank" rel="nofollow noopener noreferrer">Circle: USDC terms</a></li>
+<li><a href="https://www.circle.com/legal/mica-redemption-policy" target="_blank" rel="nofollow noopener noreferrer">Circle: MiCA redemption policy</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm" target="_blank" rel="nofollow noopener noreferrer">US Congress: GENIUS Act, Public Law 119-27</a></li>
+<li><a href="https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the" target="_blank" rel="nofollow noopener noreferrer">Federal Register: OCC final rule implementing the GENIUS Act</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2026/102/data.htm" target="_blank" rel="nofollow noopener noreferrer">legislation.gov.uk: SI 2026/102</a></li>
+<li><a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation" target="_blank" rel="nofollow noopener noreferrer">FCA: new regime for cryptoasset regulation</a></li>
+<li><a href="https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/" target="_blank" rel="nofollow noopener noreferrer">HKMA: stablecoin issuers</a></li>
+<li><a href="https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework" target="_blank" rel="nofollow noopener noreferrer">MAS: consultation on stablecoin legislative amendments</a></li>
+<li><a href="https://rulebook.centralbank.ae/en/rulebook/payment-token-services-regulation" target="_blank" rel="nofollow noopener noreferrer">Central Bank of the UAE: Payment Token Services Regulation</a></li>
+<li><a href="https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2019/holdings-of-cryptocurrencies-june-2019.pdf" target="_blank" rel="nofollow noopener noreferrer">IFRS: holdings of cryptocurrencies, June 2019</a></li>
+<li><a href="https://www.ifrs.org/news-and-events/news/2026/11/iasb-decisions-from-the-november-2026-meeting/" target="_blank" rel="nofollow noopener noreferrer">IFRS: IASB decisions, November 2026</a></li>
+<li><a href="https://www.prnewswire.com/news-releases/moneygram-launches-mgusd-a-stablecoin-to-power-its-own-global-network-302787799.html" target="_blank" rel="nofollow noopener noreferrer">PR Newswire: MoneyGram release on MGUSD</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Planning a Payment Business?</h3><p>Tell us which flows you want to run and for whom. We will map the licence you need and the file behind it.</p><a href="/contact/?topic=payments" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">2 Mar 2026</div><div style="font-size:.78rem;color:var(--muted)">EBA transition period ended</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">EUR 1,000</div><div style="font-size:.78rem;color:var(--muted)">Self-hosted wallet check above</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">26</div><div style="font-size:.78rem;color:var(--muted)">E-money token issuers, Dec 2026</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">18 Jan 2027</div><div style="font-size:.78rem;color:var(--muted)">GENIUS Act applies by this date</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/banking-licenses/crypto-payment-processing/">Crypto Payment Processing</a></li>
+<li><a href="/banking-licenses/emi/">EMI Licence</a></li>
+<li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+<li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance Guide</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Planning a Payment Business?</h2>
+      <p class="cta-lead">Tell us which flows you want to run and for whom. We will map the licence you need and the file behind it. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>

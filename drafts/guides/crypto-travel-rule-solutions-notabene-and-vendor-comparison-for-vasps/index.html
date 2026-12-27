@@ -1,0 +1,899 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notabene Travel Rule and Other Solutions for VASPs</title>
+    <meta name="description" content="Notabene Travel Rule and other tools compared for VASPs: protocols, EU transfer rules, self-hosted wallet checks, missing data and how to choose.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps/">
+    <meta property="og:title" content="Notabene Travel Rule and Other Solutions for VASPs">
+    <meta property="og:description" content="Notabene Travel Rule and other tools compared for VASPs: protocols, EU transfer rules, self-hosted wallet checks, missing data and how to choose.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/bitcoin-coins-metal-chain-security.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);word-break:break-all;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Notabene Travel Rule and Other Solutions for VASPs",
+     "item": "https://cryptolicenses.net/guides/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps/#article",
+   "headline": "Notabene Travel Rule and Other Solutions: How VASPs Send Data and Check Counterparties",
+   "description": "Notabene Travel Rule and other tools compared for VASPs: protocols, EU transfer rules, self-hosted wallet checks, missing data and how to choose.",
+   "url": "https://cryptolicenses.net/guides/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps/",
+   "datePublished": "2027-01-31",
+   "dateModified": "2027-01-31",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/bitcoin-coins-metal-chain-security.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Notabene used for in Travel Rule compliance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Notabene is a commercial platform that providers use to identify counterparties and exchange Travel Rule data. The company states that it offers information on more than 2,500 VASPs and can reach counterparties that run no solution of their own. These are vendor claims. Test them against the list of providers you actually transact with, and remember that the legal duty remains with your firm whichever product you connect."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a minimum amount for the Travel Rule in the EU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, not between crypto-asset service providers. The EU regime applies to transfers of any value, so a very small withdrawal to another provider still needs originator and beneficiary data. The figure of EUR 1,000 that often appears relates to self-hosted addresses, where it triggers an additional ownership or control check. It is not an exemption for small transfers between providers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the Travel Rule apply to self-hosted wallets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, although there is no second provider to receive a message, so your firm obtains the data from its own customer and keeps them. Above the EUR 1,000 level you also need to establish whether that customer owns or controls the address. The Regulation and the EBA guidelines phrase the boundary slightly differently, so decide how your system treats an amount of exactly EUR 1,000."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the sunrise issue?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It describes uneven timing between countries. One provider is already bound to send and obtain data while its counterpart sits somewhere that has not switched the obligation on, and may have no system to respond. The practical answer is a documented decision for each such counterparty: whether to transact, on what limits, which data to collect yourself and at what point the relationship ends."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Travel Rule solution does Binance use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Binance says Global Travel Rule, known as GTR, is its main solution. If Binance is a frequent destination or source for your customers, ask candidate suppliers how a message reaches GTR, whether that route is live in production and what happens when it fails. A claim of interoperability on a website should be confirmed with a test transfer in both directions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Coinbase TRUST solution?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "TRUST is a network that Coinbase presents as a way for member firms to exchange Travel Rule information directly with each other over encrypted channels, after meeting entry requirements on money laundering controls, security and privacy. Coinbase also describes TRUSThub as open to providers outside the membership. For a firm choosing a tool, the question is whether your main counterparties can be reached through it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a CASP send Travel Rule data after the transaction?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not in the EU. The information has to arrive before the transfer or together with it, and the EBA sets the latest point at the start of the blockchain transaction. A temporary allowance for systems with technical limitations expired on 31 July 2025. Requests for missing fields are a remedy for gaps in an incoming transfer, not a method for routine later delivery."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is IVMS 101?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a shared data format published by interVASP for describing the originator and the beneficiary of a virtual asset transfer. It lets two systems read names, identifiers and related fields the same way. It does not carry the message anywhere. You still need a protocol or network to deliver it, and both sides must be able to connect through that route."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should a CASP do when originator data are missing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Treat it as a risk decision made under a written procedure. The options are to reject or return the transfer, or to ask the sending side for the information and keep the assets unavailable until it arrives. Record the reason, track the deadline and note which counterparty caused the problem, since repeated gaps from one source should change how you deal with it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long are Travel Rule records kept in the EU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Five years is the standard period under the Regulation. Once it expires, the personal data are to be deleted, except where national law calls for longer retention, and any extension is capped at five further years. Check the national rule in each member state where you operate, then configure deletion in both your own systems and the supplier's."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Travel Rule threshold in the US and the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The United States applies its recordkeeping and travel rule to transmittals of USD 3,000 or more. In the United Kingdom, fuller originator and beneficiary information is required at GBP 800 or more where not every business in the chain is based in the UK. Those figures should not be read across to the EU, which sets no minimum between providers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do Travel Rule solutions talk to each other?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some do, and several suppliers and networks advertise connections across protocols. Coverage still varies by counterparty, so a general statement is not enough. Ask for the specific routes to the providers you use, run messages both ways and repeat the test after any change of vendor or protocol version on either side. Keep the results with your counterparty files."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}.gd-table .jx-table{margin-top:0;min-width:520px}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Notabene Travel Rule and Other Solutions for VASPs</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/bitcoin-coins-metal-chain-security.jpg" alt="Bitcoin coins wrapped in a metal chain" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">Travel Rule</div>
+<h1 class="hero-h1">Notabene Travel Rule and Other Solutions: How VASPs Send Data and Check Counterparties</h1>
+<p class="hero-intro">This guide is written for compliance leads and founders of exchanges, custodians and other VASPs or CASPs who are choosing a tool or replacing one. It works from Regulation (EU) 2023/1113, the EBA Travel Rule Guidelines and official texts from other jurisdictions, with rule status checked on 27 December 2026. Vendor descriptions come from each company's own pages and are not a ranking.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~16 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>January 2027</div>
+<div class="hero-meta-item"><span>Category</span>Compliance</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#what-a-travel-rule-solution-does-and-where-the-duty-stays">What a Travel Rule solution does and where the duty stays</a></li>
+<li class="toc-item"><a href="#notabene-other-vendors-networks-and-protocols-compared">Notabene, other vendors, networks and protocols compared</a></li>
+<li class="toc-item"><a href="#what-eu-law-requires-on-each-transfer">What EU law requires on each transfer</a></li>
+<li class="toc-item"><a href="#thresholds-and-rules-outside-the-eu">Thresholds and rules outside the EU</a></li>
+<li class="toc-item"><a href="#how-a-travel-rule-message-moves-step-by-step">How a Travel Rule message moves, step by step</a></li>
+<li class="toc-item"><a href="#missing-data-reject-return-or-request">Missing data: reject, return or request</a></li>
+<li class="toc-item"><a href="#self-hosted-wallets-and-the-eur-1-000-check">Self-hosted wallets and the EUR 1,000 check</a></li>
+<li class="toc-item"><a href="#the-sunrise-issue-and-counterparty-due-diligence">The sunrise issue and counterparty due diligence</a></li>
+<li class="toc-item"><a href="#data-protection-and-record-keeping">Data protection and record keeping</a></li>
+<li class="toc-item"><a href="#build-or-buy">Build or buy</a></li>
+<li class="toc-item"><a href="#selection-checklist-testing-and-rollout">Selection checklist, testing and rollout</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>A Travel Rule solution sends and receives originator and beneficiary data between crypto service providers, helps identify the counterparty and keeps a record of the exchange. Buying one does not move the legal duty: your firm still answers for each transfer. Five things decide the choice: which counterparties it reaches, which protocols it speaks, how it handles self-hosted wallets, where personal data sit and how it fits your own systems.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>A Travel Rule tool carries and records data, but your firm remains responsible for each transfer it releases or accepts.</li><li>Judge suppliers against your own counterparty list, since directory size says little about whether your usual partners will answer.</li><li>In the EU, small transfers between providers need the same information as large ones, so filters by value are a mistake.</li><li>Write down how your system treats a self-hosted transfer of exactly EUR 1,000, because the two EU texts differ.</li><li>Test failed messages, outages and deposits without data before launch, then repeat whenever a counterparty changes provider.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">30 Dec 2024</div><div class="ig-stat-label">EU transfer rules apply from</div></div>
+<div class="ig-stat"><div class="ig-stat-value">No minimum</div><div class="ig-stat-label">Threshold between EU CASPs</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 1,000</div><div class="ig-stat-label">Self-hosted wallet check level</div></div>
+<div class="ig-stat"><div class="ig-stat-value">3 days</div><div class="ig-stat-label">Missing data deadline within EU</div></div>
+<div class="ig-stat"><div class="ig-stat-value">5 years</div><div class="ig-stat-label">EU record retention period</div></div>
+<div class="ig-stat"><div class="ig-stat-value">USD 3,000</div><div class="ig-stat-label">US travel rule starting amount</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published January 2027.</p>
+</section>
+
+<section class="guide-section" id="what-a-travel-rule-solution-does-and-where-the-duty-stays">
+<div class="section-label">Section 1: Basics</div>
+<h2 class="section-h2">What a Travel Rule solution does and where the duty stays</h2>
+<div class="prose">
+<p>Identifying data about the sender and the recipient must move with a crypto transfer, or ahead of it, between the two providers. If the basics are new to you, start with <a href="/guides/what-is-fatf-travel-rule/">what the FATF Travel Rule is</a> and come back for the operational side.</p>
+<p>A solution is the plumbing around that duty. It typically has to do four jobs:</p>
+<ul><li>work out whether the receiving or sending address belongs to another provider or to a self-hosted wallet;</li><li>deliver a structured data message to the right counterparty;</li><li>receive messages, match them to blockchain transactions and flag gaps;</li><li>store what was sent, received, rejected and why.</li></ul>
+<p>None of this transfers responsibility to the supplier. Under the EU rules, the originator's CASP <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">may not initiate or execute a transfer</a> before the information duties of Article 14 are fully met. A tool that is down, or that cannot reach a counterparty, does not change that sentence. Your procedures have to say what happens then.</p>
+<p>The purchase is one part of an <a href="/corporate-services/aml-kyc/">AML and KYC programme for crypto firms</a>, alongside screening, monitoring and staff who can decide on exceptions.</p>
+<h3>Five criteria that separate the options</h3>
+<ol><li><strong>Counterparty reach.</strong> Take your actual transfer history and count which providers you send to and receive from. A large directory matters less than coverage of your own list.</li><li><strong>Protocol support.</strong> Ask which messaging protocols work in production today and which are only announced.</li><li><strong>Self-hosted wallet checks.</strong> The tool should support the verification methods your policy names, and record the result.</li><li><strong>Data protection.</strong> Know where originator and beneficiary data are stored, who can read them and how they are deleted.</li><li><strong>Fit with your systems.</strong> Withdrawal and deposit flows must be able to pause on a missing field and resume without manual rekeying.</li></ol>
+</div>
+</section>
+
+<section class="guide-section" id="notabene-other-vendors-networks-and-protocols-compared">
+<div class="section-label">Section 2: Comparison</div>
+<h2 class="section-h2">Notabene, other vendors, networks and protocols compared</h2>
+<div class="prose">
+<p>The market mixes different things under one label: commercial products, member networks, open protocols and a data standard. The table separates them. Each entry reflects what the company or body says on its own site, as read in December 2026.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Protocols or interoperability stated</th><th scope="col">Delivery or data model stated</th></tr></thead>
+<tbody>
+<tr><td>Notabene</td><td>Vendor platform</td><td>Own open Transaction Authorization Protocol (TAP)</td><td>Data exchange even with counterparties that lack a solution</td></tr>
+<tr><td>Sumsub</td><td>Vendor product</td><td>Talks to VASPs using different Travel Rule tools</td><td>Ask the vendor</td></tr>
+<tr><td>21 Analytics</td><td>Vendor product</td><td>Leading contributor to TRP; built-in TRUST access</td><td>Fully on-premise</td></tr>
+<tr><td>TRUST</td><td>Member network</td><td>TRUSThub reaches members and non-members</td><td>Member to member, end-to-end encrypted</td></tr>
+<tr><td>GTR</td><td>Network</td><td>Binance uses it as its main solution</td><td>Secure channel between VASPs</td></tr>
+<tr><td>CODE</td><td>Network and protocol service</td><td>Connects across protocols</td><td>Ask the provider</td></tr>
+<tr><td>TRP</td><td>Open protocol</td><td>API under the OpenVASP Association</td><td>Depends on your implementation</td></tr>
+<tr><td>TRISA Envoy</td><td>Open source node</td><td>Works with TRISA and TRP</td><td>A node you operate</td></tr>
+<tr><td>IVMS 101</td><td>Data standard</td><td>Common format for originator and beneficiary data</td><td>Not a delivery channel</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/crypto-travel-rule-solutions-notabene-and-vendor-comparison-for-vasps.webp" alt="EU Travel Rule Figures for Crypto Transfers: EU rules apply 30 Dec 2024; Transfers between CASPs No minimum; Self-hosted address check Over EUR 1,000; Deadline to supply missing data 3 and 5 days; Record retention 5 years" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>Regulation (EU) 2023/1113 and EBA guidelines, as of December 2026</figcaption></figure>
+<div class="prose">
+<h3>Notabene, Sumsub and 21 Analytics</h3>
+<p>According to <a href="https://notabene.id/travel-rule" target="_blank" rel="nofollow noopener noreferrer">its own Travel Rule page</a>, Notabene gives access to information on over 2,500 VASPs and lets users exchange data with counterparties that have no Travel Rule solution. Its site also describes TAP as <a href="https://notabene.id" target="_blank" rel="nofollow noopener noreferrer">an open protocol for pre-transaction messages</a>. A directory entry is not the same as a counterparty that answers, so test both claims.</p>
+<p>Sumsub says <a href="https://sumsub.com/travel-rule/" target="_blank" rel="nofollow noopener noreferrer">its Travel Rule product</a> communicates with VASPs that use different tools and can submit data for transfers below USD/EUR 1,000. The second point is relevant in the EU, where small transfers carry the same requirements as large ones.</p>
+<p>21 Analytics states on <a href="https://21analytics.ch" target="_blank" rel="nofollow noopener noreferrer">its site</a> that it is the leading contributor to the TRP standard, has built-in access to the TRUST network and runs 100% on-premise. An on-premise model keeps the data on your own infrastructure, and it also puts hosting and uptime on your team.</p>
+<h3>Coinbase TRUST and Binance GTR</h3>
+<p>Coinbase describes TRUST as a network whose members must meet core anti-money laundering, security and privacy requirements before joining. It says data go <a href="https://www.coinbase.com/travelrule" target="_blank" rel="nofollow noopener noreferrer">directly from one TRUST member to another</a> through end-to-end encrypted channels, and that TRUSThub lets any VASP, member or not, share Travel Rule information.</p>
+<p>For customers, Coinbase's <a href="https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/travel-rule" target="_blank" rel="nofollow noopener noreferrer">help page for Travel Rule transfers</a> says in its EU section that anyone sending more than EUR 1,000 to a self-hosted wallet must verify control of it, and that deposits are held for up to 10 minutes so the sending VASP can provide information.</p>
+<p>Binance states that it uses <a href="https://www.binance.com/en-GB/learn/travel-rule" target="_blank" rel="nofollow noopener noreferrer">Global Travel Rule (GTR) as its main compliance solution</a>. CODE, for its part, says it <a href="https://codevasp.com/" target="_blank" rel="nofollow noopener noreferrer">connects across protocols with a single integration</a> and lists VerifyVASP, GTR, Sumsub, Sygna, Notabene and CryptoSwift beside itself. It also reports connections with 350+ VASPs across 60 countries.</p>
+<h3>Protocols and the data standard</h3>
+<p>interVASP publishes <a href="https://www.intervasp.org/" target="_blank" rel="nofollow noopener noreferrer">IVMS 101</a>, a common language for the originator and beneficiary information that VASPs exchange. <a href="https://gitlab.com/openvasp/travel-rule-protocol/-/raw/master/README.md" target="_blank" rel="nofollow noopener noreferrer">TRP</a> describes itself as an API for complying with the FATF recommendations and belongs to the OpenVASP Association. TRISA says <a href="https://trisa.dev/" target="_blank" rel="nofollow noopener noreferrer">its open source node, Envoy</a>, works with both the TRISA and TRP protocols.</p>
+<p>Two tools can support the same data standard and still fail to reach each other.</p>
+</div>
+</section>
+
+<section class="guide-section" id="what-eu-law-requires-on-each-transfer">
+<div class="section-label">Section 3: EU rules</div>
+<h2 class="section-h2">What EU law requires on each transfer</h2>
+<div class="prose">
+<p>Regulation (EU) 2023/1113 has applied since <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">30 December 2024</a>, and the EBA guidelines EBA/GL/2024/11 apply from the same date. There is no minimum amount between CASPs: recital 30 says crypto-asset transfers should meet the same requirements regardless of value.</p>
+<p>Under Article 14, the originator's CASP sends the originator's name together with the other originator data the Article lists. On the beneficiary side, the message carries the beneficiary's name, plus the distributed ledger address, account number and LEI where these exist.</p>
+<p>Timing and transport are set as follows:</p>
+<ul><li>The data go in advance of the transfer, or simultaneously or concurrently with it, securely and in line with the GDPR.</li><li>They need not be attached to or included in the on-chain transaction.</li><li>The EBA guidelines add that data may travel on-chain or separately, immediately and securely, and no later than the start of the blockchain transaction.</li></ul>
+<p>The guidelines also gave infrastructures with technical limitations a transitional tolerance that <a href="https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf" target="_blank" rel="nofollow noopener noreferrer">ran until 31 July 2025</a>. It has ended.</p>
+<p>Firms preparing for authorisation can read this alongside <a href="/crypto-licenses/europe/mica-compliance/">MiCA compliance</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="thresholds-and-rules-outside-the-eu">
+<div class="section-label">Section 4: Other markets</div>
+<h2 class="section-h2">Thresholds and rules outside the EU</h2>
+<div class="prose">
+<p>One configured threshold will not cover customers and counterparties abroad.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Jurisdiction</th><th scope="col">Rule and figure</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><td>European Union</td><td>No minimum between CASPs</td><td>Applying since 30 December 2024</td></tr>
+<tr><td>United States</td><td>Recordkeeping and travel rule from USD 3,000</td><td>In force</td></tr>
+<tr><td>United Kingdom</td><td>Fuller information from GBP 800 where not all businesses are in the UK</td><td>In force</td></tr>
+<tr><td>Switzerland</td><td>Originator and beneficiary data with no threshold</td><td>Applies from 1 January 2027</td></tr>
+<tr><td>Singapore</td><td>Added checks above S$1,500</td><td>In force, notice revised 30 June 2025</td></tr>
+<tr><td>Dubai (VARA)</td><td>Data above AED 3,500</td><td>In force</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>In the United States, <a href="https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.410" target="_blank" rel="nofollow noopener noreferrer">31 CFR 1010.410</a> covers transmittals of funds of USD 3,000 or more, and <a href="https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" target="_blank" rel="nofollow noopener noreferrer">FinCEN's May 2019 guidance</a> says convertible virtual currency transactions qualify as transmittals of funds that may fall within it. The <a href="https://www.legislation.gov.uk/uksi/2017/692/part/7A" target="_blank" rel="nofollow noopener noreferrer">UK regulations, Part 7A</a>, require fuller information when the transfer is GBP 800 or more and not all the businesses involved are in the UK.</p>
+<p>Swiss text applying from 1 January 2027 requires, under <a href="https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20270101/de/html/fedlex-data-admin-ch-eli-cc-2015-390-20270101-de-html-1.html" target="_blank" rel="nofollow noopener noreferrer">Article 10(1) AMLO-FINMA</a>, the originator's name, account number and address and the beneficiary's name and account number. Singapore's <a href="https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/mas-notice-psn02.pdf" target="_blank" rel="nofollow noopener noreferrer">notice PSN02</a> asks for names and account numbers up to S$1,500, then verification and further originator data above it.</p>
+<p>Dubai's regulator requires originator and beneficiary data before a transfer above AED 3,500, and <a href="https://rulebooks.vara.ae/rulebook/g-fatf-travel-rule" target="_blank" rel="nofollow noopener noreferrer">applicants must show how they comply</a> during licensing. If you are still deciding where to apply, the <a href="/crypto-licenses/vasp-license/">VASP licence</a> overview sets the options next to each other.</p>
+<p>At the international level, FATF agreed a revision of Recommendation 16 in June 2025. It is adopted and not yet in effect: the changes <a href="https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html" target="_blank" rel="nofollow noopener noreferrer">come into effect by the end of 2030</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-a-travel-rule-message-moves-step-by-step">
+<div class="section-label">Section 5: Message flow</div>
+<h2 class="section-h2">How a Travel Rule message moves, step by step</h2>
+<div class="prose">
+<p>Vendor screens differ, but an outgoing transfer under EU rules follows a recognisable path.</p>
+<ol><li>The customer asks to withdraw and names the recipient and the destination address.</li><li>Your system establishes whether the address is held by another provider or is self-hosted.</li><li>For a provider, you identify the counterparty and check that you are willing to send it personal data.</li><li>The tool builds the message from your records, ideally in IVMS 101 form.</li><li>The message goes to the counterparty before the transaction, or at the latest as it starts.</li><li>The counterparty confirms, asks for missing data or declines.</li><li>The blockchain transaction is released only once your Article 14 duties are met.</li><li>Both the message and the outcome are stored against the transaction.</li></ol>
+<p>Incoming transfers run the other way round. The deposit arrives, your system matches it to a message, checks that the required fields are present and compares the beneficiary with your own customer record. Only then should the assets become available. Short holds are the visible result, which is why the product team needs to be involved early.</p>
+<p>Ask each supplier to show a timeout, a rejected message and a deposit with no message at all, not only the clean run.</p>
+</div>
+</section>
+
+<section class="guide-section" id="missing-data-reject-return-or-request">
+<div class="section-label">Section 6: Exceptions</div>
+<h2 class="section-h2">Missing data: reject, return or request</h2>
+<div class="prose">
+<p>Article 17 of the Regulation deals with incoming transfers that lack information. On a risk basis, the beneficiary's CASP either <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">rejects or returns the transfer</a>, or requests the required data before making the assets available.</p>
+<p>If you request, the EBA guidelines say to set a reasonable deadline. It should not exceed three working days for transfers within the Union and five working days for transfers from outside it, counted from the day the gap is identified. Longer deadlines of up to seven days may be set in some cases.</p>
+<p>Your procedure should answer these points before the first exception arrives:</p>
+<ul><li>which missing fields lead to immediate rejection or return;</li><li>who can approve a request instead, and on what risk grounds;</li><li>how the clock is tracked and what happens when it runs out;</li><li>how repeated failures by one counterparty are recorded and escalated.</li></ul>
+<p>Exceptions usually sit with <a href="/guides/crypto-compliance-officer-mlro/">the MLRO who handles Travel Rule exceptions</a>, supported by operations staff.</p>
+</div>
+</section>
+
+<section class="guide-section" id="self-hosted-wallets-and-the-eur-1-000-check">
+<div class="section-label">Section 7: Wallets</div>
+<h2 class="section-h2">Self-hosted wallets and the EUR 1,000 check</h2>
+<div class="prose">
+<p>A self-hosted address has no provider on the other side to receive a message. The duty does not disappear; your firm collects the information from its own customer.</p>
+<p>For transfers to such an address, the Regulation applies an extra check in the case of an amount <strong>exceeding EUR 1,000</strong>: the originator's CASP <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">assesses whether the originator owns or controls the address</a>. The EBA guidelines word the trigger differently. They say CASPs should determine whether the transfer <a href="https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf" target="_blank" rel="nofollow noopener noreferrer"><strong>amounts to or exceeds</strong> EUR 1,000</a>.</p>
+<p>The difference matters at exactly EUR 1,000. Setting the system to trigger at that amount and above satisfies both wordings; write the choice into your policy so that an auditor can see it was deliberate.</p>
+<p>Two of the verification methods in the EBA guidelines are easy to build into a withdrawal flow:</p>
+<ul><li>the customer sends a predefined amount, preferably the smallest unit of the asset, from and to the address;</li><li>the customer signs a specific message with the key that controls the address.</li></ul>
+<p>Check which methods a tool supports for the chains and wallets your customers use. A signing method that works for one asset may not work for another.</p>
+</div>
+</section>
+
+<section class="guide-section" id="the-sunrise-issue-and-counterparty-due-diligence">
+<div class="section-label">Section 8: Counterparties</div>
+<h2 class="section-h2">The sunrise issue and counterparty due diligence</h2>
+<div class="prose">
+<p>The "sunrise issue" is the gap created when one country applies the Travel Rule and another does not yet. Your message is ready, and the provider abroad cannot receive it or has no duty to send one back.</p>
+<p>The EBA guidelines treat a counterparty based in a country that has not yet implemented the obligation as a risk factor. That calls for a decision per counterparty: whether to transact, with what limits, what data to collect from your own customer and when to stop. Vendor features that reach providers without their own solution, such as the one Notabene describes, may help with delivery. They do not show how the recipient handles personal data.</p>
+<p>Counterparty checks therefore come before messaging. Under the rules added to the EU AML directive by Article 38 of the Regulation, a CASP entering a correspondent relationship with a non-EU provider determines whether that respondent is licensed or registered and assesses its AML and counter-terrorist financing controls.</p>
+<p>A practical file on each counterparty records:</p>
+<ul><li>the legal entity and country;</li><li>its licence or registration and where you confirmed it;</li><li>the protocol or network it uses and a successful test message;</li><li>its data protection arrangements;</li><li>your risk rating, the approver and the next review date.</li></ul>
+</div>
+</section>
+
+<section class="guide-section" id="data-protection-and-record-keeping">
+<div class="section-label">Section 9: Privacy</div>
+<h2 class="section-h2">Data protection and record keeping</h2>
+<div class="prose">
+<p>Travel Rule messages are bundles of personal data moving between companies, often across borders. Article 25 of the Regulation says processing those data <a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">for commercial purposes is prohibited</a>. Your marketing team cannot use them, and your supplier contract should say the supplier cannot either.</p>
+<p>Article 26 sets retention at five years. After that, personal data are deleted unless national law requires longer keeping, which may not exceed a further five years.</p>
+<p>Put these questions to a supplier in writing:</p>
+<ul><li>Where are messages and customer data stored, and who holds the encryption keys?</li><li>Can staff of the vendor read message content?</li><li>Which subprocessors are involved?</li><li>How are retention periods and deletion applied by country?</li><li>Can you export everything if you leave, in a usable format?</li></ul>
+</div>
+</section>
+
+<section class="guide-section" id="build-or-buy">
+<div class="section-label">Section 10: Build or buy</div>
+<h2 class="section-h2">Build or buy</h2>
+<div class="prose">
+<p>Open protocols make an in-house build possible. You could run TRISA's Envoy node or implement TRP, format messages to IVMS 101 and keep the data in house. That gives control over storage and release cycles.</p>
+<p>It also leaves you with the counterparty directory, onboarding of each new peer, monitoring, incident handling and updates whenever a rule or protocol changes. Buying shifts much of that engineering to a supplier, while the policy decisions and the liability stay with you.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Question</th><th scope="col">Leans towards building</th><th scope="col">Leans towards buying</th></tr></thead>
+<tbody>
+<tr><td>Who are your counterparties?</td><td>A short, stable list on open protocols</td><td>Many providers on different tools</td></tr>
+<tr><td>What engineering capacity exists?</td><td>A team that can run nodes and on-call</td><td>Little spare capacity</td></tr>
+<tr><td>How strict is data location?</td><td>Data must stay on your infrastructure</td><td>A hosted service is acceptable</td></tr>
+<tr><td>How fast must you launch?</td><td>Time to develop and test</td><td>A live deadline, such as a licence file</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>An on-premise commercial product is a middle route. Set out the reasoning in your <a href="/corporate-services/compliance/">compliance setup and policies</a>, because supervisors will ask how the arrangement works and who checks it.</p>
+</div>
+</section>
+
+<section class="guide-section" id="selection-checklist-testing-and-rollout">
+<div class="section-label">Section 11: Rollout</div>
+<h2 class="section-h2">Selection checklist, testing and rollout</h2>
+<div class="prose">
+<p>Use the same questions for each candidate and ask for evidence, not slides.</p>
+<ul><li>Which of your top counterparties can receive a message from this tool today?</li><li>Which protocols are live, and can you see a delivery across two of them?</li><li>Does it collect and send the Article 14 fields, including LEI where one exists?</li><li>Can a withdrawal be blocked automatically until the data are complete?</li><li>Are request deadlines, rejections and returns tracked with timestamps?</li><li>Which self-hosted verification methods work on your chains?</li><li>Are thresholds configurable by jurisdiction?</li><li>What happens during an outage, and how are queued transfers handled?</li><li>Where do the data sit, and how do you get them out on exit?</li></ul>
+<p>Then test in stages. Start in a sandbox with your own data fields and deliberately broken messages. Move to a small set of friendly counterparties with low-value live transfers. Widen only after reconciliation shows that each blockchain transaction has a matching message or a recorded exception.</p>
+<p>Before full launch, agree who watches the exception queue out of hours, train support staff to explain holds in plain words and set a review date for counterparty files and thresholds. Repeat the delivery tests whenever you or a major counterparty changes provider.</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">What is Notabene used for in Travel Rule compliance?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Notabene is a commercial platform that providers use to identify counterparties and exchange Travel Rule data. The company states that it offers information on more than 2,500 VASPs and can reach counterparties that run no solution of their own. These are vendor claims. Test them against the list of providers you actually transact with, and remember that the legal duty remains with your firm whichever product you connect.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is there a minimum amount for the Travel Rule in the EU?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No, not between crypto-asset service providers. The EU regime applies to transfers of any value, so a very small withdrawal to another provider still needs originator and beneficiary data. The figure of EUR 1,000 that often appears relates to self-hosted addresses, where it triggers an additional ownership or control check. It is not an exemption for small transfers between providers.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does the Travel Rule apply to self-hosted wallets?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes, although there is no second provider to receive a message, so your firm obtains the data from its own customer and keeps them. Above the EUR 1,000 level you also need to establish whether that customer owns or controls the address. The Regulation and the EBA guidelines phrase the boundary slightly differently, so decide how your system treats an amount of exactly EUR 1,000.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the sunrise issue?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It describes uneven timing between countries. One provider is already bound to send and obtain data while its counterpart sits somewhere that has not switched the obligation on, and may have no system to respond. The practical answer is a documented decision for each such counterparty: whether to transact, on what limits, which data to collect yourself and at what point the relationship ends.</p></div></div>
+<div class="faq-item"><button class="faq-q">Which Travel Rule solution does Binance use?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Binance says Global Travel Rule, known as GTR, is its main solution. If Binance is a frequent destination or source for your customers, ask candidate suppliers how a message reaches GTR, whether that route is live in production and what happens when it fails. A claim of interoperability on a website should be confirmed with a test transfer in both directions.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the Coinbase TRUST solution?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>TRUST is a network that Coinbase presents as a way for member firms to exchange Travel Rule information directly with each other over encrypted channels, after meeting entry requirements on money laundering controls, security and privacy. Coinbase also describes TRUSThub as open to providers outside the membership. For a firm choosing a tool, the question is whether your main counterparties can be reached through it.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can a CASP send Travel Rule data after the transaction?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Not in the EU. The information has to arrive before the transfer or together with it, and the EBA sets the latest point at the start of the blockchain transaction. A temporary allowance for systems with technical limitations expired on 31 July 2025. Requests for missing fields are a remedy for gaps in an incoming transfer, not a method for routine later delivery.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is IVMS 101?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It is a shared data format published by interVASP for describing the originator and the beneficiary of a virtual asset transfer. It lets two systems read names, identifiers and related fields the same way. It does not carry the message anywhere. You still need a protocol or network to deliver it, and both sides must be able to connect through that route.</p></div></div>
+<div class="faq-item"><button class="faq-q">What should a CASP do when originator data are missing?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Treat it as a risk decision made under a written procedure. The options are to reject or return the transfer, or to ask the sending side for the information and keep the assets unavailable until it arrives. Record the reason, track the deadline and note which counterparty caused the problem, since repeated gaps from one source should change how you deal with it.</p></div></div>
+<div class="faq-item"><button class="faq-q">How long are Travel Rule records kept in the EU?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Five years is the standard period under the Regulation. Once it expires, the personal data are to be deleted, except where national law calls for longer retention, and any extension is capped at five further years. Check the national rule in each member state where you operate, then configure deletion in both your own systems and the supplier's.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the Travel Rule threshold in the US and the UK?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The United States applies its recordkeeping and travel rule to transmittals of USD 3,000 or more. In the United Kingdom, fuller originator and beneficiary information is required at GBP 800 or more where not every business in the chain is based in the UK. Those figures should not be read across to the EU, which sets no minimum between providers.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do Travel Rule solutions talk to each other?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Some do, and several suppliers and networks advertise connections across protocols. Coverage still varies by counterparty, so a general statement is not enough. Ask for the specific routes to the providers you use, run messages both ways and repeat the test after any change of vendor or protocol version on either side. Keep the results with your counterparty files.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2023/1113</a></li>
+<li><a href="https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf" target="_blank" rel="nofollow noopener noreferrer">EBA: Travel Rule Guidelines EBA/GL/2024/11</a></li>
+<li><a href="https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html" target="_blank" rel="nofollow noopener noreferrer">FATF: Update to Recommendation 16, June 2025</a></li>
+<li><a href="https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" target="_blank" rel="nofollow noopener noreferrer">FinCEN: Guidance on convertible virtual currency, May 2019</a></li>
+<li><a href="https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.410" target="_blank" rel="nofollow noopener noreferrer">eCFR: 31 CFR 1010.410</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2017/692/part/7A" target="_blank" rel="nofollow noopener noreferrer">UK legislation: Money Laundering Regulations 2017, Part 7A</a></li>
+<li><a href="https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20270101/de/html/fedlex-data-admin-ch-eli-cc-2015-390-20270101-de-html-1.html" target="_blank" rel="nofollow noopener noreferrer">Fedlex: AMLO-FINMA, version of 1 January 2027</a></li>
+<li><a href="https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/mas-notice-psn02.pdf" target="_blank" rel="nofollow noopener noreferrer">MAS: Notice PSN02</a></li>
+<li><a href="https://rulebooks.vara.ae/rulebook/g-fatf-travel-rule" target="_blank" rel="nofollow noopener noreferrer">VARA Rulebook: FATF Travel Rule</a></li>
+<li><a href="https://notabene.id/travel-rule" target="_blank" rel="nofollow noopener noreferrer">Notabene: Travel Rule</a></li>
+<li><a href="https://notabene.id" target="_blank" rel="nofollow noopener noreferrer">Notabene: company site</a></li>
+<li><a href="https://sumsub.com/travel-rule/" target="_blank" rel="nofollow noopener noreferrer">Sumsub: Travel Rule</a></li>
+<li><a href="https://21analytics.ch" target="_blank" rel="nofollow noopener noreferrer">21 Analytics: company site</a></li>
+<li><a href="https://www.coinbase.com/travelrule" target="_blank" rel="nofollow noopener noreferrer">Coinbase: TRUST and the Travel Rule</a></li>
+<li><a href="https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/travel-rule" target="_blank" rel="nofollow noopener noreferrer">Coinbase Help: Travel Rule</a></li>
+<li><a href="https://www.binance.com/en-GB/learn/travel-rule" target="_blank" rel="nofollow noopener noreferrer">Binance: Travel Rule</a></li>
+<li><a href="https://codevasp.com/" target="_blank" rel="nofollow noopener noreferrer">CODE: company site</a></li>
+<li><a href="https://www.intervasp.org/" target="_blank" rel="nofollow noopener noreferrer">interVASP: IVMS 101</a></li>
+<li><a href="https://gitlab.com/openvasp/travel-rule-protocol/-/raw/master/README.md" target="_blank" rel="nofollow noopener noreferrer">OpenVASP: Travel Rule Protocol README</a></li>
+<li><a href="https://trisa.dev/" target="_blank" rel="nofollow noopener noreferrer">TRISA: project site</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Need Help With Compliance?</h3><p>Tell us about your business model and where your clients are. We will map the obligations that apply and the gaps to close first.</p><a href="/contact/?topic=compliance" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">30 Dec 2024</div><div style="font-size:.78rem;color:var(--muted)">EU transfer rules apply from</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">No minimum</div><div style="font-size:.78rem;color:var(--muted)">Threshold between EU CASPs</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">EUR 1,000</div><div style="font-size:.78rem;color:var(--muted)">Self-hosted wallet check level</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">3 days</div><div style="font-size:.78rem;color:var(--muted)">Missing data deadline within EU</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/guides/what-is-fatf-travel-rule/">What Is the FATF Travel Rule? Crypto Compliance Explained (2026)</a></li>
+<li><a href="/corporate-services/aml-kyc/">AML/KYC Services for Crypto &amp; Fintech</a></li>
+<li><a href="/guides/crypto-compliance-officer-mlro/">What Does a Crypto MLRO Do? Compliance Officer Role &amp; Requirements (2026)</a></li>
+<li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance Guide</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Need Help With Compliance?</h2>
+      <p class="cta-lead">Tell us about your business model and where your clients are. We will map the obligations that apply and the gaps to close first. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>
