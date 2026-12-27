@@ -305,6 +305,60 @@
       "slug": "white-label-crypto-exchange-how-it-works-costs-and-licence-requirements",
       "title": "How a White Label Exchange Works, What It Costs and Which Licence You Still Need",
       "status": "pending"
+    },
+    {
+      "date": "2027-03-28",
+      "slug": "crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan",
+      "title": "Crypto Casino Licences Compared: Curacao, Malta, Anjouan and the Isle of Man",
+      "status": "pending"
+    },
+    {
+      "date": "2027-04-04",
+      "slug": "crypto-kyc-providers-how-to-choose-and-what-regulators-expect",
+      "title": "Crypto KYC Providers: How to Choose One and What Regulators Expect",
+      "status": "pending"
+    },
+    {
+      "date": "2027-04-11",
+      "slug": "crypto-mining-is-it-legal-what-licence-and-accounting-applies",
+      "title": "Crypto Mining License: Legality, Licensing, Tax and Accounting Explained",
+      "status": "pending"
+    },
+    {
+      "date": "2027-04-18",
+      "slug": "us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds",
+      "title": "Money Transmitter Licence for Crypto: US State Rules and Surety Bonds",
+      "status": "pending"
+    },
+    {
+      "date": "2027-04-25",
+      "slug": "crypto-otc-desk-how-it-works-and-which-licence-it-needs",
+      "title": "Crypto OTC Desk: How It Works and Which Licence It Needs in 2027",
+      "status": "pending"
+    },
+    {
+      "date": "2027-05-02",
+      "slug": "crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund",
+      "title": "Crypto Fund Licence: Where and How to Set Up a Regulated Crypto Fund",
+      "status": "pending"
+    },
+    {
+      "date": "2027-05-09",
+      "slug": "crypto-regulation-in-africa-nigeria-south-africa-kenya-mauritius",
+      "title": "Crypto Regulation in Africa: Nigeria, South Africa, Kenya, Mauritius and Others Compared",
+      "status": "pending"
+    },
+    {
+      "date": "2027-05-16",
+      "slug": "offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama",
+      "title": "Offshore and Caribbean Crypto Regulation: BVI, Cayman, SVG, Panama and Others Compared",
+      "status": "pending"
+    },
+    {
+      "date": "2027-05-23",
+      "slug": "economic-substance-requirements-for-crypto-companies-office-staff-directors",
+      "title": "Economic Substance Requirements for Crypto Companies: Office, Staff and Directors by Jurisdiction",
+      "status": "pending"
     }
   ],
   "interlinking": {
@@ -1152,6 +1206,175 @@
           "white label exchange software": "/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/",
           "crypto white label": "/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/",
           "white label exchange model": "/guides/white-label-crypto-exchange-how-it-works-costs-and-licence-requirements/"
+        }
+      },
+      "crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan": {
+        "related_guides": [
+          "offshore-vs-onshore-crypto-license",
+          "best-crypto-license-jurisdiction"
+        ],
+        "related_pages": [
+          "/crypto-licenses/africa/anjouan/",
+          "/corporate-services/fintech-licensing/isle-of-man/",
+          "/corporate-services/fintech-licensing/"
+        ],
+        "keywords_to_anchor": {
+          "sports betting and iGaming sectors": "/guides/crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan/",
+          "GSC gambling licence applications": "/guides/crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan/",
+          "gambling licences for crypto casinos": "/guides/crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan/",
+          "crypto gambling license": "/guides/crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan/",
+          "Compare crypto casino licences": "/guides/crypto-gambling-license-crypto-casino-licensing-curacao-malta-anjouan/"
+        }
+      },
+      "crypto-kyc-providers-how-to-choose-and-what-regulators-expect": {
+        "related_guides": [
+          "crypto-compliance-officer-mlro",
+          "what-is-fatf-travel-rule"
+        ],
+        "related_pages": [
+          "/guides/aml-kyc-explained/",
+          "/guides/how-to-start-crypto-exchange/",
+          "/guides/no-kyc-exchanges-risks/"
+        ],
+        "keywords_to_anchor": {
+          "identity verification (IDV) provider": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "KYC onboarding and identity verification": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "KYC technology providers": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "crypto kyc providers": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "coinbase kyc provider": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "kyc providers crypto": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "kyc regulations crypto": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+          "choosing a crypto KYC provider": "/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/"
+        }
+      },
+      "crypto-mining-is-it-legal-what-licence-and-accounting-applies": {
+        "related_guides": [],
+        "related_pages": [
+          "/crypto-accounting/mining/",
+          "/regulation/pakistan/",
+          "/crypto-licenses/mena/uae/dmcc/"
+        ],
+        "keywords_to_anchor": {
+          "crypto mining": "/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/",
+          "crypto mining license": "/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/",
+          "accounting for crypto mining": "/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/",
+          "crypto mining accounting": "/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/"
+        }
+      },
+      "us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds": {
+        "related_guides": [
+          "what-is-msb-license"
+        ],
+        "related_pages": [
+          "/corporate-services/surety-bonds/",
+          "/banking-licenses/msb/",
+          "/crypto-licenses/americas/usa/"
+        ],
+        "keywords_to_anchor": {
+          "Money Transmitter Licence (MTL) applications": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "separate Money Transmitter Licences": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "State Money Transmitter Licences": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "money transmitter license crypto": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "crypto money transmitter license": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "cryptocurrency money transmitter license": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "money transmitter cryptocurrency": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "money transmitter license cryptocurrency": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "mtl license crypto": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/",
+          "US state licences for crypto": "/guides/us-money-transmitter-licences-for-crypto-state-by-state-and-surety-bonds/"
+        }
+      },
+      "crypto-otc-desk-how-it-works-and-which-licence-it-needs": {
+        "related_guides": [
+          "what-is-mica-casp-license",
+          "what-is-fatf-travel-rule"
+        ],
+        "related_pages": [
+          "/guides/crypto-broker-license/",
+          "/crypto-licenses/otc-license/",
+          "/guides/what-is-crypto-license/"
+        ],
+        "keywords_to_anchor": {
+          "OTC desk handles large block trades": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "how the OTC desk handles client funds": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "brokerage or OTC desk services": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "crypto otc desk": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "crypto otc hong kong": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "crypto otc singapore": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "goldman sachs otc crypto": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "otc crypto desk license": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/",
+          "OTC desk": "/guides/crypto-otc-desk-how-it-works-and-which-licence-it-needs/"
+        }
+      },
+      "crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund": {
+        "related_guides": [
+          "what-is-mica-casp-license",
+          "what-is-crypto-custody-license"
+        ],
+        "related_pages": [
+          "/guides/mica-explained/",
+          "/crypto-accounting/fund-accounting/",
+          "/guides/crypto-broker-license/"
+        ],
+        "keywords_to_anchor": {
+          "crypto hedge funds managing third-party capital": "/guides/crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund/",
+          "fund accounting for crypto hedge funds": "/guides/crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund/",
+          "portfolio management services using crypto": "/guides/crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund/",
+          "crypto fund license": "/guides/crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund/",
+          "crypto fund accounting software": "/guides/crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund/",
+          "crypto fund licence": "/guides/crypto-fund-licence-where-and-how-to-set-up-a-crypto-fund/"
+        }
+      },
+      "offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama": {
+        "related_guides": [
+          "best-crypto-license-jurisdiction",
+          "cheapest-crypto-licenses",
+          "what-is-vasp"
+        ],
+        "related_pages": [
+          "/guides/offshore-vs-onshore-crypto-license/",
+          "/guides/crypto-broker-license/",
+          "/guides/fastest-crypto-licenses/"
+        ],
+        "keywords_to_anchor": {
+          "offshore crypto license": "/guides/offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama/",
+          "offshore jurisdictions": "/guides/offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama/",
+          "offshore license": "/guides/offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama/",
+          "offshore cryptocurrency license": "/guides/offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama/",
+          "crypto license in anjouan": "/guides/offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama/",
+          "offshore crypto rules compared": "/guides/offshore-and-caribbean-crypto-regulation-overview-bvi-cayman-svg-panama/"
+        }
+      },
+      "crypto-regulation-in-africa-nigeria-south-africa-kenya-mauritius": {
+        "related_guides": [
+          "crypto-regulation-asia-overview",
+          "what-is-fatf-travel-rule",
+          "crypto-bank-account-for-vasp"
+        ],
+        "related_pages": [
+          "/corporate-services/fintech-licensing/seychelles/",
+          "/crypto-licenses/americas/usa/",
+          "/banking-licenses/emi/malta/"
+        ],
+        "keywords_to_anchor": {
+          "crypto regulation": "/guides/crypto-regulation-in-africa-nigeria-south-africa-kenya-mauritius/",
+          "crypto regulation in africa": "/guides/crypto-regulation-in-africa-nigeria-south-africa-kenya-mauritius/",
+          "moving from nigeria to germany": "/guides/crypto-regulation-in-africa-nigeria-south-africa-kenya-mauritius/",
+          "crypto license nigeria": "/guides/crypto-regulation-in-africa-nigeria-south-africa-kenya-mauritius/"
+        }
+      },
+      "economic-substance-requirements-for-crypto-companies-office-staff-directors": {
+        "related_guides": [
+          "offshore-vs-onshore-crypto-license",
+          "crypto-compliance-officer-mlro"
+        ],
+        "related_pages": [
+          "/corporate-services/company-formation/",
+          "/guides/start-crypto-business/",
+          "/guides/cheapest-crypto-licenses/"
+        ],
+        "keywords_to_anchor": {
+          "substance requirements": "/guides/economic-substance-requirements-for-crypto-companies-office-staff-directors/",
+          "economic substance requirements crypto": "/guides/economic-substance-requirements-for-crypto-companies-office-staff-directors/"
         }
       }
     }

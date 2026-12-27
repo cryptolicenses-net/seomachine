@@ -1,0 +1,831 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto KYC Providers: How to Choose and What Rules Apply</title>
+    <meta name="description" content="Crypto KYC providers run identity checks, but the licensed firm stays responsible. Selection criteria, EU and UK rules, contracts and pre-launch tests.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/">
+    <meta property="og:title" content="Crypto KYC Providers: How to Choose and What Rules Apply">
+    <meta property="og:description" content="Crypto KYC providers run identity checks, but the licensed firm stays responsible. Selection criteria, EU and UK rules, contracts and pre-launch tests.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/document-organizer-folders-desk.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);word-break:break-all;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Crypto KYC Providers",
+     "item": "https://cryptolicenses.net/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/#article",
+   "headline": "Crypto KYC Providers: How to Choose One and What Regulators Expect",
+   "description": "Crypto KYC providers run identity checks, but the licensed firm stays responsible. Selection criteria, EU and UK rules, contracts and pre-launch tests.",
+   "url": "https://cryptolicenses.net/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/",
+   "datePublished": "2027-04-04",
+   "dateModified": "2027-04-04",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/crypto-kyc-providers-how-to-choose-and-what-regulators-expect/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/document-organizer-folders-desk.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does a crypto KYC provider do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It supplies the tools that collect and check identity evidence: document reading, comparison of a selfie with the document photograph, liveness detection and sometimes name screening or data source checks. The licensed business sets the policy, decides how risky the customer is and whether to accept them, and remains answerable to its supervisor for the outcome."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does using a KYC vendor transfer liability to the vendor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Under the EU Anti-Money Laundering Regulation, applying from 10 July 2027, the obliged entity remains fully liable for acts and omissions connected to outsourced tasks. The UK regulations keep a firm liable when it relies on a third party. Plan your oversight on the basis that the supervisor will put its questions to you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What may a crypto-asset service provider not outsource?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From 10 July 2027 the AMLR keeps several decisions with the firm. These include the decision on a customer's risk profile, the decision to enter a business relationship or carry out an occasional transaction, and approval of the criteria used to detect suspicious or unusual transactions. A vendor may supply information and scores that support them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between reliance and outsourcing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reliance uses checks already performed by another party, and EU law limits it to identifying the customer and beneficial owner and understanding the purpose of the relationship. Outsourcing hands a task to a service provider that works on your behalf. In both cases your firm keeps responsibility, but the conditions and paperwork differ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is liveness detection required for crypto onboarding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The European Banking Authority guidelines say credit and financial institutions should perform liveness detection when remote onboarding runs without an employee interacting with the customer. In Switzerland, the FINMA circular revision in force since 1 November 2026 introduces liveness detection for online identification. Ask each vendor how its method detects a replayed or printed face."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can onboarding decisions be fully automated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under the AMLR, from 10 July 2027, an automated decision to accept or refuse a customer requires meaningful human intervention. The customer may also obtain an explanation and challenge the decision. Plan a review queue with recorded reasons and a way to overturn results. Test that queue before the rules apply."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the EUR 1,000 threshold for crypto firms?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From 10 July 2027, crypto-asset service providers apply full customer due diligence to occasional transactions of at least EUR 1,000, counting linked transactions. For smaller occasional transactions they still identify and verify the customer. The threshold therefore does not allow anonymous use below that amount. Set the vendor flow to handle both levels."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a verification selfie biometric data under GDPR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A facial image processed to uniquely identify a person is biometric data. Processing it for that purpose is prohibited unless one of the exceptions in Article 9(2) applies, and explicit consent is one of them. Record the legal ground, limit retention and set out both in your contract with the vendor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long must KYC records be kept?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From 10 July 2027 the AMLR requires due diligence documents and information to be retained for five years after a business relationship ends or after an occasional transaction. The UK regulations also use a five year period. Electronic identification data falls within the AMLR requirement. Agree the export format and retention settings with your vendor, and test a retrieval before you need one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the EU Digital Identity Wallet replace document checks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not on its own. Each Member State has to provide a wallet, but using it is voluntary, so some applicants will arrive without one. Keep a document based route for everyone else, including customers from outside the EU."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do crypto wallets require KYC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on who provides the service and how the transfer is made. A regulated business has to identify its customers. For transfers to or from self-hosted addresses, the AMLR requires crypto-asset service providers to assess the money laundering and terrorist financing risk and apply measures in proportion to it, from 10 July 2027. Wallet software and a regulated service are separate things, so look at the service being offered."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}main .gd-table .jx-table{display:table;max-width:none;overflow:visible;margin-top:0;min-width:520px}@media(min-width:1101px){nav.toc-col{display:block}}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Crypto KYC Providers</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/document-organizer-folders-desk.jpg" alt="Desk organiser with document folders" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">KYC vendors</div>
+<h1 class="hero-h1">Crypto KYC Providers: How to Choose One and What Regulators Expect</h1>
+<p class="hero-intro">This guide is for founders and compliance leads who run, or are setting up, a licensed crypto business and need an identity verification vendor. It covers the EU, the UK, the United States and Switzerland. EU rules in force now are kept apart from the Anti-Money Laundering Regulation (AMLR), which is adopted and applies from 10 July 2027.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~12 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>April 2027</div>
+<div class="hero-meta-item"><span>Category</span>Compliance</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#what-a-kyc-provider-does-and-what-stays-with-you">What a KYC provider does and what stays with you</a></li>
+<li class="toc-item"><a href="#what-regulators-expect-in-the-eu-today">What regulators expect in the EU today</a></li>
+<li class="toc-item"><a href="#what-changes-from-10-july-2027">What changes from 10 July 2027</a></li>
+<li class="toc-item"><a href="#kyc-regulations-for-crypto-in-the-uk-us-and-switzerland">KYC regulations for crypto in the UK, US and Switzerland</a></li>
+<li class="toc-item"><a href="#outsourcing-reliance-and-liability">Outsourcing, reliance and liability</a></li>
+<li class="toc-item"><a href="#selection-criteria-for-crypto-kyc-providers">Selection criteria for crypto KYC providers</a></li>
+<li class="toc-item"><a href="#contract-and-data-protection-points">Contract and data protection points</a></li>
+<li class="toc-item"><a href="#testing-before-launch">Testing before launch</a></li>
+<li class="toc-item"><a href="#which-kyc-provider-coinbase-uses">Which KYC provider Coinbase uses</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>Crypto KYC providers run the identity checks, but your licensed firm stays responsible for the result. Choose a vendor by what it can prove about document checks, biometric matching, liveness, screening, data handling and testing. Then keep the risk decisions, the oversight and the records under your own control, with a contract that lets you see how the work is done.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>A verification vendor can perform the checks, while the licensed business keeps the liability, the risk decisions and the duty to oversee the work.</li><li>Treat current EU rules and the Anti-Money Laundering Regulation as two stages, and test each shortlisted product against both before signing.</li><li>Put every candidate through identical written questions, then ask for the scope, date and report behind each coverage or certification claim.</li><li>Contracts should secure rule control, change notices, supervisor access, retention limits and a usable export on exit from the supplier.</li><li>Launch testing belongs on your own routes and customer types, with attack attempts, outage drills and a named person approving the result.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">10 July 2027</div><div class="ig-stat-label">EU AML Regulation applies</div></div>
+<div class="ig-stat"><div class="ig-stat-value">EUR 1,000</div><div class="ig-stat-label">Full checks on occasional deals</div></div>
+<div class="ig-stat"><div class="ig-stat-value">5 years</div><div class="ig-stat-label">Due diligence record retention</div></div>
+<div class="ig-stat"><div class="ig-stat-value">24 months</div><div class="ig-stat-label">Deadline for EU identity wallets</div></div>
+<div class="ig-stat"><div class="ig-stat-value">$50 million</div><div class="ig-stat-label">Coinbase penalty announced in 2023</div></div>
+<div class="ig-stat"><div class="ig-stat-value">0.07</div><div class="ig-stat-label">NIST impostor accept rate target</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published April 2027.</p>
+</section>
+
+<section class="guide-section" id="what-a-kyc-provider-does-and-what-stays-with-you">
+<div class="section-label">Section 1: Scope</div>
+<h2 class="section-h2">What a KYC provider does and what stays with you</h2>
+<div class="prose">
+<p>A KYC vendor usually works on the front end of customer due diligence. The customer photographs an identity document, takes a selfie or records a short video, and the software checks the document, compares the face and returns a result. Some vendors also screen names against sanctions and politically exposed person lists or connect to data sources for address and company checks.</p>
+<p>Customer due diligence is wider than that. From 10 July 2027 the AMLR definition includes checking whether the customer or a beneficial owner is subject to targeted financial sanctions, and ongoing monitoring with scrutiny of transactions. An onboarding tool covers these only if the service includes them.</p>
+<p>From 10 July 2027 the AMLR also keeps three decisions with you, whatever you buy:</p>
+<ul><li>the decision on the customer's risk profile</li><li>the decision to enter a business relationship or to carry out an occasional transaction</li><li>the approval of the criteria for detecting suspicious or unusual transactions</li></ul>
+<p>Your <a href="/guides/crypto-compliance-officer-mlro/">MLRO or compliance officer</a> needs to own the rules behind the score, the exceptions and the escalation route. If the process is new to your team, start with <a href="/guides/aml-kyc-explained/">how AML and KYC work in a crypto business</a> before you compare products.</p>
+</div>
+</section>
+
+<section class="guide-section" id="what-regulators-expect-in-the-eu-today">
+<div class="section-label">Section 2: EU today</div>
+<h2 class="section-h2">What regulators expect in the EU today</h2>
+<div class="prose">
+<p>Two layers apply in April 2027. The first is the Anti-Money Laundering Directive, as transposed by each Member State. It requires identity to be verified on the basis of documents or information from a reliable and independent source, including electronic identification and trust services where they are available.</p>
+<p>The second layer is the European Banking Authority guidelines on remote customer onboarding, which apply from 2 October 2023. They are addressed to credit and financial institutions. If your firm is in that group, they set out what to do before and after you adopt a remote solution:</p>
+<ul><li>carry out an assessment before implementation</li><li>test fraud risks, including impersonation, and ICT and security risks</li><li>run end-to-end tests aimed at the customers, products and services named in your policies</li><li>use strong and reliable algorithms for the biometric match</li><li>perform liveness detection where onboarding is unattended, meaning no employee interacts with the customer</li><li>where onboarding is outsourced, ensure that the provider effectively implements your policies</li></ul>
+<p>National transposition can add detail. Our <a href="/crypto-licenses/europe/mica-compliance/">guide to MiCA compliance</a> covers the licensing side for crypto-asset service providers.</p>
+</div>
+</section>
+
+<section class="guide-section" id="what-changes-from-10-july-2027">
+<div class="section-label">Section 3: From July 2027</div>
+<h2 class="section-h2">What changes from 10 July 2027</h2>
+<div class="prose">
+<p>The AMLR was adopted in 2024 and is not yet applying. A contract signed now will normally still be running then, so test each vendor against it.</p>
+<p>The regulation gives two ways to verify identity. One is an identity document or passport, together with other reliable and independent sources where relevant. The other is electronic identification at assurance level substantial or high, with qualified trust services. A vendor that only reads document photographs covers the first route. Ask what it offers for the second and when.</p>
+<p>Crypto-asset service providers must carry out full customer due diligence on occasional transactions of at least EUR 1,000, including linked transactions. Below that amount they still have to identify and verify the customer. The regulation also prohibits anonymous crypto-asset accounts and accounts that allow anonymisation, including through anonymity-enhancing coins.</p>
+<p>Transfers to or from self-hosted addresses need their own risk assessment, with mitigating measures in proportion to the risk. Ask whether a product covers wallet screening and address ownership as well as identity. The related sender and recipient data duties are explained in our <a href="/guides/what-is-fatf-travel-rule/">FATF Travel Rule guide</a>.</p>
+<p>Automated decisions change too. A decision to accept or refuse a customer made by an automated system needs meaningful human intervention, and the customer may obtain an explanation and challenge the decision. A fully automated pass or fail flow needs a staffed review step before that date.</p>
+</div>
+</section>
+
+<section class="guide-section" id="kyc-regulations-for-crypto-in-the-uk-us-and-switzerland">
+<div class="section-label">Section 4: Other markets</div>
+<h2 class="section-h2">KYC regulations for crypto in the UK, US and Switzerland</h2>
+<div class="prose">
+<h3>United Kingdom</h3>
+<p>The Money Laundering Regulations 2017 require identity to be verified using a source that is reliable and independent of the customer. A firm relying on a third party remains liable, and customer due diligence records are kept for five years. The Financial Conduct Authority (FCA) supervises cryptoasset businesses for anti-money laundering purposes, and a new cryptoasset regime is expected to come into force on 25 October 2027.</p>
+<p>The FCA has also consulted on changes to its Financial Crime Guide. The proposed text, in consultation paper CP26/38, says a firm using third-party tools for due diligence or monitoring remains responsible for oversight and governance. The consultation closed on 24 December 2026, and the wording described here is a draft.</p>
+<h3>United States</h3>
+<p>A money services business must have an anti-money laundering programme that includes verifying customer identification. A crypto business registered in that category should be able to show how the vendor's checks fit its written programme.</p>
+<h3>Switzerland</h3>
+<p>The partial revision of FINMA Circular 2016/7 on video and online identification has been in force since 1 November 2026. It introduces liveness detection as an additional security measure for online identification. Ask a vendor serving Swiss customers to show how its online flow meets the revised text.</p>
+</div>
+</section>
+
+<section class="guide-section" id="outsourcing-reliance-and-liability">
+<div class="section-label">Section 5: Liability</div>
+<h2 class="section-h2">Outsourcing, reliance and liability</h2>
+<div class="prose">
+<p>Reliance means another regulated business has already done certain checks and you use them. Outsourcing means a service provider performs a task for you.</p>
+<p>Under the current directive, Member States may permit reliance on third parties for identifying the customer and the beneficial owner and for assessing the purpose of the relationship. Ultimate responsibility stays with your firm. The reliance rules do not apply to outsourcing or agency relationships where the provider is regarded as part of the firm. A software vendor hired to run checks sits on the outsourcing side.</p>
+<p>From 10 July 2027, the AMLR says tasks may be outsourced, subject to conditions:</p>
+<ul><li>you notify your supervisor before the provider starts</li><li>you first assure yourself that the provider is sufficiently qualified</li><li>you remain fully liable for any act or omission connected to the outsourced tasks</li></ul>
+<p>Reliance under the AMLR is limited to identification, beneficial ownership and purpose, and ultimate responsibility again stays with you.</p>
+<p>Enforcement shows where onboarding goes wrong. On 4 January 2023 the New York Department of Financial Services announced that Coinbase, Inc. would pay a $50 million penalty and invest a further $50 million in compliance. The department found that the company had treated onboarding requirements as a check-the-box exercise. In a separate UK case against CB Payments Limited, an e-money firm that had breached a restriction on serving high-risk customers, the FCA found a failure to consider all the ways customers might be onboarded when controls were designed.</p>
+</div>
+</section>
+
+<section class="guide-section" id="selection-criteria-for-crypto-kyc-providers">
+<div class="section-label">Section 6: Criteria</div>
+<h2 class="section-h2">Selection criteria for crypto KYC providers</h2>
+<div class="prose">
+<p>Ask every shortlisted vendor the same questions and keep the written answers in your file. For each coverage or certification claim, ask for the scope, date and report behind it.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Selection criterion</th><th scope="col">What to ask the vendor</th><th scope="col">Rule or supervisor expectation</th></tr></thead>
+<tbody>
+<tr><td>Identity sources</td><td>Which documents, data sources and electronic identification schemes do you support in our markets?</td><td>Reliable and independent source (EU directive, UK regulation 28); two verification routes under the AMLR</td></tr>
+<tr><td>Biometric match</td><td>How is the selfie compared with the document photograph, and what error rates have you measured?</td><td>EBA guidelines: strong and reliable algorithms</td></tr>
+<tr><td>Liveness detection</td><td>Which attacks were tested, by which laboratory, against which standard?</td><td>EBA guidelines for unattended onboarding; FINMA revision for online identification</td></tr>
+<tr><td>Screening and monitoring</td><td>Do you screen sanctions targets, and who reviews a possible match?</td><td>AMLR customer due diligence includes sanctions checks and ongoing monitoring</td></tr>
+<tr><td>Policy configuration</td><td>Can we set our own risk rules, thresholds and manual review queues?</td><td>EBA guidelines: provider implements the firm's policies; risk decisions not outsourceable under the AMLR</td></tr>
+<tr><td>Human review</td><td>Where can a person overturn an automated result, and what reasons are recorded?</td><td>AMLR: meaningful human intervention and the right to challenge</td></tr>
+<tr><td>Records</td><td>What can we export, for how long is it kept and what happens at exit?</td><td>UK regulation 40; AMLR retention of 5 years</td></tr>
+<tr><td>Data protection</td><td>What is your role, where is data processed and who are your subprocessors?</td><td>GDPR processor contract and storage limitation; DORA location terms for financial entities</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/crypto-kyc-providers-how-to-choose-and-what-regulators-expect.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/crypto-kyc-providers-how-to-choose-and-what-regulators-expect.webp" alt="What Stays With You After Choosing a KYC Vendor: EBA onboarding guidelines apply 2 October 2023; AML Regulation starts to apply 10 July 2027; Full checks on occasional deals EUR 1,000; Record retention under the AMLR 5 years" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>EU onboarding rules in force and adopted, as of April 2027</figcaption></figure>
+<div class="prose">
+<p>Weight the criteria by your own risk assessment. A retail exchange will look hardest at document coverage and attack testing, while a corporate client book calls for beneficial ownership data.</p>
+</div>
+</section>
+
+<section class="guide-section" id="contract-and-data-protection-points">
+<div class="section-label">Section 7: Contract</div>
+<h2 class="section-h2">Contract and data protection points</h2>
+<div class="prose">
+<p>The contract is where your responsibility gets practical tools. Under the General Data Protection Regulation (GDPR), processing by a processor has to be governed by a contract or other legal act. Facial images used to uniquely identify a person are biometric data, and processing them for that purpose is prohibited unless an exception in Article 9(2) applies. Explicit consent is one exception. Settle which exception you rely on before the first selfie is taken.</p>
+<p>Write the following into the agreement:</p>
+<ul><li>which tasks the provider performs and which decisions stay with you</li><li>your right to set and change the verification rules</li><li>notice before the provider changes models, checks or subprocessors</li><li>access to results, evidence and logs for you, your auditor and your supervisor</li><li>retention and deletion periods that respect the storage limitation principle</li><li>a full export in a usable format when the contract ends</li></ul>
+<p>Retention has two sides. You should not keep personal data longer than its purpose needs, yet from 10 July 2027 the AMLR requires customer due diligence records, including electronic identification data, to be kept for 5 years after the relationship ends or after the date of an occasional transaction.</p>
+<p>The Digital Operational Resilience Act (DORA) has applied since 17 January 2025. If your firm is a financial entity within its scope, you stay fully responsible when using ICT services, and the contract must state the regions or countries where services are provided and data is processed.</p>
+<p>Help is available with <a href="/corporate-services/aml-kyc/">AML and KYC programme design</a> or wider <a href="/corporate-services/compliance/">compliance services</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="testing-before-launch">
+<div class="section-label">Section 8: Testing</div>
+<h2 class="section-h2">Testing before launch</h2>
+<div class="prose">
+<p>Run the tests on your own customer mix, in your own flow, before the first live application.</p>
+<ol><li>Map every route into the business, including mobile, web, API partners, referrals and manual onboarding.</li><li>Run each route end to end with the products and customer types named in your policy.</li><li>Attack the flow with printed photographs, screen replays, altered documents and impersonation attempts.</li><li>Check that possible sanctions matches and doubtful results reach a named person.</li><li>Test what happens when the vendor is unavailable.</li><li>Record the results, the fixes and who approved the launch.</li></ol>
+<p>For presentation attacks, ask for test evidence in a recognised format. NIST SP 800-63A, a United States federal guideline and not a crypto anti-money laundering rule, calls for presentation attack detection testing that conforms to ISO/IEC 30107-3:2023 and sets a target accept rate for impostor attacks below 0.07. The European standard ETSI TS 119 461 describes identity proofing for trust services at Baseline and Extended levels. It was not written for anti-money laundering.</p>
+<p>The Financial Action Task Force guidance of March 2020 is not binding. It helps firms judge whether a digital ID is appropriate for due diligence, and its first step is to understand the assurance level of the system.</p>
+<p>The European Digital Identity Wallet will add one more source. Each Member State has to provide at least one wallet within 24 months of the implementing acts entering into force, and the European Commission has stated that each will offer one by 2026. Use of the wallet is voluntary, so your flow still needs a document route.</p>
+</div>
+</section>
+
+<section class="guide-section" id="which-kyc-provider-coinbase-uses">
+<div class="section-label">Section 9: Coinbase</div>
+<h2 class="section-h2">Which KYC provider Coinbase uses</h2>
+<div class="prose">
+<p>Coinbase does not name a single Coinbase KYC provider on its vendor page. It publishes a list of third-party verification vendors that it may use from time to time. One entry says Coinbase may use Jumio to match a selfie with the photograph on an identity document. The wording describes possibility, and the list can change.</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">What does a crypto KYC provider do?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It supplies the tools that collect and check identity evidence: document reading, comparison of a selfie with the document photograph, liveness detection and sometimes name screening or data source checks. The licensed business sets the policy, decides how risky the customer is and whether to accept them, and remains answerable to its supervisor for the outcome.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does using a KYC vendor transfer liability to the vendor?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>No. Under the EU Anti-Money Laundering Regulation, applying from 10 July 2027, the obliged entity remains fully liable for acts and omissions connected to outsourced tasks. The UK regulations keep a firm liable when it relies on a third party. Plan your oversight on the basis that the supervisor will put its questions to you.</p></div></div>
+<div class="faq-item"><button class="faq-q">What may a crypto-asset service provider not outsource?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>From 10 July 2027 the AMLR keeps several decisions with the firm. These include the decision on a customer's risk profile, the decision to enter a business relationship or carry out an occasional transaction, and approval of the criteria used to detect suspicious or unusual transactions. A vendor may supply information and scores that support them.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the difference between reliance and outsourcing?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Reliance uses checks already performed by another party, and EU law limits it to identifying the customer and beneficial owner and understanding the purpose of the relationship. Outsourcing hands a task to a service provider that works on your behalf. In both cases your firm keeps responsibility, but the conditions and paperwork differ.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is liveness detection required for crypto onboarding?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The European Banking Authority guidelines say credit and financial institutions should perform liveness detection when remote onboarding runs without an employee interacting with the customer. In Switzerland, the FINMA circular revision in force since 1 November 2026 introduces liveness detection for online identification. Ask each vendor how its method detects a replayed or printed face.</p></div></div>
+<div class="faq-item"><button class="faq-q">Can onboarding decisions be fully automated?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Under the AMLR, from 10 July 2027, an automated decision to accept or refuse a customer requires meaningful human intervention. The customer may also obtain an explanation and challenge the decision. Plan a review queue with recorded reasons and a way to overturn results. Test that queue before the rules apply.</p></div></div>
+<div class="faq-item"><button class="faq-q">What is the EUR 1,000 threshold for crypto firms?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>From 10 July 2027, crypto-asset service providers apply full customer due diligence to occasional transactions of at least EUR 1,000, counting linked transactions. For smaller occasional transactions they still identify and verify the customer. The threshold therefore does not allow anonymous use below that amount. Set the vendor flow to handle both levels.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is a verification selfie biometric data under GDPR?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>A facial image processed to uniquely identify a person is biometric data. Processing it for that purpose is prohibited unless one of the exceptions in Article 9(2) applies, and explicit consent is one of them. Record the legal ground, limit retention and set out both in your contract with the vendor.</p></div></div>
+<div class="faq-item"><button class="faq-q">How long must KYC records be kept?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>From 10 July 2027 the AMLR requires due diligence documents and information to be retained for five years after a business relationship ends or after an occasional transaction. The UK regulations also use a five year period. Electronic identification data falls within the AMLR requirement. Agree the export format and retention settings with your vendor, and test a retrieval before you need one.</p></div></div>
+<div class="faq-item"><button class="faq-q">Will the EU Digital Identity Wallet replace document checks?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Not on its own. Each Member State has to provide a wallet, but using it is voluntary, so some applicants will arrive without one. Keep a document based route for everyone else, including customers from outside the EU.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do crypto wallets require KYC?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It depends on who provides the service and how the transfer is made. A regulated business has to identify its customers. For transfers to or from self-hosted addresses, the AMLR requires crypto-asset service providers to assess the money laundering and terrorist financing risk and apply measures in proportion to it, from 10 July 2027. Wallet software and a regulated service are separate things, so look at the service being offered.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02015L0849-20210630" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Directive (EU) 2015/849, consolidated text</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1624" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2024/1624 on anti-money laundering</a></li>
+<li><a href="https://www.eba.europa.eu/sites/default/files/document%5Flibrary/Publications/Guidelines/2022/EBA-GL-2022-15%20GL%20on%20remote%20customer%20onboarding/1043884/Guidelines%20on%20the%20use%20of%20Remote%20Customer%20Onboarding%20Solutions.pdf" target="_blank" rel="nofollow noopener noreferrer">EBA: Guidelines on remote customer onboarding solutions</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: General Data Protection Regulation</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2554" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Digital Operational Resilience Act</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1183" target="_blank" rel="nofollow noopener noreferrer">EUR-Lex: Regulation (EU) 2024/1183 on European digital identity</a></li>
+<li><a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/694487738/EU+Digital+Identity+Wallet+Home" target="_blank" rel="nofollow noopener noreferrer">European Commission: EU Digital Identity Wallet</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/28" target="_blank" rel="nofollow noopener noreferrer">legislation.gov.uk: Money Laundering Regulations 2017, regulation 28</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/39" target="_blank" rel="nofollow noopener noreferrer">legislation.gov.uk: Money Laundering Regulations 2017, regulation 39</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/40" target="_blank" rel="nofollow noopener noreferrer">legislation.gov.uk: Money Laundering Regulations 2017, regulation 40</a></li>
+<li><a href="https://www.fca.org.uk/firms/financial-crime/cryptoassets-aml-ctf-regime" target="_blank" rel="nofollow noopener noreferrer">FCA: Cryptoassets AML and CTF regime</a></li>
+<li><a href="https://www.fca.org.uk/publication/consultation/cp26-38.pdf" target="_blank" rel="nofollow noopener noreferrer">FCA: Consultation paper CP26/38</a></li>
+<li><a href="https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-B/section-1022.210" target="_blank" rel="nofollow noopener noreferrer">eCFR: 31 CFR 1022.210, anti-money laundering programmes for money services businesses</a></li>
+<li><a href="https://www.finma.ch/en/news/2026/10/20261008-mm-video-und-onlineid/" target="_blank" rel="nofollow noopener noreferrer">FINMA: Video and online identification</a></li>
+<li><a href="https://www.fatf-gafi.org/en/publications/Financialinclusionandnpoissues/Digital-identity-guidance.html" target="_blank" rel="nofollow noopener noreferrer">FATF: Guidance on Digital Identity</a></li>
+<li><a href="https://pages.nist.gov/800-63-4/sp800-63a.html" target="_blank" rel="nofollow noopener noreferrer">NIST: SP 800-63A, identity proofing and enrolment</a></li>
+<li><a href="https://www.etsi.org/deliver/etsi%5Fts/119400%5F119499/119461/02.01.01%5F60/ts%5F119461v020101p.pdf" target="_blank" rel="nofollow noopener noreferrer">ETSI: TS 119 461, identity proofing of trust service subjects</a></li>
+<li><a href="https://www.coinbase.com/legal/privacy/third-party-verification-vendors" target="_blank" rel="nofollow noopener noreferrer">Coinbase: Third-party verification vendors</a></li>
+<li><a href="https://www.dfs.ny.gov/reports%5Fand%5Fpublications/press%5Freleases/pr202301041" target="_blank" rel="nofollow noopener noreferrer">New York DFS: Press release on Coinbase, Inc.</a></li>
+<li><a href="https://www.fca.org.uk/news/press-releases/fca-takes-first-enforcement-action-against-firm-enabling-cryptoasset-trading" target="_blank" rel="nofollow noopener noreferrer">FCA: First enforcement action against a firm enabling cryptoasset trading</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Need Help With Compliance?</h3><p>Tell us about your business model and where your clients are. We will map the obligations that apply and the gaps to close first.</p><a href="/contact/?topic=compliance" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">10 July 2027</div><div style="font-size:.78rem;color:var(--muted)">EU AML Regulation applies</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">EUR 1,000</div><div style="font-size:.78rem;color:var(--muted)">Full checks on occasional deals</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">5 years</div><div style="font-size:.78rem;color:var(--muted)">Due diligence record retention</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">24 months</div><div style="font-size:.78rem;color:var(--muted)">Deadline for EU identity wallets</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/guides/aml-kyc-explained/">AML/KYC for Crypto Businesses</a></li>
+<li><a href="/guides/crypto-compliance-officer-mlro/">What Does a Crypto MLRO Do? Compliance Officer Role &amp; Requirements (2026)</a></li>
+<li><a href="/guides/what-is-fatf-travel-rule/">What Is the FATF Travel Rule? Crypto Compliance Explained (2026)</a></li>
+<li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance Guide</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Need Help With Compliance?</h2>
+      <p class="cta-lead">Tell us about your business model and where your clients are. We will map the obligations that apply and the gaps to close first. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>

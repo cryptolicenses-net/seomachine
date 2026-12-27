@@ -1,0 +1,850 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GKBN9S3C0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9GKBN9S3C0');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Mining License: Is Mining Legal and Who Needs One</title>
+    <meta name="description" content="Crypto mining license rules explained: own-account mining, pools and custody, countries that license or ban mining, plus tax, VAT and accounting.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/favicon.svg">
+    <link rel="canonical" href="https://cryptolicenses.net/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/">
+    <meta property="og:title" content="Crypto Mining License: Is Mining Legal and Who Needs One">
+    <meta property="og:description" content="Crypto mining license rules explained: own-account mining, pools and custody, countries that license or ban mining, plus tax, VAT and accounting.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cryptolicenses.net/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/">
+    <meta property="og:image" content="https://cryptolicenses.net/assets/images/bitcoin-stack-coins-laptop-keyboard.jpg">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F5F0EB;
+            --ink: #1C2B4A;
+            --accent: #C9A84C;
+            --muted: #6B7587;
+            --border: 1px solid rgba(28, 43, 74, 0.14);
+            --heavy: 1px solid #1C2B4A;
+            --su: 1.5rem;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1,h2,h3,.serif { font-family: 'Fraunces', serif; font-weight: 300; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+        nav { display: flex; align-items: stretch; border-bottom: var(--heavy); position: sticky; top: 0; background: var(--paper); z-index: 100; }
+        .nav-brand { padding: var(--su); font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; border-right: var(--heavy); width: 281px; display: flex; align-items: center; text-decoration: none; color: var(--ink); }
+        .nav-links { display: flex; flex-grow: 1; overflow-x: auto; }
+        .nav-link { padding: 0 1.25rem; display: flex; align-items: center; font-size: 0.875rem; border-right: var(--border); text-decoration: none; color: var(--ink); white-space: nowrap; transition: background 0.2s; }
+        .nav-link:hover { background: rgba(28,43,74,0.04); }
+        .nav-cta { background: var(--ink); color: var(--paper); border: none; padding: 0 2rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; cursor: pointer; white-space: nowrap; border-left: var(--heavy); transition: background 0.2s; text-decoration: none; display: flex; align-items: center; }
+        .nav-cta:hover { background: var(--brand-gold,#C9A84C); color: var(--ink); }
+
+        .breadcrumb { padding: 0.875rem 2rem; border-bottom: var(--border); display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--ink); }
+        .breadcrumb span { opacity: 0.5; }
+
+        /* HERO */
+        .hero-guide { display: grid; grid-template-columns: 650px 1fr; border-bottom: var(--heavy); background: var(--ink); color: var(--paper); min-height: 380px; }
+        .hero-guide-img { overflow: hidden; }
+        .hero-guide-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+        .hero-guide-content { padding: 3.5rem 3rem; }
+        .hero-guide-inner { max-width: 800px; }
+        .hero-label { color: var(--accent); margin-bottom: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .hero-h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.05; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+        .hero-h1 em { font-style: italic; color: var(--accent); }
+        .hero-intro { font-size: 1.05rem; opacity: 0.75; max-width: 640px; line-height: 1.7; }
+        .hero-meta { display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
+        .hero-meta-item { font-size: 0.8rem; opacity: 0.6; }
+        .hero-meta-item span { display: block; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; opacity: 1; }
+
+        /* 3-COLUMN */
+        .guide-wrap { display: grid; grid-template-columns: 280px 1fr 300px; background-image: linear-gradient(to bottom, #1C2B4A, #1C2B4A), linear-gradient(to bottom, #1C2B4A, #1C2B4A); background-size: 1px 100%, 1px 100%; background-position: 280px 0, calc(100% - 300px) 0; background-repeat: no-repeat; }
+        .toc-col { padding: 2rem 1.5rem; position: sticky; top: 80px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; border-right: none; }
+        .toc-title { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1.25rem; }
+        .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+        .toc-item a { display: block; padding: 0.5rem 0; font-size: 0.82rem; text-decoration: none; color: var(--muted); border-bottom: var(--border); line-height: 1.4; transition: color 0.15s; }
+        .toc-item a:hover { color: var(--ink); }
+
+        .guide-main { }
+        .guide-section { padding: 3rem; border-bottom: var(--border); }
+        .guide-section:last-child { border-bottom: none; }
+        .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .section-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); font-weight: 300; margin-bottom: 1.5rem; line-height: 1.2; }
+        .section-h2 em { font-style: italic; color: var(--accent); }
+        .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+        .prose p:last-child { margin-bottom: 0; }
+        .prose h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 400; margin: 1.75rem 0 0.75rem; }
+
+        /* TLDR */
+        .tldr-box { background: var(--ink); color: var(--paper); padding: 2rem; margin-bottom: 2rem; }
+        .tldr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 1rem; }
+        .tldr-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .tldr-list li { display: flex; gap: 0.75rem; font-size: 0.9rem; opacity: 0.85; line-height: 1.6; }
+        .tldr-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+
+        /* DEFINITION BOX */
+        .def-box { border: var(--heavy); border-left: 4px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.5rem 1.75rem; margin-bottom: 2rem; }
+        .def-box .def-term { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.6rem; }
+        .def-box p { font-size: 0.98rem; color: var(--ink); line-height: 1.75; margin: 0; }
+
+        /* COMPARISON TABLE */
+        .jx-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; border: var(--heavy); }
+        .jx-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.875rem 1rem; text-align: left; font-weight: 400; border-right: 1px solid rgba(255,255,255,0.1); }
+        .jx-table td { padding: 0.875rem 1rem; border-bottom: var(--border); border-right: var(--border); font-size: 0.85rem; vertical-align: middle; }
+        .jx-table td:last-child { border-right: none; }
+        .jx-table tr:last-child td { border-bottom: none; }
+        .jx-table td:first-child { font-weight: 600; }
+        .jx-table tr:hover td { background: rgba(28,43,74,0.02); }
+
+        /* INFOGRAPHIC: STATS */
+        .ig-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); border: var(--heavy); margin-top: 1.5rem; }
+        .ig-stat { padding: 1.5rem 1rem; border-right: var(--border); border-bottom: var(--border); text-align: center; }
+        .ig-stat-value { font-family: 'Fraunces', serif; font-size: 1.75rem; font-weight: 300; color: var(--ink); line-height: 1; margin-bottom: 0.35rem; }
+        .ig-stat-label { font-size: 0.7rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.4; }
+
+        /* INFOGRAPHIC: TIMELINE */
+        .ig-timeline { border: var(--heavy); margin-top: 1.5rem; }
+        .ig-step { display: grid; grid-template-columns: 56px 1fr; border-bottom: var(--border); }
+        .ig-step:last-child { border-bottom: none; }
+        .ig-step-num { background: var(--brand-gold,#C9A84C); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 300; border-right: var(--heavy); min-height: 80px; }
+        .ig-step-body { padding: 1.25rem 1.5rem; }
+        .ig-step-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+        .ig-step-title { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 400; margin-bottom: 0.2rem; }
+        .ig-step-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; border: var(--heavy); margin-top: 1.5rem; }
+        .faq-item { border-bottom: var(--border); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q { width: 100%; background: none; border: none; padding: 1.5rem; text-align: left; font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 400; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--ink); }
+        .faq-q:hover { background: rgba(28,43,74,0.03); }
+        .faq-icon { flex-shrink: 0; width: 24px; height: 24px; border: var(--heavy); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: transform 0.2s; }
+        .faq-a { padding: 0 1.5rem 1.5rem; font-size: 0.9rem; color: var(--muted); line-height: 1.8; display: none; }
+        .faq-item.open .faq-a { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* EXPERT BLOCK */
+        .expert-block{display:flex;gap:2rem;align-items:flex-start;}
+        .expert-photo-wrap{flex-shrink:0;}
+        .expert-photo{display:block;object-fit:cover;}
+        .expert-name{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.25rem;}
+        .expert-role{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.25rem;}
+        .expert-creds{font-size:0.82rem;color:var(--muted);margin-bottom:1rem;border-bottom:var(--border);padding-bottom:0.75rem;}
+        .expert-highlights{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:1rem;}
+        .expert-hl{display:flex;align-items:flex-start;gap:0.5rem;font-size:0.82rem;color:var(--muted);}
+        .expert-hl-dot{width:6px;height:6px;background:var(--brand-gold,#C9A84C);border-radius:50%;flex-shrink:0;margin-top:0.35rem;}
+        blockquote.expert-quote{border-left:3px solid var(--brand-gold,#C9A84C);padding:1.25rem 1.5rem;margin:1.75rem 0;background:rgba(201,168,76,0.05);}
+        blockquote.expert-quote p{font-family:'Fraunces',serif;font-size:1rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:0.5rem;}
+        blockquote.expert-quote cite{font-size:0.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace;font-style:normal;}
+        .practice-box{border:var(--heavy);background:rgba(28,43,74,0.03);padding:1.75rem 2rem;margin-top:1.5rem;}
+        .practice-label{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:0.75rem;}
+        .practice-box p{color:var(--muted);line-height:1.8;margin-bottom:0.85rem;}
+        .practice-box p:last-child{margin-bottom:0;}
+        .cta-inline{background:var(--ink);color:var(--paper);padding:2rem;margin:2rem 0;}
+        .cta-inline .mono{margin-bottom:0.5rem;}
+        .cta-inline p{font-size:0.9rem;opacity:0.85;margin-bottom:1.25rem;line-height:1.6;}
+        .sources-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+        .sources-list li{font-size:0.85rem;}
+        .sources-list a{color:var(--ink);word-break:break-all;}
+        .author-byline{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;font-style:italic;}
+        @media(max-width:768px){
+          .expert-block{flex-direction:column;}
+          .expert-photo-wrap{text-align:center;}
+          .expert-highlights{grid-template-columns:1fr;}
+          .ig-stats{grid-template-columns:repeat(2,1fr);}
+          .ig-step{grid-template-columns:44px 1fr;}
+          .ig-step-body{padding:1rem 1.25rem;}
+        }
+
+        /* AUTHOR */
+        .author-box { display: flex; align-items: center; gap: 20px; border: 2px solid #1C2B4A; padding: 20px 24px; margin-top: 40px; }
+        .author-avatar { width: 64px; height: 64px; background: #1C2B4A; border-radius: 0; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--accent); flex-shrink: 0; }
+        .author-box-name { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+        .author-box-name a { color: var(--ink); text-decoration: none; }
+        .author-box-name a:hover { color: var(--accent); }
+        .author-box-meta { font-size: .75rem; color: var(--muted); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+        .author-box-bio { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+
+        /* ASIDE */
+        .guide-aside { padding: 2rem; }
+        .aside-sticky { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 1.5rem; }
+        .aside-cta-box { border: var(--heavy); background: var(--ink); color: var(--paper); padding: 2rem; }
+        .aside-cta-box h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: 1.2rem; margin-bottom: 0.75rem; }
+        .aside-cta-box p { font-size: 0.875rem; opacity: 0.75; margin-bottom: 1.5rem; line-height: 1.6; }
+        .btn-primary { display: block; background: var(--brand-gold,#C9A84C); color: var(--ink); text-align: center; padding: 0.875rem 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: opacity 0.2s; }
+        .btn-primary:hover { opacity: 0.85; }
+        .aside-info-box { border: var(--border); padding: 1.5rem; }
+        .aside-info-title { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+
+        .alert-box { border-left: 3px solid var(--brand-gold,#C9A84C); background: rgba(201,168,76,0.06); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .alert-box p { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+
+        /* CTA SECTION */
+        .cta-section { background: var(--ink); color: #fff; padding: 72px 24px; border-top: 4px solid var(--brand-gold,#C9A84C); }
+        .cta-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .cta-label { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+        .cta-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 16px; line-height: 1.1; }
+        .cta-lead { font-size: .95rem; color: rgba(255,255,255,.7); line-height: 1.7; margin-bottom: 24px; max-width: 440px; }
+        .cta-trust { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .cta-trust li { font-size: .82rem; color: rgba(255,255,255,.6); }
+        .cta-form-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 32px; }
+        .cta-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .cta-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 0; }
+        .cta-field label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+        .cta-field input, .cta-field textarea { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; transition: border-color .15s; width: 100%; }
+        .cta-field input::placeholder, .cta-field textarea::placeholder { color: rgba(255,255,255,.3); }
+        .cta-field input:focus, .cta-field textarea:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-field-full { margin-bottom: 16px; }
+        .cta-sel-wrap { position: relative; margin-bottom: 16px; }
+        .cta-sel-wrap::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid rgba(255,255,255,.5); pointer-events: none; }
+        .cta-sel-wrap select { -webkit-appearance: none; appearance: none; width: 100%; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: #fff; padding: 10px 36px 10px 14px; font-family: 'Inter', sans-serif; font-size: .875rem; outline: none; cursor: pointer; transition: border-color .15s; }
+        .cta-sel-wrap select option { background: #1C2B4A; color: #fff; }
+        .cta-sel-wrap select:focus { border-color: var(--brand-gold,#C9A84C); }
+        .cta-submit { width: 100%; background: var(--brand-gold,#C9A84C); color: var(--ink); border: none; padding: 14px; font-family: 'Inter', sans-serif; font-size: .95rem; font-weight: 700; cursor: pointer; transition: opacity .15s; margin-top: 4px; }
+        .cta-submit:hover { opacity: .85; }
+        .cta-privacy { font-size: .7rem; color: rgba(255,255,255,0.52); text-align: center; margin-top: 10px; }
+
+        /* FOOTER */
+        footer { border-top: var(--heavy); }
+        .footer-grid { display: grid; grid-template-columns: 260px 1fr 1fr 1fr; border-bottom: var(--border); }
+        .footer-col { padding: 2.5rem 2rem; border-right: var(--border); }
+        .footer-col:last-child { border-right: none; }
+        .footer-brand { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .footer-tagline { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+        .footer-heading { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .footer-links a { text-decoration: none; color: var(--ink); font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+
+        @media (max-width: 1100px) {
+            .guide-wrap { grid-template-columns: 1fr 280px; background: none; }
+            .toc-col { display: none; }
+        }
+        @media (max-width: 800px) {
+            .guide-wrap { grid-template-columns: 1fr; background: none; }
+            .guide-main { border-right: none; border-left: none; }
+            .toc-col { display: none; border: none; }
+            .guide-aside { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            html, body { overflow-x: hidden; }
+            nav { overflow: hidden; }
+            .nav-brand { width: auto !important; flex-shrink: 0; padding: 0 1rem; border-right: none !important; }
+            .nav-links { display: none !important; }
+            .nav-cta { margin-left: auto; padding: 0 1rem; font-size: 0.72rem; }
+            .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+            .cta-form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://cryptolicenses.net/#organization",
+   "name": "CryptoLicenses.net",
+   "url": "https://cryptolicenses.net",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryptolicenses.net/assets/logo.svg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grafenauweg 4",
+    "addressLocality": "Zug",
+    "postalCode": "6300",
+    "addressRegion": "ZG",
+    "addressCountry": "CH"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@cryptolicenses.net",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://cryptolicenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://cryptolicenses.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Crypto Mining License",
+     "item": "https://cryptolicenses.net/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://cryptolicenses.net/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/#article",
+   "headline": "Crypto Mining License: Legality, Licensing, Tax and Accounting Explained",
+   "description": "Crypto mining license rules explained: own-account mining, pools and custody, countries that license or ban mining, plus tax, VAT and accounting.",
+   "url": "https://cryptolicenses.net/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/",
+   "datePublished": "2027-04-11",
+   "dateModified": "2027-04-11",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Marcus Hartmann",
+    "url": "https://cryptolicenses.net/about/dr-marcus-hartmann/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://cryptolicenses.net/#organization",
+    "name": "CryptoLicenses.net",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://cryptolicenses.net/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cryptolicenses.net/guides/crypto-mining-is-it-legal-what-licence-and-accounting-applies/"
+   },
+   "image": "https://cryptolicenses.net/assets/images/bitcoin-stack-coins-laptop-keyboard.jpg",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can you legally mine crypto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In many places you can, but not everywhere. Kazakhstan allows it under a licence and Uzbekistan under registration, while Kuwait prohibits all virtual asset mining and China requires existing projects to close and bans new ones. Seychelles bans the operation of mining facilities."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a crypto mining license to mine for myself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A financial services licence is generally not triggered by mining for your own use under the EU and US positions covered here, because no client is served. A national mining licence or registration is a different matter. Kazakhstan requires a licence and Uzbekistan requires registration, whatever you plan to do with the coins."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does MiCA apply to miners?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mining for yourself is not a service to a client, which is what MiCA's definition of a provider turns on. Recital 93 says the transfer service should not include miners that might be part of confirming a transaction. MiCA can apply if you also provide crypto-asset services to clients professionally, for instance by holding their assets or keys."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a mining pool regulated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on what the pool does. Under FinCEN's 2019 guidance, distributing mined coins to pool members is not money transmission. If the pool leader also hosts wallets on behalf of those members, the operator is a money transmitter. Other countries apply their own tests, and Kazakhstan requires miners to work through a pool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is cloud mining regulated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the United States, a cloud miner that pays mined coins to contract buyers is not transmitting money by doing so. Adding hosted wallets for those buyers makes it a money transmitter. The contract itself may raise other questions, so define what the buyer acquires and who controls the coins."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which countries require a mining licence or registration?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kazakhstan requires a mining licence issued for three years, limited to its own individual entrepreneurs and legal entities. Uzbekistan requires mandatory registration instead of a licence, and only legal entities using solar power may mine outside the Besqala Mining Valley."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which places ban crypto mining?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kuwait declared an absolute prohibition in 2023. China's central bank notice of February 2026 requires existing projects to shut down and bans new ones. Seychelles prohibits operating mining facilities under its 2024 Act. Norway has only proposed a temporary, limited ban on new power-intensive crypto data centres, and it is not in force."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is crypto mining banned in New York?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The measure passed there is not a general ban. It concerns air permits for carbon-fuelled power plants that supply proof-of-work mining behind the meter, for a period of two years, and the act provides for its own repeal three years after taking effect. Mining that takes no behind-the-meter power from such a plant is outside its wording."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is mining a securities transaction in the US?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SEC staff said in March 2025 that protocol mining as they described it does not involve an offer and sale of securities. That view does not bind the Commission. In March 2026 the Commission announced its own interpretation covering protocol mining among other activities, which is the text to read now."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is mining income taxable when received?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the United States the fair market value at receipt is gross income. In the United Kingdom, non-trading receipts are taxed as miscellaneous income at their sterling value, and trading is judged on the facts. Germany values the block reward and fees at market price on acquisition. Disposal can create a further tax event."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is VAT due on block rewards?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no EU-wide VAT rule for mining. HMRC's provisional guidance treats Bitcoin mining receipts as generally outside the scope of VAT. Italy says the same kind of result follows where no customer can be identified, and then input tax cannot be recovered. Fees from identified customers need separate analysis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do mined coins appear in the accounts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under IFRS, holdings are inventory under IAS 2 if held for sale in the ordinary course of business, and intangible assets under IAS 38 otherwise. Under US GAAP, ASU 2023-08 fair value measurement can apply to mined assets. Revenue recognition needs its own analysis, which depends on your arrangements."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="a11y-fixes">
+/* a11y-fixes: managed by normalize_pages.js - do not edit by hand */
+:root{--accent-ink:#7B6425;--accent-ink-lg:#9A7D2E;--muted-ink:#5E6777;--brand-gold:#C9A84C}
+body{--accent:var(--accent-ink);--accent-lg:var(--accent-ink-lg);--muted:var(--muted-ink)}
+header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,section.cta-section,section.cta-section *,div.cta-section,div.cta-section *,div.cta-band,div.cta-band *,div.cta-box,div.cta-box *,div.cta-block,div.cta-block *,div.cta-inline,div.cta-inline *,div.aside-cta-box,div.aside-cta-box *,div.aside-box-title,div.aside-box-title *,div.aside-card-head,div.aside-card-head *,div.hero-cta-box,div.hero-cta-box *,div.swiss-right,div.swiss-right *,div.final-cta,div.final-cta *,div.tldr-box,div.tldr-box *,div.form-header,div.form-header *,div.error-top,div.error-top *,div.vanuatu-header,div.vanuatu-header *,div.ticker,div.ticker *,div.tl-date,div.tl-date *,div.type-card-label,div.type-card-label *,div.trend-badge,div.trend-badge *,div.author-avatar,div.author-avatar *,div.ig-cost-row.total,div.ig-cost-row.total *,a.nav-cta,a.nav-cta *,a.btn-primary-lg,a.btn-primary-lg *,a.mobile-nav-cta,a.mobile-nav-cta *,button.newsletter-btn,button.newsletter-btn *,button.submit-btn,button.submit-btn *,a.filter-btn.active,a.filter-btn.active *{--accent:#C9A84C;--accent-lg:#C9A84C;--muted:#6B7587}
+.hero-h1 em,.value-big{color:var(--accent-lg)}
+.breadcrumb span{opacity:1}
+.hero-meta-item{opacity:1;color:rgba(245,240,235,.6)}
+.hero-meta-item span{color:#AF954C}
+.skip-link{position:absolute;left:0;top:0;z-index:1000;padding:.75rem 1rem;background:#1C2B4A;color:#F5F0EB;font:500 .875rem/1.2 Inter,sans-serif;text-decoration:none;transform:translateY(-120%)}
+.skip-link:focus{transform:none;outline:2px solid #C9A84C;outline-offset:2px}
+.site-header{position:sticky;top:0;z-index:100}
+.site-header>nav{position:static}
+.nav-links{min-width:0}
+.content-wrap>*,.guide-wrap>*,.hero>*,.hero-stats>*,.footer-top>*,.footer-grid>*{min-width:0}
+@media (max-width:900px){.hero-guide{grid-template-columns:1fr}.hero-guide-img{max-height:240px}.hero-guide-content{padding:2rem 1.25rem}}
+@media (max-width:640px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media (max-width:400px){.footer-top>.footer-col{padding:3rem 1rem}}
+.req-cell.req-cell-head{background:#ECE8E5}
+.timeline-content h3{font-family:'Fraunces',serif;font-size:1rem;font-weight:400;letter-spacing:normal;margin-bottom:.35rem}
+.layout>*,.cards-grid>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero-meta{flex-wrap:wrap;row-gap:1rem}.nav-inner{flex-wrap:wrap;height:auto;padding:10px 16px;row-gap:8px}.nav-inner .nav-links{order:3;flex:1 1 100%;overflow-x:auto;gap:18px;margin:0;padding:6px 0 2px;border-top:0}.nav-inner .nav-links li{flex:0 0 auto}}
+@media (max-width:640px){[style*="grid-template-columns:1fr 1fr 1fr"],[style*="grid-template-columns: 1fr 1fr 1fr"]{grid-template-columns:1fr!important}}
+@media (max-width:480px){.cards-grid{grid-template-columns:1fr}.stat-box{padding:1rem .75rem}.stat-value{font-size:1.4rem}}
+@media (max-width:640px){.site-header{position:static}.site-header>nav:has(.nav-links){flex-wrap:wrap;overflow:visible}nav:has(.nav-links) .nav-brand{flex:1 1 auto;width:auto;padding:1rem 1.25rem;border-right:0}nav:has(.nav-links) .nav-cta{flex:0 0 auto;padding:0 1rem}.nav-links{order:3;flex:1 1 100%;border-top:var(--border)}}
+@media (prefers-reduced-motion:reduce){.ticker-content{animation:none;transform:none}}
+</style>
+<style>
+.ig-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ig-stat{padding:1.25rem .5rem!important;min-width:0}
+.ig-stat-value{font-size:1.5rem!important;line-height:1.1!important}
+@media(max-width:640px){.ig-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ig-stat-value{font-size:1.2rem!important}}
+@media(max-width:340px){.ig-stat-value{font-size:1rem!important}}
+.gd-table{overflow-x:auto;margin:1.5rem 0}main .gd-table .jx-table{display:table;max-width:none;overflow:visible;margin-top:0;min-width:520px}@media(min-width:1101px){nav.toc-col{display:block}}.gd-table td{vertical-align:top}
+.gd-fig{margin:2rem 0}.gd-fig img{width:100%;height:auto;display:block}.gd-fig figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.prose ul,.prose ol{color:var(--muted);line-height:1.75;margin:0 0 1.1rem;padding-left:1.25rem}.prose ul{list-style:disc}.prose ol{list-style:decimal}.prose li{margin-bottom:.45rem}
+.prose a,.alert-box a,.jx-table a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}.prose strong{color:var(--ink)}
+.prose+.prose,.gd-table+.prose,.alert-box+.prose,.gd-fig+.prose{margin-top:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+    <a href="/" class="nav-brand"><img width="252" height="28" src="/assets/logo.svg" alt="CryptoLicenses.net" style="height:28px;width:auto;display:block;"></a>
+    <div class="nav-links">
+        <a href="/crypto-licenses/" class="nav-link">Licenses</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/compare/" class="nav-link">Compare</a>
+        <a href="/about/" class="nav-link">About</a>
+    </div>
+    <a href="/contact/" class="nav-cta">Get a Quote</a>
+</nav>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Crypto Mining License</div>
+
+<!-- HERO -->
+<header class="hero-guide">
+<div class="hero-guide-img"><figure style="margin:0;height:100%;"><img src="/assets/images/bitcoin-stack-coins-laptop-keyboard.jpg" alt="Stack of bitcoin coins on a laptop keyboard" width="650" height="430" loading="eager" decoding="async" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;"></figure></div>
+<div class="hero-guide-content">
+<div class="hero-label">Mining rules</div>
+<h1 class="hero-h1">Crypto Mining License: Legality, Licensing, Tax and Accounting Explained</h1>
+<p class="hero-intro">This briefing is for founders and investors who are planning a mining operation. It covers legality, licensing, what changes when you mine for others, energy rules, tax, VAT and accounts, based mainly on MiCA, FinCEN and SEC material and the national laws listed at the end.</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><span>Reading time</span>~12 minutes</div>
+<div class="hero-meta-item"><span>Last updated</span>April 2027</div>
+<div class="hero-meta-item"><span>Category</span>Structures</div>
+</div>
+</div>
+</header>
+
+<!-- 3-COLUMN -->
+<div class="guide-wrap">
+
+<!-- TOC -->
+<nav class="toc-col" aria-label="Contents">
+<div class="toc-title">Contents</div>
+<ul class="toc-list">
+<li class="toc-item"><a href="#definition">Quick answer</a></li>
+<li class="toc-item"><a href="#is-crypto-mining-legal-it-depends-on-where-the-machines-run">Is crypto mining legal? It depends on where the machines run</a></li>
+<li class="toc-item"><a href="#do-you-need-a-financial-licence-to-mine-for-yourself">Do you need a financial licence to mine for yourself?</a></li>
+<li class="toc-item"><a href="#when-you-mine-for-others-pools-cloud-mining-and-custody">When you mine for others: pools, cloud mining and custody</a></li>
+<li class="toc-item"><a href="#countries-that-license-register-or-ban-mining">Countries that license, register or ban mining</a></li>
+<li class="toc-item"><a href="#energy-rules-new-york-texas-and-norway">Energy rules: New York, Texas and Norway</a></li>
+<li class="toc-item"><a href="#is-mining-a-securities-activity-in-the-united-states">Is mining a securities activity in the United States?</a></li>
+<li class="toc-item"><a href="#how-mining-income-is-taxed">How mining income is taxed</a></li>
+<li class="toc-item"><a href="#vat-on-mining-rewards-and-fees">VAT on mining rewards and fees</a></li>
+<li class="toc-item"><a href="#accounting-for-crypto-mining-in-outline">Accounting for crypto mining in outline</a></li>
+<li class="toc-item"><a href="#a-short-plan-before-you-buy-hardware">A short plan before you buy hardware</a></li>
+<li class="toc-item"><a href="#faq">FAQ</a></li>
+<li class="toc-item"><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content" class="guide-main">
+
+<!-- DEFINITION + TLDR -->
+<section class="guide-section" id="definition">
+<div class="def-box"><div class="def-term">Quick Answer</div><p>Mining for your own account is generally not treated as a financial service under the EU and US rules covered here, but whether you may mine at all depends on the country. Kazakhstan licenses it, Uzbekistan registers it, and Kuwait, China and Seychelles prohibit mining or mining facilities. Holding wallets or crypto-assets for clients can bring a financial licence into play.</p></div>
+<div class="tldr-box"><div class="tldr-label">Key Takeaways</div><ul class="tldr-list"><li>Whether you may run mining machines is a national question, separate from whether financial regulation applies to what you do with the coins.</li><li>Mining your own coins generally serves no client, so the EU and US financial service positions covered here are not triggered by that alone.</li><li>Hosting wallets for pool members or contract buyers turns a US operator into a money transmitter, and client custody brings in MiCA authorisation.</li><li>Kuwait, China and Seychelles prohibit mining or mining facilities, while Kazakhstan licenses it and Uzbekistan requires registration.</li><li>Log the value of every reward when it arrives, because tax authorities and accounting standards both start from that moment or from what you hold.</li></ul></div>
+<div class="ig-stats">
+<div class="ig-stat"><div class="ig-stat-value">three years</div><div class="ig-stat-label">Kazakhstan mining licence term</div></div>
+<div class="ig-stat"><div class="ig-stat-value">75 MW</div><div class="ig-stat-label">Texas registration load threshold</div></div>
+<div class="ig-stat"><div class="ig-stat-value">two years</div><div class="ig-stat-label">New York air permit pause period</div></div>
+<div class="ig-stat"><div class="ig-stat-value">Article 59</div><div class="ig-stat-label">MiCA authorisation rule</div></div>
+<div class="ig-stat"><div class="ig-stat-value">2023</div><div class="ig-stat-label">Kuwait mining prohibition</div></div>
+<div class="ig-stat"><div class="ig-stat-value">March 2025</div><div class="ig-stat-label">SEC staff statement on mining</div></div>
+</div>
+
+<p class="author-byline" style="margin-top:1.5rem">By <a href="/about/dr-marcus-hartmann/">Dr. Marcus Hartmann</a>, CryptoLicenses.net. Published April 2027.</p>
+</section>
+
+<section class="guide-section" id="is-crypto-mining-legal-it-depends-on-where-the-machines-run">
+<div class="section-label">Section 1: Legality</div>
+<h2 class="section-h2">Is crypto mining legal? It depends on where the machines run</h2>
+<div class="prose">
+<p>There is no single world rule. Some states license miners, some only register them, some have banned the activity outright, and others reach it indirectly through energy, planning or tax law.</p>
+<p>Location therefore comes before hardware and financing. Kazakhstan, for example, has a <a href="https://old.adilet.zan.kz/eng/docs/Z2300000193" target="_blank" rel="nofollow noopener noreferrer">dedicated law on digital assets</a> with a mining licence, while Kuwait's Ministry of Commerce and Industry declared an absolute prohibition on all virtual asset mining in Circular No. 1 of 2023.</p>
+<p>A search for a crypto mining license usually hides two questions. One is whether the country lets them run machines. The other is whether financial regulation applies to what they do with the coins.</p>
+</div>
+</section>
+
+<section class="guide-section" id="do-you-need-a-financial-licence-to-mine-for-yourself">
+<div class="section-label">Section 2: Own account</div>
+<h2 class="section-h2">Do you need a financial licence to mine for yourself?</h2>
+<div class="prose">
+<p>In the EU, the Markets in Crypto-Assets Regulation (MiCA) is aimed at issuers and at firms that serve clients. Under Article 3(1)(15), a crypto-asset service provider is one whose occupation or business is providing crypto-asset services to clients on a professional basis. Article 59(1) says those services may not be provided in the Union without authorisation as a provider, or without being a permitted financial entity.</p>
+<p>A miner who earns rewards with its own equipment and keeps or spends them is not, on that description, serving a client. Two further points in <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114" target="_blank" rel="nofollow noopener noreferrer">the MiCA text</a> point the same way. Recital 93 says the transfer service should not include validators, nodes or miners that might be part of confirming a transaction. Article 4(3)(b) disapplies the Title II offer rules where a crypto-asset, other than an asset-referenced or e-money token, is created automatically as a reward for maintaining the ledger or validating transactions.</p>
+<p>In the United States, FinCEN's 2014 ruling FIN-2014-R001 reached a similar result for money services rules. To the extent that a user mines Bitcoin and uses it solely for the user's own purposes, the user is not a money services business.</p>
+<p>Neither position says mining is permitted by local energy, planning or company law. It answers the financial services question only. If you later take on clients, the <a href="/crypto-licenses/europe/mica-compliance/">MiCA compliance requirements</a> become relevant.</p>
+</div>
+</section>
+
+<section class="guide-section" id="when-you-mine-for-others-pools-cloud-mining-and-custody">
+<div class="section-label">Section 3: Services</div>
+<h2 class="section-h2">When you mine for others: pools, cloud mining and custody</h2>
+<div class="prose">
+<p>The answer changes with what you do for other people. FinCEN's 2019 guidance, FIN-2019-G001, deals with pool leaders and cloud miners directly. Passing mined coins on to pool members or contract buyers is not money transmission, because those transfers are part of the mining service itself. Combine that service with hosting wallets for the same members or buyers, however, and <a href="https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" target="_blank" rel="nofollow noopener noreferrer">FinCEN treats the operator as a money transmitter</a>.</p>
+<p>In the EU, custody is the line to watch. Article 3(1)(17) of MiCA defines it as safekeeping or controlling, on behalf of clients, crypto-assets or the means of access to them. A business that does this professionally for clients is providing a crypto-asset service, so the authorisation rule in Article 59(1) applies.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Activity</th><th scope="col">What it involves</th><th scope="col">Financial licensing position</th></tr></thead>
+<tbody>
+<tr><td>Mining for your own account</td><td>Your machines, your rewards, your own use</td><td>US: not a money services business under FIN-2014-R001. EU: no client is served</td></tr>
+<tr><td>Running a pool that pays members</td><td>Distributing mined coins to participants</td><td>US: the distribution alone is not money transmission</td></tr>
+<tr><td>Cloud mining contracts</td><td>Selling or renting mining capacity to buyers</td><td>US: paying out mined coins alone is not money transmission</td></tr>
+<tr><td>Pool or cloud miner hosting wallets</td><td>Holding wallets for members or buyers</td><td>US: money transmitter</td></tr>
+<tr><td>Holding client crypto-assets or keys</td><td>Safekeeping or control for clients</td><td>EU: custody, authorisation needed if done professionally</td></tr>
+</tbody></table></div>
+<figure class="gd-fig"><a href="/assets/images/infographics/crypto-mining-is-it-legal-what-licence-and-accounting-applies.webp" target="_blank" rel="noopener" aria-label="Open the infographic full size"><img src="/assets/images/infographics/crypto-mining-is-it-legal-what-licence-and-accounting-applies.webp" alt="When Mining Brings In A Financial Licence: Your machines, your rewards Own account; Distributing coins to members Pool payouts; Pool or cloud miner holds wallets Hosted wallets; Safekeeping assets or keys Client custody" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>EU and US positions by activity, as of April 2027</figcaption></figure>
+<div class="prose">
+<p>The same logic applies to selling coins. Selling what you mined yourself is your own dealing. Once you start handling or selling other people's coins as a business, treat it as a service to clients and map it against MiCA and the equivalent national rules before launch. Our overview of <a href="/crypto-licenses/">crypto licences by activity</a> shows where each service sits, and the page on the <a href="/crypto-licenses/custody-license/">crypto custody licence</a> covers safekeeping in more detail.</p>
+<p>Germany's Federal Ministry of Finance describes cloud mining services as selling or renting shares of mining capacity. Your contract terms therefore matter: what the buyer actually acquires, who holds the coins, and who can move them.</p>
+</div>
+</section>
+
+<section class="guide-section" id="countries-that-license-register-or-ban-mining">
+<div class="section-label">Section 4: Countries</div>
+<h2 class="section-h2">Countries that license, register or ban mining</h2>
+<div class="prose">
+<p>Five national positions show how widely the approach varies.</p>
+</div>
+<div class="gd-table" tabindex="0" role="region" aria-label="Table"><table class="jx-table">
+<thead><tr><th scope="col">Place</th><th scope="col">Status</th><th scope="col">Main condition</th></tr></thead>
+<tbody>
+<tr><td>Kazakhstan</td><td>Licensed</td><td>Licence for three years; only Kazakh entrepreneurs and legal entities</td></tr>
+<tr><td>Uzbekistan</td><td>Registration</td><td>Legal entities only; solar power unless inside the Besqala Mining Valley</td></tr>
+<tr><td>Seychelles</td><td>Prohibited</td><td>VASP Act 2024 bans operating mining facilities</td></tr>
+<tr><td>Kuwait</td><td>Prohibited</td><td>Circular No. 1 of 2023 bans all virtual asset mining</td></tr>
+<tr><td>China</td><td>Prohibited</td><td>New projects banned, existing ones to be shut down</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>In Kazakhstan, Law 193-VII requires digital miners to work through a digital mining pool and use a digital mining data centre located outside residential areas. Article 9(1) bases mining on a licence issued for three years. Sub-type II covers a miner who does not own, or otherwise legally own, a data centre. Article 8(5) limits mining to individual entrepreneurs and legal entities of Kazakhstan, and the authorised body approves how electricity quotas for miners are set. See our page on the <a href="/crypto-licenses/asia/kazakhstan/">Kazakhstan crypto licence</a> for the wider framework.</p>
+<p>Uzbekistan takes a lighter route on paper. Its <a href="https://lex.uz/docs/6054367?type=pdf" target="_blank" rel="nofollow noopener noreferrer">regulation on the circulation of crypto-assets</a> says mining is subject to mandatory registration with the national agency and is not a licensed activity. Only a legal entity using solar photovoltaic electricity may mine, except within the Besqala Mining Valley zone.</p>
+<p>Seychelles licenses virtual asset service providers, yet the Virtual Asset Service Providers Act 2024 prohibits the operation of mining facilities.</p>
+<p>China has gone furthest. A People's Bank of China notice of 6 February 2026 requires existing mining projects to be shut down and bans new ones. It also bars makers of mining machines from providing sales and other services within China. Our <a href="/regulation/china/">China regulation page</a> follows the background.</p>
+</div>
+</section>
+
+<section class="guide-section" id="energy-rules-new-york-texas-and-norway">
+<div class="section-label">Section 5: Energy</div>
+<h2 class="section-h2">Energy rules: New York, Texas and Norway</h2>
+<div class="prose">
+<p>Some places leave mining lawful and regulate the power behind it.</p>
+<p>New York passed a narrow, time-limited measure, not a ban on mining. It stops new air permits for two years for carbon-fuelled power plants that supply proof-of-work mining behind the meter, and limits renewals that would raise that consumption. The bill that enacted it, <a href="https://www.nysenate.gov/legislation/bills/2021/S6486/amendment/D" target="_blank" rel="nofollow noopener noreferrer">S6486-D</a>, provides for repeal three years after it takes effect, so treat it as a dated measure when you read about it.</p>
+<p>Texas uses registration. SB 1929, in force since 1 September 2023, directs the state commission to require by rule that operators of virtual currency mining facilities in the ERCOT region register them as large flexible loads where the total load needed is more than 75 MW and that load is interruptible. The duty is tied to an agreement for retail electric service.</p>
+<p>Norway's government has proposed restrictions on new data centres that mine with the most power-intensive technology. A <a href="https://www.regjeringen.no/contentassets/ced37b4be22e495a9f6479fc39af5438/no/pdfs/stm202620270004000dddpdfs.pdf" target="_blank" rel="nofollow noopener noreferrer">white paper for 2026-2027</a> says a planning regulation with a temporary, limited ban is being prepared. It is a proposal, not law in force.</p>
+<p>Climate disclosure also reaches the services side in the EU. MiCA notes that consensus mechanisms might have adverse effects on the climate, and Article 66(5) requires crypto-asset service providers to publish on their websites the principal adverse climate impacts of the consensus mechanism of each asset they serve.</p>
+</div>
+</section>
+
+<section class="guide-section" id="is-mining-a-securities-activity-in-the-united-states">
+<div class="section-label">Section 6: Securities</div>
+<h2 class="section-h2">Is mining a securities activity in the United States?</h2>
+<div class="prose">
+<p>On 20 March 2025 the SEC's Division of Corporation Finance <a href="https://www.sec.gov/newsroom/speeches-statements/statement-certain-proof-work-mining-activities-032025" target="_blank" rel="nofollow noopener noreferrer">stated that protocol mining</a>, as described in its statement, does not involve the offer and sale of securities under section 2(a)(1) of the Securities Act. That is a staff view and it is not binding.</p>
+<p>On 17 March 2026 the Commission announced an interpretation that covers airdrops, protocol mining, protocol staking and the wrapping of a non-security crypto asset. Read the interpretation itself before you structure a product around it, especially if outsiders put money into your operation and expect a return.</p>
+</div>
+</section>
+
+<section class="guide-section" id="how-mining-income-is-taxed">
+<div class="section-label">Section 7: Income tax</div>
+<h2 class="section-h2">How mining income is taxed</h2>
+<div class="prose">
+<p>Several major authorities look at the reward when it arrives, and again when you dispose of it. The details differ.</p>
+<ul><li>United States: under IRS Notice 2014-21, the fair market value of mined virtual currency at receipt is gross income. Gain or loss on a later sale is capital or ordinary, depending on how the coins are held.</li><li>United Kingdom: HMRC says whether mining is a trade depends on the degree of activity, organisation, risk and commerciality. If it is not a trade, the <a href="https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto21150" target="_blank" rel="nofollow noopener noreferrer">sterling value at receipt is taxable</a> as miscellaneous income, and coins you keep may attract capital gains tax when you later dispose of them.</li><li>Germany: the finance ministry's letter of 6 March 2025 treats mining as an acquisition. It can be private or commercial depending on the facts. The block reward and fees are both receipts, valued at market price when acquired.</li><li>Italy: Circular 30/E of 2023 applies the foreign currency rules of the income tax code to virtual currency pay received by company miners.</li></ul>
+<p>See also our <a href="/crypto-accounting/tax/">crypto tax accounting page</a>.</p>
+</div>
+</section>
+
+<section class="guide-section" id="vat-on-mining-rewards-and-fees">
+<div class="section-label">Section 8: VAT</div>
+<h2 class="section-h2">VAT on mining rewards and fees</h2>
+<div class="prose">
+<p>There is no EU-wide VAT rule for mining. The Court of Justice case usually quoted, Hedqvist (C-264/14), concerned exchanging currency for Bitcoin. It did note that a supply is made for consideration only where there is a direct link between the service and the payment, so who is paying you matters.</p>
+<p>HMRC's guidance, which it calls provisional, says Bitcoin received for mining will generally be outside the scope of VAT, while charges for performing specific transactions are exempt. Italy's circular says that where no customer can be identified, mining falls outside VAT and the related input tax cannot be deducted. Where all the conditions for VAT are met, it may be exempt, non-taxable or taxable according to its real nature.</p>
+</div>
+<div class="alert-box"><p>Block rewards paid by a network and fees charged to a known customer can get different VAT answers. Record them separately from the first day.</p></div>
+</section>
+
+<section class="guide-section" id="accounting-for-crypto-mining-in-outline">
+<div class="section-label">Section 9: Accounts</div>
+<h2 class="section-h2">Accounting for crypto mining in outline</h2>
+<div class="prose">
+<p>Crypto mining accounting starts with two moments: recording the reward when it is received, and measuring what you still hold afterwards. Our detailed guide to <a href="/crypto-accounting/mining/">accounting for crypto mining</a> covers revenue, equipment and records, so here is only the outline for holdings.</p>
+<p>Under IFRS, an IFRS Interpretations Committee agenda decision of June 2019 concluded that IAS 2 applies to cryptocurrency held for sale in the ordinary course of business, and IAS 38 otherwise. That decision addresses holdings, not how mining revenue is recognised.</p>
+<p>Under US GAAP, a miner that receives newly created assets is not treated as their creator, so <a href="/crypto-accounting/standards/fasb-asu-2023-08/">ASU 2023-08 fair value accounting</a> can apply to them. The update is effective for fiscal years beginning after 15 December 2024.</p>
+</div>
+</section>
+
+<section class="guide-section" id="a-short-plan-before-you-buy-hardware">
+<div class="section-label">Section 10: Planning</div>
+<h2 class="section-h2">A short plan before you buy hardware</h2>
+<div class="prose">
+<p>Work through these in order.</p>
+<ol><li>Pick the country and confirm that mining is allowed there, and whether it needs a licence or a registration.</li><li>Check the power side: who supplies it, what source it uses and whether your load triggers registration.</li><li>Write down exactly whom you serve. Note whether you hold wallets, keys or coins for anyone else.</li><li>Decide how rewards and fees will be valued and logged on the day they arrive.</li><li>Agree the tax and accounting treatment with your advisers before the first block, not at year end.</li></ol>
+<p>If the answer to step three is that you hold nothing for anyone, the project is mostly about location, power and tax. If you do hold client assets, start the licensing work early, because it shapes your company structure.</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="guide-section" id="faq">
+<div class="section-label">FAQ</div>
+<h2 class="section-h2">Frequently asked questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q">Can you legally mine crypto?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>In many places you can, but not everywhere. Kazakhstan allows it under a licence and Uzbekistan under registration, while Kuwait prohibits all virtual asset mining and China requires existing projects to close and bans new ones. Seychelles bans the operation of mining facilities.</p></div></div>
+<div class="faq-item"><button class="faq-q">Do I need a crypto mining license to mine for myself?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>A financial services licence is generally not triggered by mining for your own use under the EU and US positions covered here, because no client is served. A national mining licence or registration is a different matter. Kazakhstan requires a licence and Uzbekistan requires registration, whatever you plan to do with the coins.</p></div></div>
+<div class="faq-item"><button class="faq-q">Does MiCA apply to miners?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Mining for yourself is not a service to a client, which is what MiCA's definition of a provider turns on. Recital 93 says the transfer service should not include miners that might be part of confirming a transaction. MiCA can apply if you also provide crypto-asset services to clients professionally, for instance by holding their assets or keys.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is a mining pool regulated?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It depends on what the pool does. Under FinCEN's 2019 guidance, distributing mined coins to pool members is not money transmission. If the pool leader also hosts wallets on behalf of those members, the operator is a money transmitter. Other countries apply their own tests, and Kazakhstan requires miners to work through a pool.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is cloud mining regulated?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>In the United States, a cloud miner that pays mined coins to contract buyers is not transmitting money by doing so. Adding hosted wallets for those buyers makes it a money transmitter. The contract itself may raise other questions, so define what the buyer acquires and who controls the coins.</p></div></div>
+<div class="faq-item"><button class="faq-q">Which countries require a mining licence or registration?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Kazakhstan requires a mining licence issued for three years, limited to its own individual entrepreneurs and legal entities. Uzbekistan requires mandatory registration instead of a licence, and only legal entities using solar power may mine outside the Besqala Mining Valley.</p></div></div>
+<div class="faq-item"><button class="faq-q">Which places ban crypto mining?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Kuwait declared an absolute prohibition in 2023. China's central bank notice of February 2026 requires existing projects to shut down and bans new ones. Seychelles prohibits operating mining facilities under its 2024 Act. Norway has only proposed a temporary, limited ban on new power-intensive crypto data centres, and it is not in force.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is crypto mining banned in New York?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The measure passed there is not a general ban. It concerns air permits for carbon-fuelled power plants that supply proof-of-work mining behind the meter, for a period of two years, and the act provides for its own repeal three years after taking effect. Mining that takes no behind-the-meter power from such a plant is outside its wording.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is mining a securities transaction in the US?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>SEC staff said in March 2025 that protocol mining as they described it does not involve an offer and sale of securities. That view does not bind the Commission. In March 2026 the Commission announced its own interpretation covering protocol mining among other activities, which is the text to read now.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is mining income taxable when received?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>In the United States the fair market value at receipt is gross income. In the United Kingdom, non-trading receipts are taxed as miscellaneous income at their sterling value, and trading is judged on the facts. Germany values the block reward and fees at market price on acquisition. Disposal can create a further tax event.</p></div></div>
+<div class="faq-item"><button class="faq-q">Is VAT due on block rewards?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>There is no EU-wide VAT rule for mining. HMRC's provisional guidance treats Bitcoin mining receipts as generally outside the scope of VAT. Italy says the same kind of result follows where no customer can be identified, and then input tax cannot be recovered. Fees from identified customers need separate analysis.</p></div></div>
+<div class="faq-item"><button class="faq-q">How do mined coins appear in the accounts?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Under IFRS, holdings are inventory under IAS 2 if held for sale in the ordinary course of business, and intangible assets under IAS 38 otherwise. Under US GAAP, ASU 2023-08 fair value measurement can apply to mined assets. Revenue recognition needs its own analysis, which depends on your arrangements.</p></div></div>
+</div>
+</section>
+
+<!-- SOURCES -->
+<section class="guide-section" id="sources">
+<div class="section-label">References</div>
+<h2 class="section-h2">Sources</h2>
+<ul class="sources-list">
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114" target="_blank" rel="nofollow noopener noreferrer">European Union: Regulation (EU) 2023/1114 on markets in crypto-assets</a></li>
+<li><a href="https://www.fincen.gov/system/files/administrative%5Fruling/FIN-2014-R001.pdf" target="_blank" rel="nofollow noopener noreferrer">FinCEN: ruling FIN-2014-R001 on virtual currency mining</a></li>
+<li><a href="https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" target="_blank" rel="nofollow noopener noreferrer">FinCEN: guidance FIN-2019-G001 on convertible virtual currencies</a></li>
+<li><a href="https://www.sec.gov/newsroom/speeches-statements/statement-certain-proof-work-mining-activities-032025" target="_blank" rel="nofollow noopener noreferrer">SEC: staff statement on certain proof-of-work mining activities</a></li>
+<li><a href="https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets" target="_blank" rel="nofollow noopener noreferrer">SEC: press release 2026-30 on crypto assets</a></li>
+<li><a href="https://old.adilet.zan.kz/eng/docs/Z2300000193" target="_blank" rel="nofollow noopener noreferrer">Kazakhstan: Law 193-VII on digital assets</a></li>
+<li><a href="https://lex.uz/docs/6054367?type=pdf" target="_blank" rel="nofollow noopener noreferrer">Uzbekistan: regulation on the circulation of crypto-assets</a></li>
+<li><a href="https://fsaseychelles.sc/vasp/faqs" target="_blank" rel="nofollow noopener noreferrer">Seychelles FSA: virtual asset service provider FAQs</a></li>
+<li><a href="https://api.moci.gov.kw/en/news/194/" target="_blank" rel="nofollow noopener noreferrer">Kuwait Ministry of Commerce and Industry: Circular No. 1 of 2023</a></li>
+<li><a href="https://www.pbc.gov.cn/tiaofasi/144941/3581332/2026020619591971323/index.html" target="_blank" rel="nofollow noopener noreferrer">People's Bank of China: notice of 6 February 2026</a></li>
+<li><a href="https://www.regjeringen.no/contentassets/ced37b4be22e495a9f6479fc39af5438/no/pdfs/stm202620270004000dddpdfs.pdf" target="_blank" rel="nofollow noopener noreferrer">Norwegian Government: white paper Meld. St. 4 (2026-2027)</a></li>
+<li><a href="https://www.nysenate.gov/legislation/bills/2021/S6486/amendment/D" target="_blank" rel="nofollow noopener noreferrer">New York State Senate: bill S6486-D</a></li>
+<li><a href="https://capitol.texas.gov/tlodocs/88R/billtext/html/SB01929F.htm" target="_blank" rel="nofollow noopener noreferrer">Texas Legislature: SB 1929, enrolled text</a></li>
+<li><a href="https://www.irs.gov/pub/irs-drop/n-14-21.pdf" target="_blank" rel="nofollow noopener noreferrer">IRS: Notice 2014-21</a></li>
+<li><a href="https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto21150" target="_blank" rel="nofollow noopener noreferrer">HMRC: Cryptoassets Manual CRYPTO21150</a></li>
+<li><a href="https://www.gov.uk/hmrc-internal-manuals/vat-finance-manual/vatfin2330" target="_blank" rel="nofollow noopener noreferrer">HMRC: VAT Finance Manual VATFIN2330</a></li>
+<li><a href="https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF%5FSchreiben/Steuerarten/Einkommensteuer/2025-03-06-einzelfragen-kryptowerte-bmf-schreiben.pdf?%5F%5Fblob=publicationFile&amp;v=3" target="_blank" rel="nofollow noopener noreferrer">German Federal Ministry of Finance: letter of 6 March 2025</a></li>
+<li><a href="https://www.agenziaentrate.gov.it/portale/documents/20143/5589638/Circolare+criptoattivita+del+27+ottobre+2023.pdf" target="_blank" rel="nofollow noopener noreferrer">Italian Revenue Agency: Circular 30/E of 27 October 2023</a></li>
+<li><a href="https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2019/holdings-of-cryptocurrencies-june-2019.pdf" target="_blank" rel="nofollow noopener noreferrer">IFRS Foundation: agenda decision on holdings of cryptocurrencies</a></li>
+<li><a href="https://storage.fasb.org/ASU%202023-08.pdf" target="_blank" rel="nofollow noopener noreferrer">FASB: Accounting Standards Update 2023-08</a></li>
+</ul>
+</section>
+
+</main>
+
+<!-- ASIDE -->
+<aside class="guide-aside">
+<div class="aside-sticky">
+<div class="aside-cta-box"><h3>Setting Up the Structure?</h3><p>Tell us about the business and the investors behind it. We will map the entity, the licence and the order of the steps.</p><a href="/contact/?topic=structure" class="btn-primary">Get a Consultation</a></div>
+<div class="aside-info-box"><div class="aside-info-title">At a Glance</div><div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+<div><div style="font-size:.85rem;font-weight:600">three years</div><div style="font-size:.78rem;color:var(--muted)">Kazakhstan mining licence term</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">75 MW</div><div style="font-size:.78rem;color:var(--muted)">Texas registration load threshold</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">two years</div><div style="font-size:.78rem;color:var(--muted)">New York air permit pause period</div></div>
+<div style="border-top:var(--border);padding-top:.75rem"><div style="font-size:.85rem;font-weight:600">Article 59</div><div style="font-size:.78rem;color:var(--muted)">MiCA authorisation rule</div></div>
+</div></div>
+<div class="aside-info-box"><div class="aside-info-title">Related Pages</div><ul style="list-style:none;margin-top:.5rem;font-size:.85rem;display:flex;flex-direction:column;gap:.5rem">
+<li><a href="/crypto-accounting/mining/">Crypto Mining Accounting</a></li>
+<li><a href="/crypto-licenses/custody-license/">Crypto Custody Licence</a></li>
+<li><a href="/crypto-licenses/asia/kazakhstan/">Kazakhstan Crypto Licence (AIFC)</a></li>
+<li><a href="/crypto-accounting/tax/">Crypto Tax Accounting</a></li>
+</ul></div>
+</div>
+</aside>
+
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-label">Free Consultation</div>
+      <h2 class="cta-h2">Setting Up the Structure?</h2>
+      <p class="cta-lead">Tell us about the business and the investors behind it. We will map the entity, the licence and the order of the steps. No obligation.</p>
+      <ul class="cta-trust">
+        <li>🇨🇭 Swiss-registered firm, Zug</li>
+        <li>⚡ Response within 24 hours</li>
+        <li>🔒 Strictly confidential</li>
+        <li>✓ 80+ jurisdictions covered</li>
+      </ul>
+    </div>
+    <div class="cta-form-wrap">
+      <form data-contact-form="">
+        <div class="cta-form-row">
+          <div class="cta-field">
+            <label for="cf-first-name">Name *</label>
+            <input id="cf-first-name" type="text" name="first_name" required="" placeholder="John Smith">
+          </div>
+          <div class="cta-field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" type="email" name="email" required="" placeholder="john@company.com">
+          </div>
+        </div>
+        <div class="cta-field cta-field-full">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" type="text" name="company" placeholder="Acme Exchange Ltd">
+        </div>
+        <div class="cta-sel-wrap">
+          <select name="service" aria-label="Service needed">
+            <option value="">Service needed…</option>
+            <option value="exchange">Crypto Exchange License</option>
+            <option value="custodian">Crypto Custodian</option>
+            <option value="broker">Broker / OTC Desk</option>
+            <option value="defi">DeFi Protocol</option>
+            <option value="payment">Crypto Payment Services</option>
+            <option value="mica">MiCA CASP Transition</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="cta-field cta-field-full" style="margin-bottom:20px">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" name="message" required="" placeholder="Tell us about your project: business model, clients and target markets…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="cta-submit">Get Free Consultation →</button>
+        <p class="cta-privacy">Confidential · No obligation · No spam</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="footer-brand">CryptoLicenses.net</div>
+            <p class="footer-tagline">Swiss-based crypto licensing advisors. 80+ jurisdictions. Fixed fees. No surprises.</p>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Guides</div>
+            <ul class="footer-links">
+                <li><a href="/guides/stablecoin-regulation/">Stablecoin Regulation</a></li>
+                <li><a href="/guides/mica-explained/">MiCA Explained</a></li>
+                <li><a href="/guides/crypto-license-cost/">Cost of a Crypto License</a></li>
+                <li><a href="/guides/">All Guides</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+                <li><a href="/banking-licenses/emi/">EMI License</a></li>
+                <li><a href="/crypto-licenses/europe/mica-compliance/">MiCA Compliance</a></li>
+                <li><a href="/regulation/">Regulation Hub</a></li>
+                <li><a href="/crypto-licenses/">All Jurisdictions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <div class="footer-heading">Company</div>
+            <ul class="footer-links">
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CryptoLicenses.net · Registered in Switzerland</span>
+        <span>Information only · not legal advice</span>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+</script>
+
+<script src="/assets/contact-form.js"></script>
+
+</body></html>
