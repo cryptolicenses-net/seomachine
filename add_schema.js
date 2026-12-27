@@ -22,7 +22,7 @@ const ORG = {
     "@type": "ContactPoint",
     "email": "info@cryptolicenses.net",
     "contactType": "customer service",
-    "availableLanguage": ["English", "Russian"]
+    "availableLanguage": ["English"]
   },
   "sameAs": ["https://t.me/cryptolicensesnet"]
 };

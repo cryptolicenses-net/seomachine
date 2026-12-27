@@ -134,8 +134,7 @@ footer,footer *,header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,se
         "email": "info@cryptolicenses.net",
         "contactType": "customer service",
         "availableLanguage": [
-          "English",
-          "Russian"
+          "English"
         ]
       },
       "sameAs": [
@@ -193,7 +192,7 @@ footer,footer *,header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,se
           "name": "Can a crypto company get an EMI licence?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Crypto payment processors, stablecoin issuers, and crypto-to-fiat platforms regularly obtain EMI licences to offer compliant payment services alongside their crypto operations. Under MiCA, e-money token (EMT) issuers are required to hold an EMI licence. Lithuania and Estonia are the most popular EU jurisdictions for crypto-native EMI applicants due to their crypto-friendly regulatory approach and streamlined application processes."
+            "text": "Yes. Crypto payment processors, stablecoin issuers, and crypto-to-fiat platforms regularly obtain EMI licences to offer compliant payment services alongside their crypto operations. Under MiCA, e-money token (EMT) issuers must be credit institutions or electronic money institutions. Lithuania and Estonia are the most popular EU jurisdictions for crypto-native EMI applicants due to their crypto-friendly regulatory approach and streamlined application processes."
           }
         },
         {
@@ -353,7 +352,7 @@ footer,footer *,header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,se
             <div class="prose">
                 <p>An Electronic Money Institution (EMI) licence is a regulatory authorisation that allows a company to issue electronic money — digital equivalents of fiat currency — and provide associated payment services. EMI-licensed firms can open and maintain payment accounts for clients, execute credit transfers and direct debits, issue payment cards, perform currency exchange, and process payment transactions on behalf of merchants and consumers.</p>
                 <p>In the European Union, EMI licences are governed by the Electronic Money Directive 2 (EMD2, Directive 2009/110/EC) and the Payment Services Directive 2 (PSD2, Directive 2015/2366). EU EMI licences provide full passporting rights across all 30 EEA member states, meaning a Lithuanian or Irish EMI can serve clients across the entire European Economic Area without obtaining additional licences in each country.</p>
-                <p>For crypto companies, EMI licences are the critical bridge between digital assets and traditional finance. Stablecoin issuers need EMI licences under MiCA to issue asset-referenced tokens. Crypto payment processors use EMI infrastructure to receive fiat, convert to crypto, and send back to fiat. Neobanks built on crypto infrastructure combine EMI licences with VASP (Virtual Asset Service Provider) registrations to offer full-stack digital financial services.</p>
+                <p>For crypto companies, EMI licences are the critical bridge between digital assets and traditional finance. Under MiCA, e-money tokens can only be issued by credit institutions or electronic money institutions, while asset-referenced tokens need their own MiCA authorisation. Crypto payment processors use EMI infrastructure to receive fiat, convert to crypto, and send back to fiat. Neobanks built on crypto infrastructure combine EMI licences with crypto authorisations (CASP under MiCA in the EU, VASP registration or licences elsewhere) to offer full-stack digital financial services.</p>
             </div>
         
       </div>
@@ -505,26 +504,26 @@ footer,footer *,header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,se
             <div class="section-label">Crypto-Native Banking</div>
             <h2 class="section-h2">Crypto-Native Banking <em>Solutions</em></h2>
             <div class="prose">
-                <p>The convergence of crypto and traditional finance has created a new category of financial institution: the crypto-native bank. These entities combine EMI licences or full banking licences with Virtual Asset Service Provider (VASP) registrations to offer complete financial services that span both digital and traditional assets.</p>
-                <p>Stablecoin issuers operating under the EU's MiCA regulation (effective June 2024 for stablecoins) must hold either an EMI licence for e-money tokens (EMTs pegged to a single fiat currency) or banking authorisation for certain asset-referenced tokens. This regulatory clarity has driven a wave of stablecoin projects pursuing EU EMI licences as their primary regulatory vehicle.</p>
-                <p>Neobanks entering the crypto space typically start with an EMI licence and VASP registration, then expand to a full banking licence once they achieve product-market fit and sufficient capitalisation. This two-phase approach reduces initial capital requirements while maintaining full regulatory compliance at each stage.</p>
-                <p>Crypto payment processors — companies that allow merchants to accept crypto and receive fiat — operate at the intersection of payment services and virtual assets. They require both payment authorisation (EMI or API licence) for the fiat leg and VASP registration for the crypto leg of each transaction. Lithuania and Estonia are particularly attractive for these operators given their combined EMI and VASP licensing frameworks.</p>
+                <p>The convergence of crypto and traditional finance has created a new category of financial institution: the crypto-native bank. These entities combine EMI licences or full banking licences with crypto-asset authorisations (CASP under MiCA in the EU, VASP licences elsewhere) to offer complete financial services that span both digital and traditional assets.</p>
+                <p>Stablecoin issuers operating under the EU's MiCA regulation (effective June 2024 for stablecoins) must be a credit institution or an EMI to issue e-money tokens (EMTs pegged to a single official currency). Asset-referenced tokens need their own MiCA authorisation, with a separate route for credit institutions. This regulatory clarity has driven a wave of stablecoin projects pursuing EU EMI licences as their primary regulatory vehicle.</p>
+                <p>Neobanks entering the crypto space typically start with an EMI licence and a crypto authorisation, then expand to a full banking licence once they achieve product-market fit and sufficient capitalisation. This two-phase approach reduces initial capital requirements while maintaining full regulatory compliance at each stage.</p>
+                <p>Crypto payment processors — companies that allow merchants to accept crypto and receive fiat — operate at the intersection of payment services and virtual assets. They require both payment authorisation (EMI or API licence) for the fiat leg and a crypto authorisation for the crypto leg of each transaction, which in the EU means a MiCA CASP authorisation that can be passported. Lithuania and Estonia license both EMIs and CASPs.</p>
             </div>
             <div class="req-grid">
                 <div class="req-cell req-cell-head">
                     <div class="req-label">Stablecoin Issuer (EMT)</div>
                     <div class="req-value">EMI Licence Required</div>
-                    <div class="req-note">MiCA Art. 48: e-money token issuers must be authorised as EMIs. EU passporting for token distribution.</div>
+                    <div class="req-note">MiCA Art. 48: e-money token issuers must be credit institutions or EMIs. EU passporting for token distribution.</div>
                 </div>
                 <div class="req-cell req-cell-head">
                     <div class="req-label">Crypto Payment Gateway</div>
-                    <div class="req-value">EMI/API + VASP</div>
-                    <div class="req-note">Fiat leg requires payment authorisation; crypto leg requires VASP registration in each operating country.</div>
+                    <div class="req-value">EMI/API + CASP</div>
+                    <div class="req-note">Fiat leg requires payment authorisation; crypto leg requires a MiCA CASP authorisation in the EU (passportable) or a local VASP licence elsewhere.</div>
                 </div>
                 <div class="req-cell">
                     <div class="req-label">Crypto Neobank</div>
                     <div class="req-value">EMI → Full Banking</div>
-                    <div class="req-note">Start with EMI + VASP; scale to banking licence for deposit-taking and lending products.</div>
+                    <div class="req-note">Start with EMI + CASP; scale to banking licence for deposit-taking and lending products.</div>
                 </div>
                 <div class="req-cell">
                     <div class="req-label">Crypto Exchange (fiat pairs)</div>
@@ -693,7 +692,7 @@ footer,footer *,header.hero-guide,header.hero-guide *,a.nav-logo,a.nav-logo *,se
                 </div>
                 <div class="faq-item">
                     <button class="faq-q">Can a crypto company get an EMI licence?<span class="faq-icon">+</span></button>
-                    <div class="faq-a">Yes. Crypto payment processors, stablecoin issuers, and crypto-to-fiat platforms regularly obtain EMI licences to offer compliant payment services alongside their crypto operations. Under MiCA, e-money token (EMT) issuers are required to hold an EMI licence. Lithuania and Estonia are the most popular EU jurisdictions for crypto-native EMI applicants due to their crypto-friendly regulatory approach and streamlined application processes.</div>
+                    <div class="faq-a">Yes. Crypto payment processors, stablecoin issuers, and crypto-to-fiat platforms regularly obtain EMI licences to offer compliant payment services alongside their crypto operations. Under MiCA, e-money token (EMT) issuers must be credit institutions or electronic money institutions. Lithuania and Estonia are the most popular EU jurisdictions for crypto-native EMI applicants due to their crypto-friendly regulatory approach and streamlined application processes.</div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-q">Which EU country is fastest for EMI licensing?<span class="faq-icon">+</span></button>

@@ -454,8 +454,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
         "email": "info@cryptolicenses.net",
         "contactType": "customer service",
         "availableLanguage": [
-          "English",
-          "Russian"
+          "English"
         ]
       },
       "sameAs": [
@@ -511,7 +510,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
           "name": "Which jurisdictions grant banking licences that explicitly allow crypto activities?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wyoming (USA) Special Purpose Depository Institutions (SPDIs) explicitly allow crypto custody and banking. Switzerland FINMA grants full banking licences to crypto banks (Sygnum, SEBA received licences in 2019). Singapore MAS grants full bank licences with DPT services. In the EU, Germany and Lithuania are most accommodating for EMI licences with VASP registration."
+            "text": "Wyoming (USA) Special Purpose Depository Institutions (SPDIs) explicitly allow crypto custody and banking. Switzerland FINMA grants full banking licences to crypto banks (Sygnum, SEBA received licences in 2019). Singapore MAS grants full bank licences with DPT services. In the EU, holding crypto for clients needs a MiCA CASP authorisation alongside the EMI licence, and Germany and Lithuania license both."
           }
         },
         {
@@ -527,7 +526,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
           "name": "Can a neobank hold customer crypto assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An EMI can hold customer e-money (fiat). Holding customer crypto assets (BTC, ETH) requires a VASP licence in most jurisdictions, or specific crypto custody authorisation. Under MiCA, providing crypto-asset custody services as part of a neobank offering requires either CASP authorisation or passporting an existing VASP registration."
+            "text": "An EMI can hold customer e-money (fiat). Holding customer crypto assets (BTC, ETH) requires a VASP licence in most jurisdictions, or specific crypto custody authorisation. Under MiCA, providing crypto-asset custody services as part of a neobank offering requires CASP authorisation (or, for banks and similar institutions, a notification under Article 60). National VASP registrations can no longer be relied on."
           }
         },
         {
@@ -653,7 +652,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
       <div class="aside-row aside-metric"><span class="aside-label">Business models</span><span class="aside-val aside-metric-value">Neobank, Crypto bank, EMI</span></div>
       <div class="aside-row aside-metric"><span class="aside-label">Licence options</span><span class="aside-val aside-metric-value">EMI, Full bank, SPDI</span></div>
       <div class="aside-row aside-metric"><span class="aside-label">Top jurisdictions</span><span class="aside-val aside-metric-value">Lithuania, Switzerland, Wyoming</span></div>
-      <div class="aside-row aside-metric"><span class="aside-label">Crypto custody</span><span class="aside-val aside-metric-value">VASP + EMI required</span></div>
+      <div class="aside-row aside-metric"><span class="aside-label">Crypto custody</span><span class="aside-val aside-metric-value">CASP + EMI in the EU</span></div>
       <div class="aside-row aside-metric"><span class="aside-label">Lending allowed</span><span class="aside-val aside-metric-value">Bank charter only</span></div>
       <div class="aside-row aside-metric"><span class="aside-label">DeFi integration</span><span class="aside-val aside-metric-value">Emerging frameworks</span></div>
       <a href="/contact/" class="aside-cta">Get Neobank Licensing Advice →</a>
@@ -668,7 +667,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
       <div class="model-card">
         <span class="badge">MOST COMMON</span>
         <h4>EMI-Powered Neobank</h4>
-        <p>EMI licence for fiat e-money + VASP registration for crypto. No deposit insurance, no lending. Launch in 12–18 months. Typical capital: €1–5M.</p>
+        <p>EMI licence for fiat e-money + MiCA CASP authorisation for crypto. No deposit insurance, no lending. Launch in 12–18 months. Typical capital: €1–5M.</p>
       </div>
       <div class="model-card">
         <span class="badge">ADVANCED</span>
@@ -695,7 +694,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
         <tbody>
           <tr><td>Fiat accounts &amp; IBANs</td><td>Yes (e-money)</td><td>Yes (deposits)</td><td>Yes (deposits)</td></tr>
           <tr><td>Payment cards (Visa/MC)</td><td>Yes</td><td>Yes</td><td>Limited</td></tr>
-          <tr><td>Crypto custody</td><td>Via VASP reg.</td><td>Yes</td><td>Yes (core service)</td></tr>
+          <tr><td>Crypto custody</td><td>Via CASP or VASP</td><td>Yes</td><td>Yes (core service)</td></tr>
           <tr><td>Lending &amp; credit</td><td>No</td><td>Yes</td><td>No</td></tr>
           <tr><td>Deposit insurance</td><td>No (safeguarding)</td><td>Yes (up to limits)</td><td>Optional</td></tr>
           <tr><td>Capital requirement</td><td>€350K–€5M</td><td>€5M–€50M</td><td>USD 5M+ capital stock</td></tr>
@@ -723,8 +722,8 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
       </div>
       <div class="juris-card">
         <div class="flag">🇱🇹</div>
-        <h4>Lithuania — EMI + VASP</h4>
-        <p>The fastest EU neobank launch path. Bank of Lithuania EMI licence in 3–6 months, EU passport, VASP registration with FCIS. Most European crypto neobanks start here. €350K minimum capital.</p>
+        <h4>Lithuania — EMI + CASP</h4>
+        <p>The fastest EU neobank launch path. Bank of Lithuania EMI licence in 3–6 months, EU passport, MiCA CASP authorisation from the same regulator for crypto services. €350K minimum capital.</p>
         <a href="/banking-licenses/emi/">EMI Licence Hub →</a>
       </div>
       <div class="juris-card">
@@ -740,8 +739,8 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
 
     <section class="section-block"><h2 class="section-h2">Crypto Neobank Product Architecture</h2><p>A competitive crypto neobank in 2025 typically combines the following product layers:</p><ul>
       <li><strong>Fiat banking layer:</strong> Multi-currency IBAN accounts (EUR, USD, GBP, CHF), SEPA/SWIFT transfers, payment cards (Visa/Mastercard debit). Enabled by EMI licence.</li>
-      <li><strong>Crypto wallet layer:</strong> Self-custodial or custodial wallets for BTC, ETH, stablecoins and top altcoins. Enabled by VASP/CASP registration.</li>
-      <li><strong>Conversion &amp; exchange layer:</strong> In-app crypto/fiat exchange at mid-market rates or with spread. Enabled by VASP exchange licence.</li>
+      <li><strong>Crypto wallet layer:</strong> Self-custodial or custodial wallets for BTC, ETH, stablecoins and top altcoins. Enabled by a CASP authorisation in the EU or a VASP registration elsewhere.</li>
+      <li><strong>Conversion &amp; exchange layer:</strong> In-app crypto/fiat exchange at mid-market rates or with spread. Enabled by a CASP authorisation in the EU or a VASP exchange licence elsewhere.</li>
       <li><strong>DeFi integration layer:</strong> Access to staking yields, liquidity provision, lending protocols. Regulatory framework still developing — requires careful structure under MiCA.</li>
       <li><strong>Stablecoin layer:</strong> Native stablecoin (if applicable) or support for USDC/EURC. EMT issuer authorisation required under MiCA for EU-facing stablecoin issuance.</li>
     </ul></section>
@@ -754,7 +753,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
         <div class="step-num">1</div>
         <div class="step-body">
           <h4>Jurisdiction &amp; Licence Strategy</h4>
-          <p>Select primary jurisdiction (Lithuania most common for EU). Determine: EMI-first vs banking charter; which VASP activities; stablecoin plans; target markets.</p>
+          <p>Select primary jurisdiction (Lithuania most common for EU). Determine: EMI-first vs banking charter; which crypto-asset services; stablecoin plans; target markets.</p>
         </div>
       </li>
       <li>
@@ -767,7 +766,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
       <li>
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>EMI / VASP Application Preparation</h4>
+          <h4>EMI / CASP Application Preparation</h4>
           <p>Draft business plan, AML/CFT policy, risk management framework, outsourcing agreements, IT security documentation. EMI application: 200–400 pages of documentation.</p>
         </div>
       </li>
@@ -789,7 +788,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
         <div class="step-num">6</div>
         <div class="step-body">
           <h4>Soft Launch &amp; Scaling</h4>
-          <p>Launch with limited beta users. Prove AML controls and transaction monitoring. Seek VASP registration in additional EU member states. Begin EU passport notification for expansion markets.</p>
+          <p>Launch with limited beta users. Prove AML controls and transaction monitoring. Passport the CASP authorisation to additional EU member states. Begin EU passport notification for expansion markets.</p>
         </div>
       </li>
     </ol></section>
@@ -798,10 +797,10 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
     
 
     <section class="section-block"><h2 class="section-h2">Crypto Banking Compliance Essentials</h2><p>Crypto neobanks operate under the most demanding compliance environments in financial services — combining traditional banking AML requirements with crypto-specific FATF Travel Rule and MiCA obligations.</p><div class="alert">
-      <p><strong>MiCA impact (December 2024):</strong> Crypto neobanks offering crypto-asset services (custody, exchange, transfer) to EU customers now require CASP (Crypto-Asset Service Provider) authorisation under MiCA, or can rely on grandfathering of existing VASP registrations until mid-2026. Planning your MiCA pathway now is essential.</p>
+      <p><strong>MiCA impact (December 2024):</strong> Crypto neobanks offering crypto-asset services (custody, exchange, transfer) to EU customers now require CASP (Crypto-Asset Service Provider) authorisation under MiCA, or an Article 60 notification for banks and similar institutions. The transitional period for national VASP registrations has ended, with 1 July 2026 as the last possible day.</p>
     </div><p>Core compliance requirements for crypto neobanks:</p><ul>
       <li><strong>Full KYC/KYB:</strong> Identity verification with liveness detection. Enhanced due diligence for high-risk customers, PEPs, and business accounts.</li>
-      <li><strong>FATF Travel Rule:</strong> Originator/beneficiary data on all crypto transfers ≥ €1,000. Use IVMS101 standard. Integrate with VASPg, OpenVASP or Notabene for counterparty VASP verification.</li>
+      <li><strong>Travel Rule:</strong> In the EU, Regulation (EU) 2023/1113 requires originator and beneficiary data on crypto transfers of any amount. The FATF standard uses a USD/EUR 1,000 threshold. Use IVMS101 standard. Integrate with VASPg, OpenVASP or Notabene for counterparty VASP verification.</li>
       <li><strong>Blockchain analytics:</strong> Real-time transaction screening on all crypto flows. Chain analysis integration mandatory for banking partner relationships.</li>
       <li><strong>Safeguarding:</strong> EMI directive requires client funds segregated from own funds and covered by safeguarding arrangements. Crypto client assets must be held in clearly segregated wallets.</li>
       <li><strong>Capital adequacy:</strong> EMIs must maintain minimum own funds of €350K at all times plus a percentage of payment volume. Monthly regulatory reporting to national competent authority.</li>
@@ -821,8 +820,8 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
         <tbody>
           <tr><td><strong>Sygnum Bank</strong></td><td>Switzerland</td><td>FINMA Full Banking Licence</td><td>Institutional crypto bank; tokenised assets; DeFi</td></tr>
           <tr><td><strong>SEBA Bank</strong></td><td>Switzerland</td><td>FINMA Full Banking Licence</td><td>Crypto wealth management; institutional custody</td></tr>
-          <tr><td><strong>BCB Group</strong></td><td>UK + EU</td><td>FCA EMI + EU VASP</td><td>B2B crypto banking for exchanges and funds</td></tr>
-          <tr><td><strong>Wirex</strong></td><td>UK (FCA EMI)</td><td>EMI + VASP</td><td>Consumer crypto neobank; DeFi rewards card</td></tr>
+          <tr><td><strong>BCB Group</strong></td><td>UK + EU</td><td>FCA EMI + crypto services</td><td>B2B crypto banking for exchanges and funds</td></tr>
+          <tr><td><strong>Wirex</strong></td><td>UK (FCA EMI)</td><td>EMI + crypto services</td><td>Consumer crypto neobank; DeFi rewards card</td></tr>
           <tr><td><strong>Custodia Bank</strong></td><td>Wyoming (SPDI)</td><td>SPDI Charter</td><td>Crypto-asset custody banking for institutions</td></tr>
           <tr><td><strong>Clear Junction</strong></td><td>UK (FCA PI)</td><td>Payment Institution</td><td>Banking-as-a-Service for crypto companies</td></tr>
         </tbody>
@@ -835,10 +834,10 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
     <section class="section-block"><h2 class="section-h2">How We Help Build a Crypto Bank</h2><p>CryptoLicenses.net works with founders, family offices and financial groups building crypto banking infrastructure. Our services include:</p><ul>
       <li>Licence strategy: EMI vs banking charter vs SPDI — matching your product vision to the right regulatory framework</li>
       <li>Jurisdiction comparison: Lithuania, Switzerland, Singapore, UK — capital requirements, timelines, banking access</li>
-      <li>Application preparation: Full documentation package for EMI, banking charter or VASP/CASP authorisation</li>
+      <li>Application preparation: Full documentation package for EMI, banking charter or CASP/VASP authorisation</li>
       <li>Governance structuring: Board composition, senior management fitness, AML officer appointment</li>
       <li>Banking partner introductions: Correspondent banking for crypto neobanks in Europe and Singapore</li>
-      <li>MiCA transition: CASP authorisation pathway for existing VASP-registered businesses</li>
+      <li>MiCA: CASP authorisation for businesses that held national VASP registrations</li>
     </ul><div class="cta-section">
       <h3 class="section-h3">Ready to Build a Crypto Bank or Neobank?</h3>
       <p>Get a free strategic consultation on the optimal licence type, jurisdiction and timeline for your crypto banking business.</p>
@@ -856,7 +855,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
       </div>
       <div class="faq-item">
         <button class="faq-q">Which jurisdictions grant banking licences that explicitly allow crypto activities? <span class="icon">+</span></button>
-        <div class="faq-a">Wyoming (USA) Special Purpose Depository Institutions (SPDIs) explicitly allow crypto custody and banking. Switzerland FINMA grants full banking licences to crypto banks (Sygnum, SEBA received licences in 2019). Singapore MAS grants full bank licences with DPT services. In the EU, Germany and Lithuania are most accommodating for EMI licences with VASP registration.</div>
+        <div class="faq-a">Wyoming (USA) Special Purpose Depository Institutions (SPDIs) explicitly allow crypto custody and banking. Switzerland FINMA grants full banking licences to crypto banks (Sygnum, SEBA received licences in 2019). Singapore MAS grants full bank licences with DPT services. In the EU, holding crypto for clients needs a MiCA CASP authorisation alongside the EMI licence, and Germany and Lithuania license both.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q">How much capital do I need to launch a crypto neobank? <span class="icon">+</span></button>
@@ -864,7 +863,7 @@ footer,footer *,section.hero,section.hero *,header.hero-guide,header.hero-guide 
       </div>
       <div class="faq-item">
         <button class="faq-q">Can a neobank hold customer crypto assets? <span class="icon">+</span></button>
-        <div class="faq-a">An EMI can hold customer e-money (fiat). Holding customer crypto assets (BTC, ETH) requires a VASP licence in most jurisdictions, or specific crypto custody authorisation. Under MiCA, providing crypto-asset custody services as part of a neobank offering requires either CASP authorisation or passporting an existing VASP registration.</div>
+        <div class="faq-a">An EMI can hold customer e-money (fiat). Holding customer crypto assets (BTC, ETH) requires a VASP licence in most jurisdictions, or specific crypto custody authorisation. Under MiCA, providing crypto-asset custody services as part of a neobank offering requires CASP authorisation (or, for banks and similar institutions, a notification under Article 60). National VASP registrations can no longer be relied on.</div>
       </div>
                 <div class="faq-item">
                     <button class="faq-q">What are the typical licensing and compliance costs for a crypto neobank in Europe?<span class="faq-icon">+</span></button>
